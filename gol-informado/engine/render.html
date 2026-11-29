@@ -303,10 +303,12 @@ function title(f,ft,faces,s,lt,capY,until){
 }
 function numberCard(f,ft,faces,lt,s,capY){
   const h=300,ys=[300,520,760,980].map(y=>({x:120,y,w:W-240,h}));
-  const spot=freeSpot(ys.filter(b=>b.y+b.h<capY-20),faces)||ys[1];
+  // posição travada no 1º quadro (não pula quando o rosto se mexe no vídeo)
+  const spot=f._spot||(f._spot=f.y?{x:120,y:f.y,w:W-240,h}:freeSpot(ys.filter(b=>b.y+b.h<capY-20),faces)||ys[1]);
   const until=f.until?f.until:s.dur;if(lt>until)return '';
-  const k=pop(ft,.3)*fadeOut(lt,until,.15);
-  return `<div class="num" style="top:${spot.y}px;transform:scale(${k.toFixed(3)})"><div class="box"><div class="v" style="${f.size?`font-size:${f.size}px`:''}">${esc(f.text)}</div>${f.sub?`<div class="s">${esc(f.sub)}</div>`:''}</div></div>`;
+  // entrada suave: zoom de 1.25 → 1 com fade (sem quique)
+  const k=1+0.25*(1-eOut(ft/.35)),o=clamp(ft/.2)*fadeOut(lt,until,.15);
+  return `<div class="num" style="top:${spot.y}px;opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})"><div class="box"><div class="v" style="${f.size?`font-size:${f.size}px`:''}">${esc(f.text)}</div>${f.sub?`<div class="s">${esc(f.sub)}</div>`:''}</div></div>`;
 }
 function postCard(f,ft,lt,s){
   const k=0.9+0.1*eOut(ft/.4),o=clamp(ft/.3)*fadeOut(lt,s.dur,.2),bob=Math.sin(ft*1.6)*6;
@@ -366,7 +368,9 @@ window.events=()=>{
       if(f.type==='sticker')ev.push({t,k:'pop1'});
       if(f.type==='title'||f.type==='number'){const money=f.cash??/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS/i.test((f.text||'')+' '+(f.sub||''));ev.push({t,k:money?((ev.filter(e=>e.k.startsWith('cash')).length%2)?'cash2':'cash'):'hit'});}
       if(f.type==='post'&&f.heart!=null)ev.push({t:s.t0+f.heart,k:'pop1'});
-      if(f.type==='circle'&&s.bg.type!=='clip')ev.push({t,k:'marker'});
+      if(f.type==='circle'&&s.bg.type!=='clip'){   // som só se o círculo realmente aparece
+        const src=s.bg.src||'';const hasFace=(f.target&&f.target!=='face')||((FACES[src]||[]).length>0);
+        if(hasFace)ev.push({t,k:'marker'});}
       if(f.type==='pixelate')ev.push({t:s.t0+f.until,k:'reveal'});
     }
     if(s.bg.type==='board'){[.15,.6].forEach(d=>ev.push({t:s.t0+d,k:'pop1'}));[1.1,1.5].forEach(d=>ev.push({t:s.t0+d,k:'hit'}));}

@@ -113,7 +113,8 @@
      "type": "number",
      "t": 2.9,
      "text": "≈ R$ 152 MILHÕES",
-     "sub": "TRANSFERMARKT"
+     "sub": "TRANSFERMARKT",
+     "y": 1250
     }
    ]
   },
@@ -192,5 +193,15 @@
    ],
    "trans": "amarelo"
   }
- ]
+ ],
+ "faces": {
+  "media/kj_serio.jpg": [
+   [
+    1150,
+    190,
+    520,
+    620
+   ]
+  ]
+ }
 }
