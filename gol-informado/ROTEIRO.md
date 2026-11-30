@@ -41,7 +41,8 @@ Nunca começar resumindo o resultado ("o Real perdia e virou"). Fatos continuam 
 - **Autoridade revela:** "O Cucurella revelou por que todo mundo quer o Arda Güler."
 - **Resultado primeiro:** "O Haaland salvou a Noruega no último lance do jogo."
 
-**A imagem nunca revela antes da narração:** se o gancho esconde quem é, a tela também esconde (abrir com escudo/estádio; o jogador só aparece quando é nomeado).
+**Abertura sempre com a pessoa/assunto em movimento** (vídeo de preferência, ou foto com zoom), nunca só escudo de time — prende mais no gancho.
+Se o gancho esconde quem é, a pessoa aparece **pixelada/desfocada** até o nome ser falado, e aí revela com círculo. Escudo entra depois, como apoio.
 
 ## Banco de frases de transição
 
