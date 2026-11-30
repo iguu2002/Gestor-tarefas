@@ -1,7 +1,6 @@
 {
  "fps": 30,
  "palette": "dourado",
- "ringColor": "vermelho",
  "watermark": "GOL INFORMADO",
  "audio": "media/narracao.mp3",
  "music": "where_the_trap_is",
@@ -19,9 +18,9 @@
     {
      "type": "title",
      "t": 2.3,
-     "text": "PELA METADE",
+     "text": "METADE",
      "font": "black",
-     "color": "branco",
+     "color": "dourado",
      "y": 1250
     }
    ]
@@ -41,7 +40,8 @@
      "text": "VICE-LANTERNA",
      "font": "black",
      "color": "vermelho",
-     "y": 1250
+     "y": 1250,
+     "size": 118
     },
     {
      "type": "sfx",
@@ -134,19 +134,11 @@
   {
    "dur": 3.3,
    "bg": {
-    "type": "panel"
+    "type": "clip",
+    "src": "media/rich_v2.mp4",
+    "start": 40.0
    },
-   "fx": [
-    {
-     "type": "title",
-     "t": 1.4,
-     "text": "SEM PROPOSTA OFICIAL",
-     "font": "black",
-     "color": "branco",
-     "y": 720,
-     "size": 150
-    }
-   ]
+   "fx": []
   },
   {
    "dur": 4.4,
@@ -155,17 +147,12 @@
     "src": "media/rich_vibra.jpg",
     "kb": "in"
    },
-   "fx": [
-    {
-     "type": "title",
-     "t": 2.4,
-     "text": "UNITED OU EVERTON?",
-     "font": "black",
-     "color": "vermelho",
-     "y": 1400
-    }
-   ],
+   "fx": [],
    "trans": "amarelo"
   }
+ ],
+ "ringColors": [
+  "azul",
+  "vermelho"
  ]
 }

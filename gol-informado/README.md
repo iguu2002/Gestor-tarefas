@@ -11,6 +11,7 @@ Tudo é renderizado em código: HTML/CSS animado no Chromium (Playwright), quadr
 | Legenda | **Padrão atual: sem legenda no vídeo** (`"noCaptions": true`); o canal coloca as legendas no CapCut. A marca d'água fica fixa embaixo. |
 | Legenda (opcional, motor) | **Uma palavra por vez (single word)**, centralizada (um pouco abaixo do meio, desviando de rosto e escudo), Baloo 2 ExtraBold 128px, branca com contorno preto. Pop com rastro pequeno. Destaques alternam entre a cor do canal e a cor alternativa do vídeo (`altColor`); **dinheiro sempre em verde**. Gerada por `legendas.py`. |
 | Títulos | Cor e peso variam com a cena: usar a cor do clube/foto (`"color": "vermelho"`, azul, grena, celeste...) e `"font": "black"` (Archivo Black, mais grossa) quando pedir mais impacto. Sempre cor sólida + glow da mesma cor. |
+| Títulos (atual) | **Montserrat ExtraBold**, cor sólida da cena + glow da mesma cor. **Uma palavra só** por título; se precisar de frase, não usar título. Evitar tela só com fundo + texto: preferir foto/vídeo. |
 | Títulos (base) | Anton, dourado **sólido** com glow suave da mesma cor (nunca branco com brilho colorido). Entram com impacto (escala 1.35 → 1) |
 | Marca d'água | `GOL INFORMADO`, Archivo Black, branca com 26% de opacidade, abaixo da legenda |
 | Figurinha | Bandeira/imagem em cartão branco arredondado, borda dourada, pop com overshoot e leve flutuação |
@@ -24,6 +25,7 @@ Tudo é renderizado em código: HTML/CSS animado no Chromium (Playwright), quadr
 - **Não repetir o mesmo trecho de vídeo** no mesmo Short. Cada clipe aparece uma vez; se faltar material, pedir mais vídeos ao canal.
 - **Não repetir a mesma foto** em cenas seguidas; no máximo 2 vezes no vídeo, com enquadramento diferente.
 - **Sem tela dividida.**
+- **Círculo alterna de cor** pelas cores dos clubes do vídeo (`"ringColors": ["azul","vermelho"]`), não uma cor só.
 - **Círculo aparece inteiro:** entra, segura e sai antes da troca de cena (o motor ajusta sozinho; se a cena for curta demais, não tem círculo). Nunca cortar a cena no meio da animação.
 - **Lance de gol: usar `"end"` no clipe = segundo logo depois da bola entrar** (o motor encurta o começo ou acelera até 1.6x, nunca corta o gol). Conferir quadro a quadro que a bola na rede aparece **dentro do enquadramento** (cuidado com zoom/zoomAt).
 - **Chute ao gol (pênalti, finalização, falta) sempre mostrado até o fim: corrida, batida e a bola entrando.** Só lance de drible/condução pode ser cortado no meio.
