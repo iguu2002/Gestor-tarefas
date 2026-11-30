@@ -138,13 +138,14 @@
    "bg": {
     "type": "clip",
     "src": "media/penalti_dembele.mp4",
-    "start": 8.2,
+    "start": 9.3,
     "delogo": [
      410,
      874,
      128,
      36
-    ]
+    ],
+    "end": 11.9
    },
    "fx": [],
    "trans": "azul"
@@ -154,15 +155,16 @@
    "bg": {
     "type": "clip",
     "src": "media/penalti_malen.mp4",
-    "start": 14.6,
+    "start": 16.8,
     "zoom": [
-     1.6,
-     1.8
+     1.45,
+     1.6
     ],
     "zoomAt": [
-     260,
-     560
-    ]
+     150,
+     640
+    ],
+    "end": 19.6
    },
    "fx": [
     {

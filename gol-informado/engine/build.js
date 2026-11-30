@@ -10,6 +10,11 @@ const COVER=`scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}
 spec.scenes.forEach((s,i)=>{
   if(s.bg.type!=='clip')return;
   const d=path.join(cache,'scene'+i);fs.rmSync(d,{recursive:true,force:true});fs.mkdirSync(d);
+  // "end": o clipe termina nesse ponto do vídeo original (ex.: logo depois da bola na rede);
+  // se também houver "start" e o trecho não couber, acelera (até 1.6x) em vez de cortar o gol
+  if(s.bg.end!=null){const sp0=s.bg.speed||1;
+    if(s.bg.start!=null&&(s.bg.end-s.bg.start)>s.dur*sp0)s.bg.speed=Math.min(1.6,(s.bg.end-s.bg.start)/s.dur);
+    s.bg.start=Math.max(0,s.bg.end-s.dur*(s.bg.speed||1));}
   const sp=s.bg.speed||1;
   const cvr=s.bg.cropX!=null?`scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}:(iw-${W})*${s.bg.cropX}:(ih-${H})/2`:COVER;
   const cr=s.bg.crop?`crop=${s.bg.crop.join(':')},`:'';const dl=(s.bg.crop?cr:'')+(s.bg.delogo?`delogo=x=${s.bg.delogo[0]}:y=${s.bg.delogo[1]}:w=${s.bg.delogo[2]}:h=${s.bg.delogo[3]},`:'');

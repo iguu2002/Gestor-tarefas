@@ -25,6 +25,8 @@ Tudo é renderizado em código: HTML/CSS animado no Chromium (Playwright), quadr
 - **Não repetir a mesma foto** em cenas seguidas; no máximo 2 vezes no vídeo, com enquadramento diferente.
 - **Sem tela dividida.**
 - **Círculo aparece inteiro:** entra, segura e sai antes da troca de cena (o motor ajusta sozinho; se a cena for curta demais, não tem círculo). Nunca cortar a cena no meio da animação.
+- **Lance de gol: usar `"end"` no clipe = segundo logo depois da bola entrar** (o motor encurta o começo ou acelera até 1.6x, nunca corta o gol). Conferir quadro a quadro que a bola na rede aparece **dentro do enquadramento** (cuidado com zoom/zoomAt).
+- **Chute ao gol (pênalti, finalização, falta) sempre mostrado até o fim: corrida, batida e a bola entrando.** Só lance de drible/condução pode ser cortado no meio.
 - **Lance de gol sempre até a bola na rede** antes de trocar de cena (conferir o trecho exato no vídeo).
 - **1ª cena = a pessoa/assunto** (vídeo ou foto), nunca só escudo. Se o gancho esconde o nome: pixelado até revelar.
 - **Abertura aprovada pelo canal:** a 1ª cena entra com zoom + desfoque que vai revelando a imagem nas primeiras palavras. Manter; variar entre zoom-in (`"kb": "in"`) e zoom-out (`"kb": "out"`) de vídeo para vídeo.
