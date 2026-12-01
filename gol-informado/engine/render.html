@@ -232,7 +232,7 @@ window.render=async(T)=>{
     const cb=r=>({x:ox+(r.x-ox)*sc,y:oy+(r.y-oy)*sc,w:r.w*sc,h:r.h*sc});faces=faces.map(cb);for(const k in regions)regions[k]=cb(regions[k]);
     if(faces[0]&&!regions.face)regions.face=faces[0];
     const px=(s.fx||[]).find(f=>f.type==='pixelate');
-    if(px&&lt<px.until){for(const f of faces)pixelate(cx,grow(f,.15),28);}
+    if(px&&lt<px.until){const mx=Math.max(0,...faces.map(f=>f.w*f.h));for(const f of faces)if(f.w*f.h>=mx*0.35)pixelate(cx,grow(f,.15),28);}   // só o(s) rosto(s) principal(is), não a torcida
     if(b.type!=='panel'){const vg=cx.createRadialGradient(W/2,H*.45,H*.25,W/2,H*.45,H*.75);
       vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.5)');cx.fillStyle=vg;cx.fillRect(0,0,W,H);}
   }
