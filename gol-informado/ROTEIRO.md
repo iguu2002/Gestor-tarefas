@@ -44,6 +44,10 @@ Nunca começar resumindo o resultado ("o Real perdia e virou"). Fatos continuam 
 **Abertura sempre com a pessoa/assunto em movimento** (vídeo de preferência, ou foto com zoom), nunca só escudo de time — prende mais no gancho.
 Se o gancho esconde quem é, a pessoa aparece **pixelada/desfocada** até o nome ser falado, e aí revela com círculo. Escudo entra depois, como apoio.
 
+**Tom forte é permitido e desejado** (ex.: "uma das maiores traições do futebol", "tapa na cara"): opinião polêmica gera comentário.
+Manter a força do vídeo viral de referência, só reescrevendo com palavras próprias.
+**O que cortar:** só o que pode gerar cancelamento — preconceito, ofensa pessoal, acusação de crime, fato falso apresentado como verdade.
+
 ## Banco de frases de transição
 
 - Virada: "Mesmo que…, o nome do jogo foi…", "Mas o que ninguém esperava…"

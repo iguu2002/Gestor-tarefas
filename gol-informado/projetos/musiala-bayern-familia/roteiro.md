@@ -10,7 +10,7 @@ Abidal — "renovou o contrato" substituído por "ficou do lado dele" (não conf
 
 ## Roteiro
 
-1. O Musiala desmaiou em campo duas vezes. E a resposta que veio de dentro do Bayern foi questionar o salário dele.
+1. Essa pode ser uma das maiores traições do futebol. O Musiala desmaiou em campo duas vezes. E a resposta que veio de dentro do Bayern foi questionar o salário dele.
    `[abertura: vídeo do Musiala (desmaio/saindo de campo ou lance) com zoom]`
 2. Depois dos episódios, ele revelou um diagnóstico: uma disfunção neurológica, que segundo ele é tratável.
    `[foto: Musiala sério] [círculo vermelho]`
@@ -29,7 +29,7 @@ Abidal — "renovou o contrato" substituído por "ficou do lado dele" (não conf
 
 ## Texto corrido (ElevenLabs)
 
-O Musiala desmaiou em campo duas vezes. E a resposta que veio de dentro do Bayern foi questionar o salário dele. Depois dos episódios, ele revelou um diagnóstico: uma disfunção neurológica, que segundo ele é tratável. Mas no meio disso, o Rummenigge, ex-presidente e hoje presidente de honra do Bayern, questionou publicamente se ele vale o que ganha. Agora compara. Quando o Carvajal rompeu o ligamento, o Real Madrid renovou o contrato dele poucos dias depois. E quando o Abidal enfrentou um câncer, o Barcelona ficou do lado dele. Na final da Champions de 2011, o Puyol passou a braçadeira pra ele levantar a taça. Tem clube que trata jogador como família. E tem clube que trata como investimento. E aí: o que o Bayern deveria fazer com o Musiala?
+Essa pode ser uma das maiores traições do futebol. O Musiala desmaiou em campo duas vezes. E a resposta que veio de dentro do Bayern foi questionar o salário dele. Depois dos episódios, ele revelou um diagnóstico: uma disfunção neurológica, que segundo ele é tratável. Mas no meio disso, o Rummenigge, ex-presidente e hoje presidente de honra do Bayern, questionou publicamente se ele vale o que ganha. Agora compara. Quando o Carvajal rompeu o ligamento, o Real Madrid renovou o contrato dele poucos dias depois. E quando o Abidal enfrentou um câncer, o Barcelona ficou do lado dele. Na final da Champions de 2011, o Puyol passou a braçadeira pra ele levantar a taça. Tem clube que trata jogador como família. E tem clube que trata como investimento. E aí: o que o Bayern deveria fazer com o Musiala?
 
 ## Mídias para buscar (sem repetir nenhuma)
 
