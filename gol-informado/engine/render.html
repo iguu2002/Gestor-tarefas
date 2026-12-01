@@ -333,7 +333,7 @@ function circle(f,ft,regions,bgType){
   const sw=Math.round(clamp(r*0.11,16,30)),m=10+sw/2;
   r=Math.min(r,cxp-m,W-m-cxp,cyp-m,H-m-cyp);
   const C=2*Math.PI*r,pad=sw+14,S=2*(r+pad);
-  const RING={celeste:'#5EC8FF',dourado:'#FFC845',roxo:'#A855F7',azul:'#2F8CFF',verde:'#7CFF2B',vermelho:'#FF3B4E',laranja:'#FF7A1A',ciano:'#22D3EE',rosa:'#FF4FA3'};
+  const RING={branco:'#F4F4F4',grena:'#A50044',celeste:'#5EC8FF',dourado:'#FFC845',roxo:'#A855F7',azul:'#2F8CFF',verde:'#7CFF2B',vermelho:'#FF3B4E',laranja:'#FF7A1A',ciano:'#22D3EE',rosa:'#FF4FA3'};
   const pal=SPEC.ringColors||(SPEC.ringColor?[SPEC.ringColor]:null);
   const col=RING[f.color]||f.color||(pal?(RING[pal[(f._ci||0)%pal.length]]||pal[(f._ci||0)%pal.length]):'var(--pri)');
   return `<svg class="abs" style="left:${cxp-r-pad}px;top:${cyp-r-pad}px;opacity:${o.toFixed(3)};filter:drop-shadow(0 0 10px color-mix(in srgb,${col} 65%,transparent)) drop-shadow(0 0 26px color-mix(in srgb,${col} 35%,transparent)) drop-shadow(0 3px 4px rgba(0,0,0,.35))" width="${S}" height="${S}">
