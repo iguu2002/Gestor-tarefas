@@ -74,15 +74,18 @@
   {
    "dur": 3.6,
    "bg": {
-    "type": "photo",
-    "src": "media/ney_mbappe_rindo.jpg"
+    "type": "clip",
+    "src": "media/ney_mbappe_agua.mp4",
+    "start": 2.6,
+    "end": 6.4,
+    "delogo": [
+     270,
+     870,
+     300,
+     140
+    ]
    },
-   "fx": [
-    {
-     "type": "circle",
-     "t": 0.6
-    }
-   ],
+   "fx": [],
    "trans": "laranja"
   },
   {
