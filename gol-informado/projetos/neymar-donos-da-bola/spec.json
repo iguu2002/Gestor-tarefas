@@ -1,0 +1,1003 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "grena",
+  "azul"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "where_the_trap_is",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/neymar_donos.mp4",
+    "start": 25.8,
+    "crop": [
+     248,
+     440,
+     266,
+     0
+    ],
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.291,
+     "text": "EXPÔS TUDO",
+     "font": "black",
+     "color": "dourado",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 3.415,
+   "bg": {
+    "type": "photo",
+    "src": "media/ney_barca_taca.jpg"
+   },
+   "fx": [],
+   "riser": true
+  },
+  {
+   "dur": 4.936,
+   "bg": {
+    "type": "photo",
+    "src": "media/ney_barca.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    },
+    {
+     "type": "title",
+     "t": 2.8,
+     "text": "PROMESSA",
+     "font": "black",
+     "color": "grena",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 3.223,
+   "bg": {
+    "type": "photo",
+    "src": "media/ney_mbappe_rindo.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.598
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 1.062,
+   "bg": {
+    "type": "photo",
+    "src": "media/messi_psg.jpg"
+   },
+   "fx": [
+    {
+     "type": "sfx",
+     "t": 0.45,
+     "k": "vineboom"
+    }
+   ]
+  },
+  {
+   "dur": 4.682,
+   "bg": {
+    "type": "photo",
+    "src": "media/trio_psg.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.985,
+     "text": "DESANDOU",
+     "font": "black",
+     "color": "vermelho",
+     "y": 250
+    }
+   ]
+  },
+  {
+   "dur": 1.741,
+   "bg": {
+    "type": "clip",
+    "src": "media/neymar_donos.mp4",
+    "start": 53.0,
+    "crop": [
+     248,
+     440,
+     306,
+     0
+    ],
+    "end": 55.35
+   },
+   "fx": []
+  },
+  {
+   "dur": 6.348,
+   "bg": {
+    "type": "photo",
+    "src": "media/guardiola.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 5.398,
+     "color": "celeste"
+    },
+    {
+     "type": "title",
+     "t": 5.198,
+     "text": "CITY",
+     "font": "black",
+     "color": "celeste",
+     "y": 1350
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.135,
+   "bg": {
+    "type": "clip",
+    "src": "media/ney_alhilal.mp4",
+    "start": 1.665
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.769,
+   "bg": {
+    "type": "photo",
+    "src": "media/haaland_coque.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.276,
+     "text": "HAALAND",
+     "font": "black",
+     "color": "celeste",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "dur": 2.278,
+   "bg": {
+    "type": "clip",
+    "src": "media/neymar_donos.mp4",
+    "start": 108.2,
+    "crop": [
+     248,
+     440,
+     301,
+     0
+    ],
+    "end": 110.4
+   },
+   "fx": [],
+   "trans": "amarelo"
+  }
+ ],
+ "captions": [
+  {
+   "t": 0.0,
+   "end": 0.34,
+   "text": "Essa",
+   "sw": true
+  },
+  {
+   "t": 0.34,
+   "end": 0.56,
+   "text": "pode",
+   "sw": true
+  },
+  {
+   "t": 0.56,
+   "end": 0.84,
+   "text": "ter",
+   "sw": true
+  },
+  {
+   "t": 0.84,
+   "end": 1.04,
+   "text": "sido",
+   "sw": true
+  },
+  {
+   "t": 1.04,
+   "end": 1.24,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 1.24,
+   "end": 1.78,
+   "text": "entrevista",
+   "sw": true
+  },
+  {
+   "t": 1.78,
+   "end": 2.18,
+   "text": "mais",
+   "sw": true
+  },
+  {
+   "t": 2.18,
+   "end": 2.72,
+   "text": "sincera",
+   "sw": true
+  },
+  {
+   "t": 2.72,
+   "end": 2.92,
+   "text": "da",
+   "sw": true
+  },
+  {
+   "t": 2.92,
+   "end": 3.22,
+   "text": "carreira",
+   "sw": true
+  },
+  {
+   "t": 3.22,
+   "end": 3.4,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 3.4,
+   "end": 3.791,
+   "text": "Neymar",
+   "sw": true
+  },
+  {
+   "t": 3.791,
+   "end": 4.031,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 4.031,
+   "end": 4.351,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 4.351,
+   "end": 4.711,
+   "text": "expôs",
+   "sw": true
+  },
+  {
+   "t": 4.711,
+   "end": 5.2,
+   "text": "tudo",
+   "sw": true
+  },
+  {
+   "t": 5.2,
+   "end": 5.36,
+   "text": "No",
+   "sw": true
+  },
+  {
+   "t": 5.36,
+   "end": 5.6,
+   "text": "Donos",
+   "sw": true
+  },
+  {
+   "t": 5.6,
+   "end": 5.8,
+   "text": "da",
+   "sw": true
+  },
+  {
+   "t": 5.8,
+   "end": 6.24,
+   "text": "Bola",
+   "sw": true
+  },
+  {
+   "t": 6.24,
+   "end": 6.48,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 6.48,
+   "end": 6.76,
+   "text": "contou",
+   "sw": true
+  },
+  {
+   "t": 6.76,
+   "end": 7.0,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 7.0,
+   "end": 7.38,
+   "text": "nunca",
+   "sw": true
+  },
+  {
+   "t": 7.38,
+   "end": 7.62,
+   "text": "quis",
+   "sw": true
+  },
+  {
+   "t": 7.62,
+   "end": 7.86,
+   "text": "sair",
+   "sw": true
+  },
+  {
+   "t": 7.86,
+   "end": 8.04,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 8.04,
+   "end": 8.635,
+   "text": "Barcelona",
+   "sw": true
+  },
+  {
+   "t": 8.635,
+   "end": 8.775,
+   "text": "mas",
+   "sw": true
+  },
+  {
+   "t": 8.775,
+   "end": 8.935,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 8.935,
+   "end": 9.195,
+   "text": "clube",
+   "sw": true
+  },
+  {
+   "t": 9.195,
+   "end": 9.475,
+   "text": "não",
+   "sw": true
+  },
+  {
+   "t": 9.475,
+   "end": 9.775,
+   "text": "pagou",
+   "sw": true
+  },
+  {
+   "t": 9.775,
+   "end": 9.975,
+   "text": "uma",
+   "sw": true
+  },
+  {
+   "t": 9.975,
+   "end": 10.655,
+   "text": "bonificação",
+   "sw": true
+  },
+  {
+   "t": 10.655,
+   "end": 10.855,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 10.855,
+   "end": 11.015,
+   "text": "estava",
+   "sw": true
+  },
+  {
+   "t": 11.015,
+   "end": 11.255,
+   "text": "no",
+   "sw": true
+  },
+  {
+   "t": 11.255,
+   "end": 11.798,
+   "text": "contrato",
+   "sw": true
+  },
+  {
+   "t": 11.798,
+   "end": 11.878,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 11.878,
+   "end": 12.078,
+   "text": "foi",
+   "sw": true
+  },
+  {
+   "t": 12.078,
+   "end": 12.338,
+   "text": "isso",
+   "sw": true
+  },
+  {
+   "t": 12.338,
+   "end": 12.518,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 12.518,
+   "end": 12.738,
+   "text": "levou",
+   "sw": true
+  },
+  {
+   "t": 12.738,
+   "end": 12.858,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 12.858,
+   "end": 12.998,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 12.998,
+   "end": 13.118,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 13.118,
+   "end": 13.609,
+   "text": "PSG",
+   "sw": true
+  },
+  {
+   "t": 13.609,
+   "end": 13.769,
+   "text": "Em",
+   "sw": true
+  },
+  {
+   "t": 13.769,
+   "end": 14.469,
+   "text": "Paris",
+   "sw": true
+  },
+  {
+   "t": 14.469,
+   "end": 14.589,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 14.589,
+   "end": 14.909,
+   "text": "Mbappé",
+   "sw": true
+  },
+  {
+   "t": 14.909,
+   "end": 15.189,
+   "text": "virou",
+   "sw": true
+  },
+  {
+   "t": 15.189,
+   "end": 15.269,
+   "text": "um",
+   "sw": true
+  },
+  {
+   "t": 15.269,
+   "end": 15.469,
+   "text": "dos",
+   "sw": true
+  },
+  {
+   "t": 15.469,
+   "end": 15.949,
+   "text": "melhores",
+   "sw": true
+  },
+  {
+   "t": 15.949,
+   "end": 16.309,
+   "text": "amigos",
+   "sw": true
+  },
+  {
+   "t": 16.309,
+   "end": 16.794,
+   "text": "dele",
+   "sw": true
+  },
+  {
+   "t": 16.794,
+   "end": 16.994,
+   "text": "até",
+   "sw": true
+  },
+  {
+   "t": 16.994,
+   "end": 17.214,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 17.214,
+   "end": 17.394,
+   "text": "Messi",
+   "sw": true
+  },
+  {
+   "t": 17.394,
+   "end": 17.901,
+   "text": "chegar",
+   "sw": true
+  },
+  {
+   "t": 17.901,
+   "end": 18.241,
+   "text": "Aí",
+   "sw": true
+  },
+  {
+   "t": 18.241,
+   "end": 18.421,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 18.421,
+   "end": 18.861,
+   "text": "amizade",
+   "sw": true
+  },
+  {
+   "t": 18.861,
+   "end": 19.452,
+   "text": "desandou",
+   "sw": true
+  },
+  {
+   "t": 19.452,
+   "end": 19.552,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 19.552,
+   "end": 19.812,
+   "text": "segundo",
+   "sw": true
+  },
+  {
+   "t": 19.812,
+   "end": 19.932,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 19.932,
+   "end": 20.453,
+   "text": "Neymar",
+   "sw": true
+  },
+  {
+   "t": 20.453,
+   "end": 20.733,
+   "text": "isso",
+   "sw": true
+  },
+  {
+   "t": 20.733,
+   "end": 21.173,
+   "text": "pesou",
+   "sw": true
+  },
+  {
+   "t": 21.173,
+   "end": 21.313,
+   "text": "na",
+   "sw": true
+  },
+  {
+   "t": 21.313,
+   "end": 21.673,
+   "text": "saída",
+   "sw": true
+  },
+  {
+   "t": 21.673,
+   "end": 21.833,
+   "text": "dele",
+   "sw": true
+  },
+  {
+   "t": 21.833,
+   "end": 21.993,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 21.993,
+   "end": 22.518,
+   "text": "PSG",
+   "sw": true
+  },
+  {
+   "t": 22.518,
+   "end": 22.661,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 22.661,
+   "end": 22.801,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 22.801,
+   "end": 23.321,
+   "text": "revelação",
+   "sw": true
+  },
+  {
+   "t": 23.321,
+   "end": 23.781,
+   "text": "mais",
+   "sw": true
+  },
+  {
+   "t": 23.781,
+   "end": 24.319,
+   "text": "louca",
+   "sw": true
+  },
+  {
+   "t": 24.319,
+   "end": 24.559,
+   "text": "Depois",
+   "sw": true
+  },
+  {
+   "t": 24.559,
+   "end": 24.679,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 24.679,
+   "end": 24.819,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 24.819,
+   "end": 24.979,
+   "text": "Luis",
+   "sw": true
+  },
+  {
+   "t": 24.979,
+   "end": 25.299,
+   "text": "Enrique",
+   "sw": true
+  },
+  {
+   "t": 25.299,
+   "end": 25.779,
+   "text": "deixou",
+   "sw": true
+  },
+  {
+   "t": 25.779,
+   "end": 25.999,
+   "text": "claro",
+   "sw": true
+  },
+  {
+   "t": 25.999,
+   "end": 26.179,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 26.179,
+   "end": 26.379,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 26.379,
+   "end": 26.719,
+   "text": "não",
+   "sw": true
+  },
+  {
+   "t": 26.719,
+   "end": 26.939,
+   "text": "estava",
+   "sw": true
+  },
+  {
+   "t": 26.939,
+   "end": 27.199,
+   "text": "nos",
+   "sw": true
+  },
+  {
+   "t": 27.199,
+   "end": 27.737,
+   "text": "planos",
+   "sw": true
+  },
+  {
+   "t": 27.737,
+   "end": 27.817,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 27.817,
+   "end": 28.217,
+   "text": "Neymar",
+   "sw": true
+  },
+  {
+   "t": 28.217,
+   "end": 28.657,
+   "text": "quase",
+   "sw": true
+  },
+  {
+   "t": 28.657,
+   "end": 28.877,
+   "text": "foi",
+   "sw": true
+  },
+  {
+   "t": 28.877,
+   "end": 29.037,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 29.037,
+   "end": 29.177,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 29.177,
+   "end": 29.517,
+   "text": "Manchester",
+   "sw": true
+  },
+  {
+   "t": 29.517,
+   "end": 29.917,
+   "text": "City",
+   "sw": true
+  },
+  {
+   "t": 29.917,
+   "end": 30.037,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 30.037,
+   "end": 30.7,
+   "text": "Guardiola",
+   "sw": true
+  },
+  {
+   "t": 30.7,
+   "end": 30.84,
+   "text": "mas",
+   "sw": true
+  },
+  {
+   "t": 30.84,
+   "end": 30.96,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 30.96,
+   "end": 31.28,
+   "text": "negócio",
+   "sw": true
+  },
+  {
+   "t": 31.28,
+   "end": 31.58,
+   "text": "não",
+   "sw": true
+  },
+  {
+   "t": 31.58,
+   "end": 32.027,
+   "text": "saiu",
+   "sw": true
+  },
+  {
+   "t": 32.027,
+   "end": 32.147,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 32.147,
+   "end": 32.307,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 32.307,
+   "end": 32.467,
+   "text": "foi",
+   "sw": true
+  },
+  {
+   "t": 32.467,
+   "end": 32.667,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 32.667,
+   "end": 32.727,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 32.727,
+   "end": 33.047,
+   "text": "Arábia",
+   "sw": true
+  },
+  {
+   "t": 33.047,
+   "end": 33.822,
+   "text": "Saudita",
+   "sw": true
+  },
+  {
+   "t": 33.822,
+   "end": 33.962,
+   "text": "Já",
+   "sw": true
+  },
+  {
+   "t": 33.962,
+   "end": 34.538,
+   "text": "pensou?",
+   "sw": true
+  },
+  {
+   "t": 34.538,
+   "end": 35.078,
+   "text": "Neymar",
+   "sw": true
+  },
+  {
+   "t": 35.078,
+   "end": 35.438,
+   "text": "jogando",
+   "sw": true
+  },
+  {
+   "t": 35.438,
+   "end": 35.618,
+   "text": "ao",
+   "sw": true
+  },
+  {
+   "t": 35.618,
+   "end": 35.758,
+   "text": "lado",
+   "sw": true
+  },
+  {
+   "t": 35.758,
+   "end": 36.098,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 36.098,
+   "end": 36.589,
+   "text": "Haaland",
+   "sw": true
+  },
+  {
+   "t": 36.589,
+   "end": 36.729,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 36.729,
+   "end": 37.088,
+   "text": "aí",
+   "sw": true
+  },
+  {
+   "t": 37.088,
+   "end": 37.268,
+   "text": "onde",
+   "sw": true
+  },
+  {
+   "t": 37.268,
+   "end": 37.488,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 37.488,
+   "end": 37.748,
+   "text": "carreira",
+   "sw": true
+  },
+  {
+   "t": 37.748,
+   "end": 37.848,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 37.848,
+   "end": 38.208,
+   "text": "Neymar",
+   "sw": true
+  },
+  {
+   "t": 38.208,
+   "end": 38.328,
+   "text": "deu",
+   "sw": true
+  },
+  {
+   "t": 38.328,
+   "end": 39.058,
+   "text": "errado?",
+   "sw": true
+  }
+ ],
+ "duration": 39.31
+}

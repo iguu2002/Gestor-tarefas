@@ -1,0 +1,196 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "grena",
+  "azul"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "where_the_trap_is",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 6.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/neymar_donos.mp4",
+    "start": 25.0,
+    "crop": [
+     248,
+     440,
+     266,
+     0
+    ],
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.6,
+     "text": "EXPÔS TUDO",
+     "font": "black",
+     "color": "dourado",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/ney_barca_taca.jpg"
+   },
+   "fx": [],
+   "riser": true
+  },
+  {
+   "dur": 5.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/ney_barca.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    },
+    {
+     "type": "title",
+     "t": 2.8,
+     "text": "PROMESSA",
+     "font": "black",
+     "color": "grena",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/ney_mbappe_rindo.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.6
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 1.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/messi_psg.jpg"
+   },
+   "fx": [
+    {
+     "type": "sfx",
+     "t": 0.45,
+     "k": "vineboom"
+    }
+   ]
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/trio_psg.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.0,
+     "text": "DESANDOU",
+     "font": "black",
+     "color": "vermelho",
+     "y": 250
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/neymar_donos.mp4",
+    "start": 53.0,
+    "crop": [
+     248,
+     440,
+     306,
+     0
+    ],
+    "end": 55.35
+   },
+   "fx": []
+  },
+  {
+   "dur": 6.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/guardiola.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 5.6,
+     "color": "celeste"
+    },
+    {
+     "type": "title",
+     "t": 5.4,
+     "text": "CITY",
+     "font": "black",
+     "color": "celeste",
+     "y": 1350
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/ney_alhilal.mp4",
+    "start": 1.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/haaland_coque.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.6,
+     "text": "HAALAND",
+     "font": "black",
+     "color": "celeste",
+     "y": 1400
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/neymar_donos.mp4",
+    "start": 108.2,
+    "crop": [
+     248,
+     440,
+     301,
+     0
+    ],
+    "end": 110.4
+   },
+   "fx": [],
+   "trans": "amarelo"
+  }
+ ]
+}
