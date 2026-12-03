@@ -17,10 +17,10 @@
     "start": 3.807,
     "kb": "out",
     "delogo": [
-     592,
-     178,
-     76,
-     48
+     585,
+     225,
+     80,
+     60
     ]
    },
    "fx": [
@@ -147,10 +147,10 @@
     "src": "media/passes_acelerado.mp4",
     "start": 12.243,
     "delogo": [
-     592,
-     178,
-     76,
-     48
+     585,
+     225,
+     80,
+     60
     ]
    },
    "fx": [
@@ -212,10 +212,10 @@
     "src": "media/passes_acelerado.mp4",
     "start": 21.043,
     "delogo": [
-     592,
-     178,
-     76,
-     48
+     585,
+     225,
+     80,
+     60
     ]
    },
    "fx": []
@@ -249,10 +249,10 @@
     "src": "media/passes_acelerado.mp4",
     "end": 30.9,
     "delogo": [
-     592,
-     178,
-     76,
-     48
+     585,
+     225,
+     80,
+     60
     ],
     "start": 0.295
    },
@@ -1468,5 +1468,15 @@
    "sw": true
   }
  ],
- "duration": 63.35
+ "duration": 63.35,
+ "faces": {
+  "media/gustavo_martins.jpg": [
+   [
+    1220,
+    920,
+    560,
+    640
+   ]
+  ]
+ }
 }
