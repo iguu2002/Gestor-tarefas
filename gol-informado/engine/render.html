@@ -7,6 +7,9 @@
 @font-face{font-family:Archivo;src:url(fonts/archivo-black-latin-ext-400-normal.woff2);unicode-range:U+0100-024F,U+1E00-1EFF}
 @font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2)}
 @font-face{font-family:Archivo;src:url(fonts/archivo-black-latin-400-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:800;src:url(fonts/barlow-condensed-latin-800-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:800;src:url(fonts/barlow-condensed-latin-ext-800-normal.woff2);unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:Barlow;font-weight:700;src:url(fonts/barlow-condensed-latin-700-normal.woff2)}
 @font-face{font-family:Montserrat;font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2)}
 @font-face{font-family:Montserrat;font-weight:800;src:url(fonts/montserrat-latin-ext-800-normal.woff2);unicode-range:U+0100-024F,U+1E00-1EFF}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -36,6 +39,27 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 .title{position:absolute;left:40px;right:40px;text-align:center;font-family:Montserrat;font-weight:800;font-size:200px;letter-spacing:-1px;line-height:1;
   color:var(--pri);-webkit-text-stroke:6px color-mix(in srgb,var(--pri-dark) 80%,#000);paint-order:stroke fill;
   text-shadow:0 0 22px color-mix(in srgb,var(--pri) 50%,transparent),0 0 60px color-mix(in srgb,var(--pri) 25%,transparent),0 12px 26px rgba(0,0,0,.6)}
+/* cards compactos (v2): estatística e dinheiro */
+.cardv2{position:absolute;left:0;right:0;display:flex;justify-content:center;transform-origin:50% 50%}
+.cardv2 .wrap{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:14px;border-radius:26px;
+  background:rgba(8,12,24,.72);backdrop-filter:blur(6px);border:2px solid color-mix(in srgb,var(--c) 55%,transparent);
+  box-shadow:0 0 26px color-mix(in srgb,var(--c) 22%,transparent),0 14px 30px rgba(0,0,0,.45)}
+.cardv2 .row{display:flex;gap:10px}
+.cardv2 .cell{min-width:190px;padding:10px 26px 12px;border-radius:18px;background:rgba(255,255,255,.05);text-align:center;
+  border:2px solid rgba(255,255,255,.08)}
+.cardv2 .cell.hi{border-color:color-mix(in srgb,var(--c) 70%,transparent);background:color-mix(in srgb,var(--c) 10%,transparent)}
+.cardv2 .v{font-family:Barlow;font-weight:800;font-size:118px;line-height:.95;color:#fff;letter-spacing:-1px}
+.cardv2 .cell.hi .v{color:var(--c);text-shadow:0 0 16px color-mix(in srgb,var(--c) 45%,transparent)}
+.cardv2 .l{font-family:Barlow;font-weight:700;font-size:32px;letter-spacing:3px;color:rgba(255,255,255,.75);text-transform:uppercase}
+.cardv2 .foot{font-family:Barlow;font-weight:800;font-size:40px;letter-spacing:2px;color:#fff;text-align:center;padding:6px 0 4px;
+  border-top:2px solid rgba(255,255,255,.08);text-transform:uppercase}
+.money{position:absolute;left:0;right:0;display:flex;justify-content:center;transform-origin:50% 50%}
+.money .pill{display:flex;align-items:center;gap:18px;padding:12px 30px 14px 18px;border-radius:999px;
+  background:rgba(6,20,12,.72);border:2px solid rgba(61,255,139,.55);box-shadow:0 0 28px rgba(61,255,139,.25),0 12px 26px rgba(0,0,0,.45)}
+.money .ic{width:64px;height:64px;border-radius:50%;background:#3DFF8B;color:#05140B;font-family:Barlow;font-weight:800;font-size:46px;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 0 18px rgba(61,255,139,.6)}
+.money .v{font-family:Barlow;font-weight:800;font-size:92px;line-height:1;color:#3DFF8B;text-shadow:0 0 18px rgba(61,255,139,.45)}
+.money .s{font-family:Barlow;font-weight:700;font-size:30px;letter-spacing:2px;color:rgba(255,255,255,.75);text-transform:uppercase;margin-top:2px}
 /* card de número */
 .num{position:absolute;left:0;right:0;display:flex;justify-content:center;transform-origin:50% 50%}
 .num .box{background:rgba(7,11,24,.88);border:5px solid var(--pri);border-radius:34px;padding:26px 54px 30px;text-align:center;
@@ -284,7 +308,7 @@ function sticker(f,ft,faces,lt,s){
 }
 function title(f,ft,faces,s,lt,capY,until){
   const th=230;
-  const ys=f.y?[f.y]:[150,330,560,800,1030];
+  const ys=f.y?[f.y]:[150,330,520];   // palavras-chave sempre no topo (embaixo ficam os ícones das redes)
   const bands=ys.map(y=>({x:80,y,w:W-160,h:th}));
   const spot=freeSpot(bands.filter(b=>b.y+b.h<capY-20),faces)||bands[0];
   const k=ft<.22?1.35-0.35*eOut(ft/.22):1,o=clamp(ft/.12)*fadeOut(lt,until,.15);
@@ -293,14 +317,14 @@ function title(f,ft,faces,s,lt,capY,until){
   const TC={amarelo:'#FFE14D',dourado:'#FFC845',vermelho:'#E8233F',azul:'#2F7BFF',grena:'#A50044',celeste:'#5EC8FF',verde:'#2EE87A',roxo:'#A855F7',laranja:'#FF7A1A',branco:'#FFFFFF',rosa:'#FF5FA8'};
   const col=TC[f.color]||f.color,heavy=f.font==='black';
   const st=(col?`color:${col};-webkit-text-stroke:9px color-mix(in srgb,${col} 18%,#000);text-shadow:0 0 26px color-mix(in srgb,${col} 75%,transparent),0 0 70px color-mix(in srgb,${col} 40%,transparent),0 12px 26px rgba(0,0,0,.6);`:'')
-    +(heavy?`font-family:Montserrat;font-weight:800;letter-spacing:-2px;`:'');
+    +`font-family:Barlow;font-weight:800;letter-spacing:0;`;
   // texto longo quebra em 2 linhas equilibradas; tamanho pela linha mais longa
   let lines=[f.text];
   if(!f.size&&f.text.length>11&&f.text.includes(' ')){const w=f.text.split(' ');let best=null;
     for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),c=w.slice(i).join(' '),m=Math.max(a.length,c.length);if(!best||m<best[0])best=[m,[a,c]];}
     lines=best[1];}
   const longest=Math.max(...lines.map(l=>l.length));
-  const sz=f.size||Math.min(heavy?190:220,Math.round((heavy?1250:1650)/Math.max(4,longest)));
+  const sz=f.size||Math.min(190,Math.round(1500/Math.max(4,longest)));
   const txt=lines.map(esc).join('<br>');
   return `<div class="title" style="top:${spot.y+(th-sz*lines.length)/2}px;font-size:${sz}px;line-height:1.02;${st}opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})">${txt}</div>`;
 }
@@ -311,6 +335,14 @@ function numberCard(f,ft,faces,lt,s,capY){
   const until=f.until?f.until:s.dur;if(lt>until)return '';
   // entrada suave: zoom de 1.25 → 1 com fade (sem quique)
   const k=1+0.25*(1-eOut(ft/.35)),o=clamp(ft/.2)*fadeOut(lt,until,.15);
+  const isMoney=f.cash??/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS/i.test((f.text||'')+' '+(f.sub||''));
+  const top=f._spot2||(f._spot2=f.y||freeSpot([260,420,600].map(y=>({x:120,y,w:W-240,h:220})),faces)?.y||260);
+  if(isMoney){const sym=/R\$/.test(f.text)?'R$':/US\$/.test(f.text)?'$':'€';const val=f.text.replace(/≈\s*/,'');
+    return `<div class="money" style="top:${top}px;opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})"><div class="pill"><div class="ic">${sym==='R$'?'R$':sym}</div><div><div class="v">${esc(val)}</div>${f.sub?`<div class="s">${esc(f.sub)}</div>`:''}</div></div></div>`;}
+  if(f.items){const c=f.color?({verde:'#3DFF8B',dourado:'#FFC845',azul:'#2F7BFF',vermelho:'#E8233F'}[f.color]||f.color):'#3DFF8B';
+    const cells=f.items.map((it,i)=>`<div class="cell ${it.hi?'hi':''}"><div class="v">${esc(it.v)}</div><div class="l">${esc(it.l)}</div></div>`).join('');
+    return `<div class="cardv2" style="--c:${c};top:${top}px;opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})"><div class="wrap"><div class="row">${cells}</div>${f.sub?`<div class="foot">${esc(f.sub)}</div>`:''}</div></div>`;}
+  {const c='#FFC845';return `<div class="cardv2" style="--c:${c};top:${top}px;opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})"><div class="wrap"><div class="row"><div class="cell hi"><div class="v" style="font-size:${f.size||96}px">${esc(f.text)}</div>${f.sub?`<div class="l">${esc(f.sub)}</div>`:''}</div></div></div></div>`;}
   return `<div class="num" style="top:${spot.y}px;opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})"><div class="box"><div class="v" style="${f.size?`font-size:${f.size}px`:''}">${esc(f.text)}</div>${f.sub?`<div class="s">${esc(f.sub)}</div>`:''}</div></div>`;
 }
 function postCard(f,ft,lt,s){
