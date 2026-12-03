@@ -1,0 +1,268 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "branco"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "talk",
+ "noCaptions": true,
+ "duration": 61.0,
+ "scenes": [
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/arda_falta.mp4",
+    "start": 7.4,
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.0,
+     "text": "Urgente",
+     "color": "vermelho"
+    },
+    {
+     "type": "sfx",
+     "t": 3.36,
+     "k": "vineboom"
+    }
+   ]
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/arda_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.4
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 4.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/arda_reclama.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.4,
+     "text": "Fora de posição",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/bell_maos_cintura.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.0
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 7.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/bell_mao_rosto.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 6.0,
+     "text": "Simulação",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/mourinho_real.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "dur": 1.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/arda_falta.mp4",
+    "start": 5.3
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/arda_bola.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.0,
+     "text": "Na posição dele",
+     "color": "azul"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_rudiger.mp4",
+    "start": 10.2
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.7,
+     "text": "Özil",
+     "color": "dourado"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_rudiger.mp4",
+    "end": 7.3
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/arda_falta.mp4",
+    "end": 4.6
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.4,
+     "text": "Puskás",
+     "color": "dourado"
+    }
+   ]
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_vini.mp4",
+    "end": 11.4
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "board",
+    "tag": "LALIGA",
+    "home": {
+     "name": "REAL SOCIEDAD",
+     "src": "media/escudo_rsociedad.png",
+     "score": 0
+    },
+    "away": {
+     "name": "REAL MADRID",
+     "src": "media/escudo_real.png",
+     "score": 4
+    }
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_rudiger.mp4",
+    "start": 14.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.3,
+     "items": [
+      {
+       "v": "1",
+       "l": "Gol"
+      },
+      {
+       "v": "2",
+       "l": "Assistências",
+       "hi": true
+      }
+     ],
+     "sub": "contra a Real Sociedad",
+     "color": "dourado"
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/bell_polegar.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.9,
+     "text": "Ponta de novo",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 7.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/arda_grito.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.8
+    }
+   ],
+   "trans": "amarelo"
+  }
+ ],
+ "faces": {
+  "media/arda_serio.jpg": [
+   [
+    1120,
+    440,
+    560,
+    560
+   ]
+  ]
+ }
+}
