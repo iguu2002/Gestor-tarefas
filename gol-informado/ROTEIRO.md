@@ -49,6 +49,8 @@ Se o gancho esconde quem é, a pessoa aparece **pixelada/desfocada** até o nome
 
 **Tom forte é permitido e desejado** (ex.: "uma das maiores traições do futebol", "tapa na cara"): opinião polêmica gera comentário.
 Manter a força do vídeo viral de referência, só reescrevendo com palavras próprias.
+**Tom ácido de opinião é o padrão** (igual aos vídeos gringos de referência): "precisa sair urgente", "foi humilhado", "tá jogando como reserva de várzea", "o clube não merece ele". É opinião provocativa para gerar comentário — não precisa suavizar nem trocar por "talvez".
+Diferença: **opinião ácida pode tudo; fato inventado não.** Números, transferências, falas e lesões continuam verdadeiros (com fonte).
 **O que cortar:** só o que pode gerar cancelamento — preconceito, ofensa pessoal, acusação de crime, fato falso apresentado como verdade.
 
 ## Banco de frases de transição
