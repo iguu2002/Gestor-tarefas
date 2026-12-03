@@ -49,3 +49,4 @@ O Arda Güler precisa sair do Real Madrid. Urgente. Com vinte e um anos, ele já
 
 - arda_falta.mp4: cobrança 0.0 → bola na rede ~4.0 → corte 4.6 (end=4.6); Bellingham na tribuna 5.0–7.2 (usar em "o Bellingham tomou vermelho"); comemoração do Arda 7.5–9.8 (abertura ou "virou o Özil"); replay 10–13.5 reserva.
 - Fotos: arda_serio (círculo), arda_bola, arda_reclama ("jogando fora de posição"), arda_grito (fecho).
+- gol_rudiger.mp4: Arda cobra o escanteio ~3.8, cabeçada e bola na rede ~6.0–6.5, end=7.3 (start ~2.5). Comemoração com o Arda 10–14 reserva.
