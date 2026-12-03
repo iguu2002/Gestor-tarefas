@@ -52,6 +52,9 @@ Guia de roteiro (estrutura, ganchos, marcações de cena): veja [`ROTEIRO.md`](R
 - **Todo valor em dinheiro falado leva card de número + caixa registradora**, inclusive no gancho.
 - **Zoom-out de abertura começa MUITO perto** (1º frame bem fechado) e abre rápido (~0,45s) até a tela normal.
 - **Final volta a aproximar** nos últimos 0,6s, para emendar com a abertura e o loop não parar do nada.
+- **Zoom sem rebote:** cada cena segue um sentido só. Zoom-out = impacto de perto e continua abrindo devagar; zoom-in = impacto de aproximação e continua fechando devagar. Nunca abrir e depois voltar a fechar na mesma cena (exceto o fim do vídeo, que aproxima para o loop).
+- **Títulos travados no lugar** (não seguem o rosto quadro a quadro), entrada pop-in no próprio lugar, frase curta em uma linha só, nunca sobre o rosto.
+- **Placar entra com pops** (`sfx/pop3-5.wav`, pack do canal) em cada escudo e placar.
 - **Abertura sempre com o zoom desfocado + som de zoom (whoosh)** — automático na 1ª cena (`"kb": "in"` ou `"out"` alterna o sentido).
 - **Dinheiro/salário → som de caixa registradora** (`sfx/cash.wav` e `sfx/cash2.wav`, enviados pelo canal, alternando): toca sozinho em cards de número com €, R$, milhões, salário, euros.
 - **Whoosh só em parte das trocas** (nem toda troca tem som). Efeitos sempre discretos, abaixo da narração.
