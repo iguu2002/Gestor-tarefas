@@ -44,3 +44,8 @@ O Arda Güler precisa sair do Real Madrid. Urgente. Com vinte e um anos, ele já
 - Vídeos do jogo: gol do Rüdiger (escanteio), gol de falta do Arda (até a bola entrar), gol do Vini
 - Fotos: Arda (2: uma p/ círculo, uma p/ fecho); Bellingham (1 normal); Bellingham expulso (foto ou vídeo do vermelho); Mourinho (1)
 - PNG: escudos Real (temos) e Real Sociedad (pego vetorial)
+
+## Trechos escolhidos
+
+- arda_falta.mp4: cobrança 0.0 → bola na rede ~4.0 → corte 4.6 (end=4.6); Bellingham na tribuna 5.0–7.2 (usar em "o Bellingham tomou vermelho"); comemoração do Arda 7.5–9.8 (abertura ou "virou o Özil"); replay 10–13.5 reserva.
+- Fotos: arda_serio (círculo), arda_bola, arda_reclama ("jogando fora de posição"), arda_grito (fecho).
