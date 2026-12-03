@@ -311,7 +311,8 @@ function title(f,ft,faces,s,lt,capY,until){
   const ys=f.y?[f.y]:[150,330,520];   // palavras-chave sempre no topo (embaixo ficam os ícones das redes)
   const bands=ys.map(y=>({x:80,y,w:W-160,h:th}));
   const spot=freeSpot(bands.filter(b=>b.y+b.h<capY-20),faces)||bands[0];
-  const k=ft<.22?1.35-0.35*eOut(ft/.22):1,o=clamp(ft/.12)*fadeOut(lt,until,.15);
+  // entrada suave: desliza de cima + leve pop (0,45s), saída com fade
+  const e=eOut(ft/.45),k=0.92+0.08*e,dy=-70*(1-e),o=clamp(ft/.3)*fadeOut(lt,until,.2);
   const size=f.size||(f.text.length>9?Math.max(120,Math.round(220*9/f.text.length)):220);
   // cor e peso por título (combinar com as cores do clube/cena)
   const TC={amarelo:'#FFE14D',dourado:'#FFC845',vermelho:'#E8233F',azul:'#2F7BFF',grena:'#A50044',celeste:'#5EC8FF',verde:'#2EE87A',roxo:'#A855F7',laranja:'#FF7A1A',branco:'#FFFFFF',rosa:'#FF5FA8'};
@@ -326,7 +327,7 @@ function title(f,ft,faces,s,lt,capY,until){
   const longest=Math.max(...lines.map(l=>l.length));
   const sz=f.size||Math.min(190,Math.round(1500/Math.max(4,longest)));
   const txt=lines.map(esc).join('<br>');
-  return `<div class="title" style="top:${spot.y+(th-sz*lines.length)/2}px;font-size:${sz}px;line-height:1.02;${st}opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})">${txt}</div>`;
+  return `<div class="title" style="top:${spot.y+(th-sz*lines.length)/2}px;font-size:${sz}px;line-height:1.02;${st}opacity:${o.toFixed(3)};transform:translateY(${dy.toFixed(1)}px) scale(${k.toFixed(3)})">${txt}</div>`;
 }
 function numberCard(f,ft,faces,lt,s,capY){
   const h=300,ys=[300,520,760,980].map(y=>({x:120,y,w:W-240,h}));
