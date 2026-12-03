@@ -41,3 +41,9 @@ O Mirassol tava perdendo. E passou vinte minutos sem tentar fazer gol. Foi contr
 
 - passes_acelerado.mp4: abertura 3.0–10.0; meio 11.0–19.0; fecho 24.0–30.5 (close do jogador do Mirassol). Pular 0–2.5 (legenda "TÁ BOM PROS DOIS"); apagar "ge".
 - gol_gustavo.mp4: falta 5.6 → cabeçada ~7.5 → bola na rede ~8.2 → comemoração até 9.6 (end=9.6). Replay 12.5–15 de reserva.
+
+## Versão 60s (TikTok monetização) — ~185 palavras
+
+Acréscimos: contexto da tabela antes do gol; o que poderia acontecer se alguém atacasse; paralelo histórico real (Alemanha 1x0 Áustria, Copa de 1982, "Vergonha de Gijón": os dois se classificaram tocando a bola, e depois a FIFA passou a fazer os jogos da última rodada no mesmo horário).
+
+O Mirassol tava perdendo. E passou vinte minutos sem tentar fazer gol. Foi contra o Grêmio, em Porto Alegre, na última rodada do Brasileirão. E os dois times entraram em campo com o mesmo medo: o rebaixamento. Aos vinte e dois do segundo tempo, o Gustavo Martins subiu e fez de cabeça, depois de falta do Marlon. E aí veio o detalhe que mudou tudo: com os outros resultados, aquele um a zero salvava os dois. Se o Mirassol empatasse, ótimo pra ele. Mas se o Grêmio sofresse a virada, podia complicar. E ninguém quis arriscar. O Mirassol começou a tocar a bola da defesa pro meio. E o Grêmio nem foi buscar. Foram cerca de vinte minutos assim, até o apito final. Os dois ficaram na Série A. E a cena rodou o mundo, até na imprensa internacional. E isso lembra uma das partidas mais polêmicas da história: Alemanha e Áustria, na Copa de oitenta e dois. Um a zero que classificava os dois, e o resto do jogo foi só toque de bola. Depois daquilo, a FIFA passou a marcar os jogos da última rodada no mesmo horário. E aí: o que aconteceu em Porto Alegre foi inteligência, ou uma vergonha pro futebol?

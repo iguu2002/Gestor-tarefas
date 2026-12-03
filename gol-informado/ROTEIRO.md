@@ -12,6 +12,9 @@ e dos 2 vídeos de referência de edição (Haaland / Endrick).
 
 Ritmo de narração: ~3,3 palavras por segundo.
 
+**Monetização TikTok: o vídeo precisa ter no mínimo 60 segundos.** Escrever ~185–200 palavras (o corte de silêncios tira ~12%).
+Encher com conteúdo, não com enrolação: contexto (tabela, histórico), consequência, um paralelo/curiosidade real, e só depois a pergunta final.
+
 ## Estrutura (esqueleto)
 
 | % do vídeo | Bloco | O que fazer |
