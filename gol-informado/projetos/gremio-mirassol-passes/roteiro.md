@@ -1,0 +1,38 @@
+# Grêmio x Mirassol: 20 minutos de toque de bola
+
+Formato: Notícia/Opinião (~40s, ~120 palavras). Fonte: matéria enviada pelo canal.
+Fatos: quarta (2/12), Porto Alegre; Gustavo Martins abriu de cabeça aos 22 do 2º tempo, após falta cobrada por Marlon;
+com a combinação de resultados, os dois ficavam fora do rebaixamento; mesmo perdendo, o Mirassol trocou passes por ~20 min entre a defesa e o meio,
+sem buscar o gol, e o Grêmio não pressionou; até os minutos finais; resultado manteve os dois na Série A; repercutiu nas redes e na imprensa internacional.
+Cuidado: não acusar combinação/manipulação (seria acusação de crime). Tom forte no "anti-jogo" e na pergunta.
+
+## Roteiro
+
+1. O Mirassol tava perdendo. E passou vinte minutos sem tentar fazer gol.
+   `[abertura: vídeo da troca de passes (acelerado), com zoom]`
+2. Foi contra o Grêmio, em Porto Alegre, na última rodada do Brasileirão.
+   `[placar: Grêmio 1 x 0 Mirassol]`
+3. Aos vinte e dois do segundo tempo, o Gustavo Martins fez de cabeça, depois de falta do Marlon.
+   `[vídeo: gol do Gustavo Martins — até a bola entrar]`
+4. E aí veio o detalhe: com os outros resultados, aquele placar salvava os dois times do rebaixamento.
+   `[título: SALVOS]`
+5. O Mirassol começou a tocar a bola da defesa pro meio. E o Grêmio nem foi buscar.
+   `[vídeo: troca de passes, outro trecho]`
+6. Foram cerca de vinte minutos assim, até o fim do jogo.
+   `[número: ≈ 20 MINUTOS]`
+7. Os dois ficaram na Série A. E a cena rodou o mundo, até na imprensa internacional.
+   `[vídeo: torcida/jogadores no fim OU print de manchete estrangeira]`
+8. E aí: isso foi inteligência, ou uma vergonha pro futebol?
+   `[vídeo: troca de passes, fecho]`
+
+## Texto corrido (ElevenLabs)
+
+O Mirassol tava perdendo. E passou vinte minutos sem tentar fazer gol. Foi contra o Grêmio, em Porto Alegre, na última rodada do Brasileirão. Aos vinte e dois do segundo tempo, o Gustavo Martins fez de cabeça, depois de falta do Marlon. E aí veio o detalhe: com os outros resultados, aquele placar salvava os dois times do rebaixamento. O Mirassol começou a tocar a bola da defesa pro meio. E o Grêmio nem foi buscar. Foram cerca de vinte minutos assim, até o fim do jogo. Os dois ficaram na Série A. E a cena rodou o mundo, até na imprensa internacional. E aí: isso foi inteligência, ou uma vergonha pro futebol?
+
+## Mídias para buscar (sem repetir nenhuma)
+
+- Vídeo da troca de passes do Mirassol (o acelerado das redes serve) — vou usar 3 trechos diferentes dele
+- Vídeo do gol do Gustavo Martins (até a bola entrar)
+- Fotos: Gustavo Martins comemorando; jogadores do Mirassol (ou do Grêmio) no fim do jogo
+- (opcional) print de manchete de jornal estrangeiro sobre o caso
+- PNG: escudos Grêmio e Mirassol (pego vetoriais)
