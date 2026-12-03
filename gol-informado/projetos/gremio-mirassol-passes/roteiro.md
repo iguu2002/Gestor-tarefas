@@ -36,3 +36,8 @@ O Mirassol tava perdendo. E passou vinte minutos sem tentar fazer gol. Foi contr
 - Fotos: Gustavo Martins comemorando; jogadores do Mirassol (ou do Grêmio) no fim do jogo
 - (opcional) print de manchete de jornal estrangeiro sobre o caso
 - PNG: escudos Grêmio e Mirassol (pego vetoriais)
+
+## Trechos escolhidos
+
+- passes_acelerado.mp4: abertura 3.0–10.0; meio 11.0–19.0; fecho 24.0–30.5 (close do jogador do Mirassol). Pular 0–2.5 (legenda "TÁ BOM PROS DOIS"); apagar "ge".
+- gol_gustavo.mp4: falta 5.6 → cabeçada ~7.5 → bola na rede ~8.2 → comemoração até 9.6 (end=9.6). Replay 12.5–15 de reserva.
