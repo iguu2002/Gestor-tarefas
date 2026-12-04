@@ -25,7 +25,8 @@
    "bg": {
     "type": "clip",
     "src": "media/yamal_atletico.mp4",
-    "start": 83.291
+    "start": 83.291,
+    "cropX": 0.2
    },
    "fx": [],
    "riser": true
@@ -203,9 +204,9 @@
     },
     {
      "type": "sticker",
-     "t": 4.925,
+     "t": 4.3,
      "src": "media/escudo_espanyol.png",
-     "hold": 1.4
+     "hold": 1.25
     }
    ]
   },
