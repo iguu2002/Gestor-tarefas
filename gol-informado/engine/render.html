@@ -302,7 +302,7 @@ function sticker(f,ft,faces,lt,s){
   const yy=f.y||170;
   cands.push({x:W-60-sw,y:yy,w:sw,h:sh},{x:60,y:yy,w:sw,h:sh},{x:W-60-sw,y:620,w:sw,h:sh},{x:60,y:620,w:sw,h:sh});
   const ok=cands.filter(c=>c.x>=30&&c.y>=120&&c.x+c.w<=W-30&&c.y+c.h<CAP_Y-40);
-  const spot=freeSpot(ok,faces)||ok[0];
+  const spot=f._spot||(f._spot=freeSpot(ok,faces)||ok[0]);   // posição travada (não pula com o rosto do vídeo)
   const hold=f.hold||2.6,k=pop(ft,.32),end=Math.min(fadeOut(lt,s.dur,.18),clamp((hold-ft)/.2)),rot=(f.rot??-7)+Math.sin(ft*2.4)*1.5,bob=Math.sin(ft*2)*6;
   const im=f.flag?`node_modules/flag-icons/flags/4x3/${f.flag}.svg`:src(f.src);
   return `<div class="sticker" style="left:${spot.x}px;top:${spot.y+bob}px;transform:scale(${(k*end).toFixed(3)}) rotate(${rot.toFixed(2)}deg)">

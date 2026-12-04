@@ -119,8 +119,9 @@
    "bg": {
     "type": "clip",
     "src": "media/yamal_atletico.mp4",
-    "start": 50.623,
-    "end": 55.6
+    "start": 50.0,
+    "end": 55.0,
+    "cropX": 0.03
    },
    "fx": []
   },

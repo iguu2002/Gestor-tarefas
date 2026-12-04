@@ -121,7 +121,8 @@
     "type": "clip",
     "src": "media/yamal_atletico.mp4",
     "start": 50.2,
-    "end": 55.6
+    "end": 55.0,
+    "cropX": 0.03
    },
    "fx": []
   },
