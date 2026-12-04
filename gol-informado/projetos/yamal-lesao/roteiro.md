@@ -63,3 +63,6 @@ Tem alguma coisa muito errada no futebol. Quem sabe driblar não tem mais o dire
   - 61–63.9 Flick comemorando na área técnica → "o Flick tentou acalmar"
   - 64–70.5 e 74–82.9 jogadas abertas (reserva)
   - 83–85.9 close do rosto do Yamal → "dói de ver"
+- kvara_lesao.mp4 (1024x576, PSG x Barcelona, Champions): plano aberto 0–8; lance perto 12.5–17; replays 17–21; close do drible e queda 21.5–25.5;
+  câmera lenta das pernas (joelho torcendo) 26.5–32.8 (vinheta da UCL em 33) → usar 29.0–32.8 (onde foi a pancada); saindo amparado (TV) 41–51 (reserva)
+- kvara_saindo.mp4 (576x768, celular da torcida): saindo amparado pelos médicos 0–11 → emendar depois do lance
