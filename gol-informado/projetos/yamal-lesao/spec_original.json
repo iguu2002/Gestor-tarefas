@@ -1,0 +1,249 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "azul",
+  "vermelho"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "alias",
+ "noCaptions": true,
+ "duration": 67.6,
+ "scenes": [
+  {
+   "dur": 6.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 3.0,
+    "kb": "out"
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 83.0
+   },
+   "fx": [],
+   "riser": true
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/kvara_lesao.mp4",
+    "start": 17.0,
+    "cropX": 0.55
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/kvara_lesao.mp4",
+    "end": 32.6,
+    "cropX": 0.45
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.3,
+     "text": "Ligamento",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/kvara_saindo.mp4",
+    "start": 1.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 5.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/doku.mp4",
+    "start": 1.0,
+    "speed": 0.85,
+    "delogo": [
+     248,
+     540,
+     92,
+     22
+    ]
+   },
+   "fx": [],
+   "trans": "laranja"
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/yamal_foto.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "dur": 4.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "end": 37.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.5,
+     "text": "Cones",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 50.2,
+    "end": 55.6
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 61.2
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 25.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 0.0,
+    "speed": 0.64
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.6,
+     "text": "Lesão",
+     "color": "vermelho"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/yamal_maos_cintura.jpg",
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.0,
+     "text": "Só em 2027",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 5.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 64.0
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "t": 1.0,
+     "src": "media/escudo_celta.png",
+     "hold": 0.55
+    },
+    {
+     "type": "sticker",
+     "t": 1.6,
+     "src": "media/escudo_malaga.png",
+     "hold": 0.55
+    },
+    {
+     "type": "sticker",
+     "t": 2.2,
+     "src": "media/escudo_rsociedad.png",
+     "hold": 1.6
+    },
+    {
+     "type": "sticker",
+     "t": 5.0,
+     "src": "media/escudo_espanyol.png",
+     "hold": 1.4
+    }
+   ]
+  },
+  {
+   "dur": 6.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/yamal_aponta.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.3,
+     "text": "Pubalgia",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 6.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 42.0
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 74.0
+   },
+   "fx": []
+  }
+ ]
+}

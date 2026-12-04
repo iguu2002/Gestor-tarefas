@@ -50,7 +50,8 @@ for sc in spec['scenes']:
     if b['type'] == 'split':
         for k in ('left', 'right'):
             if b.get(k) and b[k].get('t'): b[k]['t'] = round(T(a0 + b[k]['t']) - n0, 3)
-    if b['type'] == 'clip': b['start'] = round(b.get('start', 0) + lost * b.get('speed', 1), 3)
+    # clipe com "end" (lance de gol): o motor calcula o início pelo fim, então só mexe no start se ele existir
+    if b['type'] == 'clip' and not ('end' in b and 'start' not in b): b['start'] = round(b.get('start', 0) + lost * b.get('speed', 1), 3)
 spec['audio'] = out_audio; spec.pop('captions', None); spec.pop('duration', None)
 json.dump(spec, open(os.path.join(P, 'spec.json'), 'w'), ensure_ascii=False, indent=1)
 print(f'{len(cuts)} silêncios cortados: {dur:.1f}s -> {T(dur):.1f}s')
