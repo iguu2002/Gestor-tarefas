@@ -69,3 +69,5 @@ Tem alguma coisa muito errada no futebol. Quem sabe driblar não tem mais o dire
 - doku.mp4 (576x576, compilação): marca "SHOW'DBOLA" embaixo no centro → delogo [248,540,92,22]
   - 1.0–5.9 drible em close pelo City (contra o Liverpool) → "dribla igual o Neymar dos tempos de Santos"
   - reservas: 18–21.9 (Bélgica, close), 32–34.9 (City, close), 39–42 (close)
+- Fotos: yamal_foto (círculo, "o Yamal era um dos últimos dessa espécie"); yamal_maos_cintura ("não é a primeira vez… pubalgia");
+  yamal_aponta ("com dezenove anos, o Barcelona tem que escolher"). A 1ª foto do último envio é repetida (= yamal_foto).
