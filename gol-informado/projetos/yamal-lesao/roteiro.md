@@ -21,8 +21,8 @@ Corrigido da transcrição: "Doku temporada acabou" NÃO confirmado (lesões em 
    `[foto: Yamal]`
 6. Contra o Atlético de Madrid, ele tratava três, quatro marcadores como se fossem cones de treino.
    `[vídeo: dribles do Yamal no jogo] [título: Cones]`
-7. Fez gol, ajudou na vitória por dois a um... e pouco depois caiu no meio do campo.
-   `[vídeo: gol do Yamal até a bola na rede] [vídeo/foto: Yamal no chão / saindo]`
+7. Fez gol, ajudou na vitória por dois a um... e pouco depois foi substituído.
+   `[vídeo: gol do Yamal até a bola na rede] [foto: yamal_foto.jpg (círculo)]`
 8. O Flick tentou acalmar: disse que era cansaço, troca por precaução.
    `[vídeo/foto: Flick]`
 9. Mas aí veio o exame: lesão na parte de trás da coxa direita.
@@ -40,7 +40,7 @@ Corrigido da transcrição: "Doku temporada acabou" NÃO confirmado (lesões em 
 
 ## Texto corrido (ElevenLabs)
 
-Tem alguma coisa muito errada no futebol. Quem sabe driblar não tem mais o direito de ficar em campo. E o que aconteceu com o Lamine Yamal dói de ver. Primeiro foi o Kvaratskhelia. Um dos jogadores mais divertidos do mundo rompeu o ligamento do joelho e só volta na próxima temporada. O Doku, que dribla igual o Neymar dos tempos de Santos, vive entrando e saindo do departamento médico. O Yamal era um dos últimos dessa espécie. Contra o Atlético de Madrid, ele tratava três, quatro marcadores como se fossem cones de treino. Fez gol, ajudou na vitória por dois a um... e pouco depois caiu no meio do campo. O Flick tentou acalmar: disse que era cansaço, troca por precaução. Mas aí veio o exame: lesão na parte de trás da coxa direita. Resultado: o Yamal não joga mais em 2026. Fica fora contra Celta, Málaga e Real Sociedad, e só deve voltar em janeiro, contra o Espanyol. E não é a primeira vez. Ano passado foi a pubalgia. O corpo dele já vem pedindo socorro faz tempo. Com dezenove anos, o Barcelona tem que escolher: proteger o garoto ou continuar espremendo até quebrar. E aí: o calendário tá matando o drible no futebol?
+Tem alguma coisa muito errada no futebol. Quem sabe driblar não tem mais o direito de ficar em campo. E o que aconteceu com o Lamine Yamal dói de ver. Primeiro foi o Kvaratskhelia. Um dos jogadores mais divertidos do mundo rompeu o ligamento do joelho e só volta na próxima temporada. O Doku, que dribla igual o Neymar dos tempos de Santos, vive entrando e saindo do departamento médico. O Yamal era um dos últimos dessa espécie. Contra o Atlético de Madrid, ele tratava três, quatro marcadores como se fossem cones de treino. Fez gol, ajudou na vitória por dois a um... e pouco depois foi substituído. O Flick tentou acalmar: disse que era cansaço, troca por precaução. Mas aí veio o exame: lesão na parte de trás da coxa direita. Resultado: o Yamal não joga mais em 2026. Fica fora contra Celta, Málaga e Real Sociedad, e só deve voltar em janeiro, contra o Espanyol. E não é a primeira vez. Ano passado foi a pubalgia. O corpo dele já vem pedindo socorro faz tempo. Com dezenove anos, o Barcelona tem que escolher: proteger o garoto ou continuar espremendo até quebrar. E aí: o calendário tá matando o drible no futebol?
 
 ## Mídias para buscar (sem repetir nenhuma)
 
@@ -54,7 +54,7 @@ Tem alguma coisa muito errada no futebol. Quem sabe driblar não tem mais o dire
 - yamal_atletico.mp4 (576x576, 86s, compilação):
   - 0.0–2.9 Yamal com as mãos na cabeça + costas "LAMINE YAMAL" (repete em 71–73.9: usar só um)
   - 3–14 arrancada/drible (plano aberto) → fecho
-  - 15–17.9 Yamal sentado no gramado (close) → "caiu no meio do campo"
+  - 15–17.9 Yamal sentado no gramado (close): NÃO é a lesão (ele só foi substituído), não usar como lesão
   - 25–26.9 Yamal de costas com companheiros
   - 27–37.5 arrancada passando por vários (plano aberto) → "cones de treino"
   - 38–41.9 Yamal close correndo → abertura (pixelado)
