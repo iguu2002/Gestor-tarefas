@@ -18,6 +18,14 @@ spec.scenes.forEach((s,i)=>{
   const sp=s.bg.speed||1;
   const cvr=s.bg.cropX!=null?`scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}:(iw-${W})*${s.bg.cropX}:(ih-${H})/2`:COVER;
   const cr=s.bg.crop?`crop=${s.bg.crop.join(':')},`:'';const dl=(s.bg.crop?cr:'')+(s.bg.delogo?`delogo=x=${s.bg.delogo[0]}:y=${s.bg.delogo[1]}:w=${s.bg.delogo[2]}:h=${s.bg.delogo[3]},`:'');
+  if(s.bg.hd){  // vídeo de baixa resolução: recorta o 9:16 na resolução original e passa Real-ESRGAN 4x quadro a quadro (com cache)
+    const X=s.bg.cropX??0.5,key=require('crypto').createHash('md5').update(JSON.stringify([s.bg.src,s.bg.start,sp,s.dur,s.bg.crop,s.bg.delogo,X,fps])).digest('hex').slice(0,12);
+    const hd=path.join(cache,'hd',key),raw=path.join(hd,'raw'),up=path.join(hd,'up');
+    if(!fs.existsSync(path.join(hd,'ok'))){fs.mkdirSync(raw,{recursive:true});
+      ff(['-ss',String(s.bg.start||0),'-t',String(s.dur*sp+0.2),'-i',path.join(proj,s.bg.src),'-an','-vf',`${dl}setpts=PTS/${sp},fps=${fps},crop='min(iw,ih*9/16)':'min(ih,iw*16/9)':'(iw-ow)*${X}':'(ih-oh)/2'`,path.join(raw,'%04d.png')]);
+      execFileSync('python3',[path.join(__dirname,'upscale_dir.py'),raw,up],{stdio:'inherit'});fs.writeFileSync(path.join(hd,'ok'),'');}
+    for(const f of fs.readdirSync(up))fs.copyFileSync(path.join(up,f),path.join(d,f));
+  } else
   ff(['-ss',String(s.bg.start||0),'-t',String(s.dur*sp+0.2),'-i',path.join(proj,s.bg.src),'-an','-vf',`${dl}setpts=PTS/${sp},fps=${fps},${cvr}`,'-q:v','3',path.join(d,'%04d.jpg')]);
   s._n=fs.readdirSync(d).length;
 });

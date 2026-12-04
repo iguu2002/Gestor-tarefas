@@ -14,9 +14,10 @@
    "dur": 6.343,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "start": 3.457,
-    "kb": "out"
+    "src": "media/yamal_dribles.mp4",
+    "start": 25.457,
+    "kb": "out",
+    "hd": true
    },
    "fx": []
   },
@@ -26,7 +27,8 @@
     "type": "clip",
     "src": "media/yamal_atletico.mp4",
     "start": 83.291,
-    "cropX": 0.2
+    "cropX": 0.2,
+    "hd": true
    },
    "fx": [],
    "riser": true
@@ -102,8 +104,9 @@
    "dur": 4.9,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "end": 37.0
+    "src": "media/yamal_dribles.mp4",
+    "start": 18.0,
+    "hd": true
    },
    "fx": [
     {
@@ -118,10 +121,11 @@
    "dur": 3.177,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "start": 50.0,
-    "end": 55.0,
-    "cropX": 0.03
+    "src": "media/yamal_gol.mp4",
+    "start": 17.723,
+    "end": 22.0,
+    "cropX": 0.25,
+    "hd": true
    },
    "fx": []
   },
@@ -130,7 +134,8 @@
    "bg": {
     "type": "clip",
     "src": "media/yamal_atletico.mp4",
-    "start": 61.321
+    "start": 61.321,
+    "hd": true
    },
    "fx": []
   },
@@ -139,7 +144,8 @@
    "bg": {
     "type": "clip",
     "src": "media/yamal_atletico.mp4",
-    "start": 25.205
+    "start": 25.205,
+    "hd": true
    },
    "fx": []
   },
@@ -149,7 +155,8 @@
     "type": "clip",
     "src": "media/yamal_atletico.mp4",
     "start": 0.22,
-    "speed": 0.64
+    "speed": 0.64,
+    "hd": true
    },
    "fx": [
     {
@@ -181,8 +188,9 @@
    "dur": 5.589,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "start": 64.311
+    "src": "media/yamal_dribles.mp4",
+    "start": 12.311,
+    "hd": true
    },
    "fx": [
     {
@@ -205,7 +213,7 @@
     },
     {
      "type": "sticker",
-     "t": 4.3,
+     "t": 4.325,
      "src": "media/escudo_espanyol.png",
      "hold": 1.25
     }
@@ -231,8 +239,10 @@
    "dur": 5.804,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "start": 42.396
+    "src": "media/yamal_gol.mp4",
+    "start": 11.341,
+    "speed": 0.86,
+    "hd": true
    },
    "fx": [],
    "trans": "azul"
@@ -241,8 +251,9 @@
    "dur": 3.684,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "start": 74.116
+    "src": "media/yamal_dribles.mp4",
+    "start": 35.116,
+    "hd": true
    },
    "fx": []
   }

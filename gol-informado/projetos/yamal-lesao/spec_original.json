@@ -15,9 +15,10 @@
    "dur": 6.8,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "start": 3.0,
-    "kb": "out"
+    "src": "media/yamal_dribles.mp4",
+    "start": 25.0,
+    "kb": "out",
+    "hd": true
    },
    "fx": []
   },
@@ -27,7 +28,8 @@
     "type": "clip",
     "src": "media/yamal_atletico.mp4",
     "start": 83.0,
-    "cropX": 0.2
+    "cropX": 0.2,
+    "hd": true
    },
    "fx": [],
    "riser": true
@@ -103,8 +105,9 @@
    "dur": 4.9,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "end": 37.0
+    "src": "media/yamal_dribles.mp4",
+    "start": 18.0,
+    "hd": true
    },
    "fx": [
     {
@@ -119,10 +122,11 @@
    "dur": 3.6,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "start": 50.2,
-    "end": 55.0,
-    "cropX": 0.03
+    "src": "media/yamal_gol.mp4",
+    "start": 17.3,
+    "end": 22.0,
+    "cropX": 0.25,
+    "hd": true
    },
    "fx": []
   },
@@ -131,7 +135,8 @@
    "bg": {
     "type": "clip",
     "src": "media/yamal_atletico.mp4",
-    "start": 61.2
+    "start": 61.2,
+    "hd": true
    },
    "fx": []
   },
@@ -140,7 +145,8 @@
    "bg": {
     "type": "clip",
     "src": "media/yamal_atletico.mp4",
-    "start": 25.0
+    "start": 25.0,
+    "hd": true
    },
    "fx": []
   },
@@ -150,7 +156,8 @@
     "type": "clip",
     "src": "media/yamal_atletico.mp4",
     "start": 0.0,
-    "speed": 0.64
+    "speed": 0.64,
+    "hd": true
    },
    "fx": [
     {
@@ -182,8 +189,9 @@
    "dur": 5.9,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "start": 64.0
+    "src": "media/yamal_dribles.mp4",
+    "start": 12.0,
+    "hd": true
    },
    "fx": [
     {
@@ -232,8 +240,10 @@
    "dur": 6.2,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "start": 42.0
+    "src": "media/yamal_gol.mp4",
+    "start": 11.0,
+    "speed": 0.86,
+    "hd": true
    },
    "fx": [],
    "trans": "azul"
@@ -242,8 +252,9 @@
    "dur": 3.8,
    "bg": {
     "type": "clip",
-    "src": "media/yamal_atletico.mp4",
-    "start": 74.0
+    "src": "media/yamal_dribles.mp4",
+    "start": 35.0,
+    "hd": true
    },
    "fx": []
   }
