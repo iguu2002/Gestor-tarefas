@@ -35,6 +35,7 @@ Tudo é renderizado em código: HTML/CSS animado no Chromium (Playwright), quadr
 - **1ª cena = a pessoa/assunto** (vídeo ou foto), nunca só escudo. Se o gancho esconde o nome: pixelado até revelar.
 - **Abertura aprovada pelo canal:** a 1ª cena entra com zoom + desfoque que vai revelando a imagem nas primeiras palavras. Manter; variar entre zoom-in (`"kb": "in"`) e zoom-out (`"kb": "out"`) de vídeo para vídeo.
 - **Foto sempre preenche 100% da tela** (recorte + upscale). Foto pequena: `python3 engine/upscale.py foto.jpg saida.jpg` (Real-ESRGAN 4x, modelo em `engine/models/`). Nada de faixa desfocada em cima/embaixo nem card pequeno.
+- **Vídeo de baixa resolução (TikTok, 576px):** usar `"hd": true` no clipe — o motor recorta o 9:16 na resolução original e passa Real-ESRGAN 4x em cada quadro (lento, ~3s por quadro, fica em cache em `.cache/hd/`). Melhor ainda: pedir a fonte em 1080p.
 - **Nenhuma foto repetida no mesmo vídeo.** Se faltar imagem, pedir mais ao canal antes de montar.
 - **Pessoa pouco conhecida** (dirigente, presidente): preferir vídeo de entrevista/lance em vez de foto parada.
 - **Cards/gráficos ficam na tela até o fim da fala correspondente** (não cortar no meio para uma foto rápida).
