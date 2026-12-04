@@ -48,3 +48,18 @@ Tem alguma coisa muito errada no futebol. Quem sabe driblar não tem mais o dire
   Kvaratskhelia (drible ou lance da lesão), Doku driblando, Flick (entrevista ou beira do campo)
 - Fotos: Yamal (3 diferentes: uma normal p/ círculo, uma triste/mão na coxa, uma no banco ou cabisbaixo)
 - Escudos: Celta, Málaga, Real Sociedad (já temos), Espanyol — eu pego vetorial
+
+## Trechos escolhidos
+
+- yamal_atletico.mp4 (576x576, 86s, compilação):
+  - 0.0–2.9 Yamal com as mãos na cabeça + costas "LAMINE YAMAL" (repete em 71–73.9: usar só um)
+  - 3–14 arrancada/drible (plano aberto) → fecho
+  - 15–17.9 Yamal sentado no gramado (close) → "caiu no meio do campo"
+  - 25–26.9 Yamal de costas com companheiros
+  - 27–37.5 arrancada passando por vários (plano aberto) → "cones de treino"
+  - 38–41.9 Yamal close correndo → abertura (pixelado)
+  - 42–48.9 comemoração do Yamal, sorrindo → "ajudou na vitória"
+  - 49–55.8 GOL do Yamal (drible 49–52, chute 52.5, bola na rede ~54.8–55.5); câmera da rede 56–60.9 (reserva)
+  - 61–63.9 Flick comemorando na área técnica → "o Flick tentou acalmar"
+  - 64–70.5 e 74–82.9 jogadas abertas (reserva)
+  - 83–85.9 close do rosto do Yamal → "dói de ver"
