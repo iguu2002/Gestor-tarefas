@@ -20,18 +20,7 @@
    "fx": []
   },
   {
-   "dur": 3.4,
-   "bg": {
-    "type": "clip",
-    "src": "media/yuri_penalti.mp4",
-    "start": 15.0,
-    "hd": true
-   },
-   "fx": [],
-   "riser": true
-  },
-  {
-   "dur": 6.35,
+   "dur": 9.75,
    "bg": {
     "type": "photo",
     "src": "media/yuri_ouvido.jpg",
@@ -40,17 +29,17 @@
    "fx": [
     {
      "type": "circle",
-     "t": 0.3
+     "t": 0.4
     },
     {
      "type": "sticker",
-     "t": 3.6,
+     "t": 7.0,
      "src": "media/escudo_westham.png",
      "hold": 0.7
     },
     {
      "type": "sticker",
-     "t": 4.4,
+     "t": 7.8,
      "src": "media/escudo_atalanta.png",
      "hold": 1.4
     }
@@ -78,7 +67,8 @@
      "text": "4 meses",
      "color": "vermelho"
     }
-   ]
+   ],
+   "trans": "laranja"
   },
   {
    "dur": 6.25,
@@ -104,7 +94,8 @@
      "text": "11 de dezembro",
      "color": "laranja"
     }
-   ]
+   ],
+   "trans": "azul"
   },
   {
    "dur": 7.7,
@@ -184,7 +175,8 @@
      "text": "79 gols",
      "color": "amarelo"
     }
-   ]
+   ],
+   "trans": "amarelo"
   },
   {
    "dur": 4.25,
@@ -242,7 +234,7 @@
     ]
    },
    "fx": [],
-   "trans": "azul"
+   "trans": "laranja"
   },
   {
    "dur": 5.35,
@@ -280,7 +272,7 @@
      "color": "verde"
     }
    ],
-   "trans": "amarelo"
+   "trans": "azul"
   },
   {
    "dur": 4.98,
@@ -291,7 +283,8 @@
     "hd": true,
     "speed": 0.45
    },
-   "fx": []
+   "fx": [],
+   "trans": "vermelho"
   }
  ]
 }

@@ -49,7 +49,7 @@ Guia de roteiro (estrutura, ganchos, marcações de cena): veja [`ROTEIRO.md`](R
 ## Sons e transições do canal
 
 - `engine/sfx/`: **marker** (lápis, sempre junto do círculo), **riser_metallic** (troca de cena logo depois do gancho; `"riser": true` na cena seguinte), whoosh1-3, pop1-2. Recortados dos packs enviados pelo canal.
-- `engine/transicoes/`: film burn / light leak (laranja, azul, vermelho, amarelo), aplicados em modo *screen* no começo da cena com `"trans": "laranja"`. Usar em algumas trocas, não em todas; alternar com o punch-in. **Cada film burn toca o próprio som** (`sfx/burn_*.wav`), nunca whoosh por cima.
+- `engine/transicoes/`: film burn / light leak (laranja, azul, vermelho, amarelo), aplicados em modo *screen* no começo da cena com `"trans": "laranja"`. Usar em umas 6–7 trocas por vídeo (dá estilo), não em todas; alternar com o punch-in. **Cada film burn toca o próprio som** (`sfx/burn_*.wav`), nunca whoosh por cima.
 - **Todo valor em dinheiro falado leva card de número + caixa registradora**, inclusive no gancho.
 - **Zoom-out de abertura começa MUITO perto** (1º frame bem fechado) e abre rápido (~0,45s) até a tela normal.
 - **Final volta a aproximar** nos últimos 0,6s, para emendar com a abertura e o loop não parar do nada.
