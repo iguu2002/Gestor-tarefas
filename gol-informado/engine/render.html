@@ -320,7 +320,7 @@ function title(f,ft,faces,s,lt,capY,until){
   // cor e peso por título (combinar com as cores do clube/cena)
   const TC={amarelo:'#FFE14D',dourado:'#FFC845',vermelho:'#E8233F',azul:'#2F7BFF',grena:'#A50044',celeste:'#5EC8FF',verde:'#2EE87A',roxo:'#A855F7',laranja:'#FF7A1A',branco:'#FFFFFF',rosa:'#FF5FA8'};
   const col=TC[f.color]||f.color,heavy=f.font==='black';
-  const st=(col?`color:${col};-webkit-text-stroke:9px color-mix(in srgb,${col} 18%,#000);text-shadow:0 0 26px color-mix(in srgb,${col} 75%,transparent),0 0 70px color-mix(in srgb,${col} 40%,transparent),0 12px 26px rgba(0,0,0,.6);`:'')
+  const st=(col?`color:${col};-webkit-text-stroke:5px color-mix(in srgb,${col} 15%,#000);paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.55);`:'')
     +`font-family:Barlow;font-weight:800;letter-spacing:0;`;
   // texto longo quebra em 2 linhas equilibradas; tamanho pela linha mais longa
   let lines=[f.text];

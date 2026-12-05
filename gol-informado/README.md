@@ -11,7 +11,7 @@ Tudo é renderizado em código: HTML/CSS animado no Chromium (Playwright), quadr
 | Legenda | **Padrão atual: sem legenda no vídeo** (`"noCaptions": true`); o canal coloca as legendas no CapCut. A marca d'água fica fixa embaixo. |
 | Legenda (opcional, motor) | **Uma palavra por vez (single word)**, centralizada (um pouco abaixo do meio, desviando de rosto e escudo), Baloo 2 ExtraBold 128px, branca com contorno preto. Pop com rastro pequeno. Destaques alternam entre a cor do canal e a cor alternativa do vídeo (`altColor`); **dinheiro sempre em verde**. Gerada por `legendas.py`. |
 | Títulos | Cor e peso variam com a cena: usar a cor do clube/foto (`"color": "vermelho"`, azul, grena, celeste...) e `"font": "black"` (Archivo Black, mais grossa) quando pedir mais impacto. Sempre cor sólida + glow da mesma cor. |
-| Títulos (v3, atual) | **Barlow Condensed ExtraBold**, sem caps lock ("Estratégia", "Do nada"), cor viva sólida, glow só coadjuvante. **Sempre no topo da tela** (embaixo ficam os ícones das redes). |
+| Títulos (v3, atual) | **Barlow Condensed ExtraBold**, sem caps lock ("Estratégia", "Do nada"), cor viva sólida, **clean: sem glow** (só contorno fino escuro + sombra suave). **Número/estatística nunca vira título: usa o card de estatística** (`"type":"number"`). **Sempre no topo da tela** (embaixo ficam os ícones das redes). |
 | Cards (v2) | **Estatística:** quadradinhos compactos lado a lado (valor + rótulo), o destaque na cor da cena, rodapé opcional ("em 18 jogos") — `{"type":"number","items":[{"v":"5","l":"Gols"},{"v":"10","l":"Assistências","hi":true}],"sub":"em 18 jogos"}`. **Dinheiro:** pílula verde clean com ícone da moeda e brilho leve (automático quando tem €/R$/milhões). Pequenos, sem tampar a tela. |
 | Títulos (atual) | **Montserrat ExtraBold**, cor sólida da cena + glow da mesma cor. **Uma palavra só** por título; se precisar de frase, não usar título. Evitar tela só com fundo + texto: preferir foto/vídeo. |
 | Títulos (base) | Anton, dourado **sólido** com glow suave da mesma cor (nunca branco com brilho colorido). Entram com impacto (escala 1.35 → 1) |
@@ -105,3 +105,8 @@ Veja `projetos/exemplo/spec.json`. Cada cena tem:
   - `{ "type": "pixelate", "until": 1.25 }`
 
 Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`).
+
+### Ritmo e material (regras do Yuri Alberto)
+- **Lance de gol em velocidade normal**, sempre até a bola entrar. Câmera lenta só em comemoração curta, nunca no chute.
+- **Foto não segura cena longa** (máx. ~3,5s). Se faltar material para não repetir nem esticar foto, **pedir mais fotos/vídeos antes de montar**.
+- Cena de clipe não pode cair em trecho morto (gente na área sem lance): conferir o trecho que sobra depois do corte de silêncios.
