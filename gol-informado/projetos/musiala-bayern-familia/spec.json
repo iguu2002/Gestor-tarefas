@@ -1,0 +1,1070 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado",
+  "branco"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "alias",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 3.018,
+   "bg": {
+    "type": "clip",
+    "src": "media/musiala_desmaio.mp4",
+    "start": 9.382,
+    "kb": "out",
+    "zoom": [
+     1.5,
+     1.6
+    ],
+    "zoomAt": [
+     540,
+     1500
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.6,
+     "text": "TRAIÇÃO",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1250
+    },
+    {
+     "type": "sfx",
+     "t": 1.65,
+     "k": "vineboom"
+    }
+   ]
+  },
+  {
+   "dur": 2.867,
+   "bg": {
+    "type": "clip",
+    "src": "media/musiala_desmaio.mp4",
+    "start": 1.333,
+    "zoom": [
+     1.9,
+     2.1
+    ],
+    "zoomAt": [
+     400,
+     280
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.837,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_bayern.png",
+    "imgW": 440,
+    "y": 820
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.0,
+     "text": "SALÁRIO",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1250
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 5.878,
+   "bg": {
+    "type": "photo",
+    "src": "media/musiala_close.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.4
+    },
+    {
+     "type": "title",
+     "t": 3.568,
+     "text": "NEUROLÓGICA",
+     "font": "black",
+     "color": "dourado",
+     "y": 1350
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 4.844,
+   "bg": {
+    "type": "photo",
+    "src": "media/rummenigge.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.24
+    }
+   ]
+  },
+  {
+   "dur": 3.271,
+   "bg": {
+    "type": "photo",
+    "src": "media/musiala_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.8,
+     "text": "≈ €25 MI POR ANO",
+     "y": 1300,
+     "size": 112
+    }
+   ]
+  },
+  {
+   "dur": 5.29,
+   "bg": {
+    "type": "photo",
+    "src": "media/carvajal_aplaude.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.306
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.654,
+   "bg": {
+    "type": "photo",
+    "src": "media/abidal_taca.jpg",
+    "zoom": [
+     1.5,
+     1.6
+    ],
+    "zoomAt": [
+     980,
+     600
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.798,
+   "bg": {
+    "type": "photo",
+    "src": "media/abidal_taca.jpg",
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.056,
+     "text": "CAPITÃO",
+     "font": "black",
+     "color": "azul",
+     "y": 1450
+    }
+   ]
+  },
+  {
+   "dur": 4.229,
+   "bg": {
+    "type": "clip",
+    "src": "media/musiala_desmaio.mp4",
+    "start": 15.0,
+    "zoom": [
+     1.5,
+     1.6
+    ],
+    "zoomAt": [
+     540,
+     1550
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.246,
+     "text": "FAMÍLIA",
+     "font": "black",
+     "color": "dourado",
+     "y": 600
+    },
+    {
+     "type": "title",
+     "t": 2.412,
+     "text": "INVESTIMENTO",
+     "font": "black",
+     "color": "vermelho",
+     "y": 600
+    }
+   ]
+  },
+  {
+   "dur": 2.673,
+   "bg": {
+    "type": "photo",
+    "src": "media/musiala_aponta.jpg",
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "amarelo"
+  }
+ ],
+ "captions": [
+  {
+   "t": 0.0,
+   "end": 0.34,
+   "text": "Essa",
+   "sw": true
+  },
+  {
+   "t": 0.34,
+   "end": 0.6,
+   "text": "pode",
+   "sw": true
+  },
+  {
+   "t": 0.6,
+   "end": 0.88,
+   "text": "ser",
+   "sw": true
+  },
+  {
+   "t": 0.88,
+   "end": 1.04,
+   "text": "uma",
+   "sw": true
+  },
+  {
+   "t": 1.04,
+   "end": 1.26,
+   "text": "das",
+   "sw": true
+  },
+  {
+   "t": 1.26,
+   "end": 1.9,
+   "text": "maiores",
+   "sw": true
+  },
+  {
+   "t": 1.9,
+   "end": 2.34,
+   "text": "traições",
+   "sw": true
+  },
+  {
+   "t": 2.34,
+   "end": 2.52,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 2.52,
+   "end": 3.058,
+   "text": "futebol",
+   "sw": true
+  },
+  {
+   "t": 3.058,
+   "end": 3.218,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 3.218,
+   "end": 3.718,
+   "text": "Musiala",
+   "sw": true
+  },
+  {
+   "t": 3.718,
+   "end": 4.318,
+   "text": "desmaiou",
+   "sw": true
+  },
+  {
+   "t": 4.318,
+   "end": 4.558,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 4.558,
+   "end": 4.818,
+   "text": "campo",
+   "sw": true
+  },
+  {
+   "t": 4.818,
+   "end": 5.378,
+   "text": "duas",
+   "sw": true
+  },
+  {
+   "t": 5.378,
+   "end": 5.965,
+   "text": "vezes",
+   "sw": true
+  },
+  {
+   "t": 5.965,
+   "end": 6.045,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 6.045,
+   "end": 6.285,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 6.285,
+   "end": 6.565,
+   "text": "resposta",
+   "sw": true
+  },
+  {
+   "t": 6.565,
+   "end": 6.825,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 6.825,
+   "end": 6.925,
+   "text": "veio",
+   "sw": true
+  },
+  {
+   "t": 6.925,
+   "end": 7.145,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 7.145,
+   "end": 7.425,
+   "text": "dentro",
+   "sw": true
+  },
+  {
+   "t": 7.425,
+   "end": 7.665,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 7.665,
+   "end": 7.905,
+   "text": "Bayern",
+   "sw": true
+  },
+  {
+   "t": 7.905,
+   "end": 8.205,
+   "text": "foi",
+   "sw": true
+  },
+  {
+   "t": 8.205,
+   "end": 8.825,
+   "text": "questionar",
+   "sw": true
+  },
+  {
+   "t": 8.825,
+   "end": 9.045,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 9.045,
+   "end": 9.365,
+   "text": "salário",
+   "sw": true
+  },
+  {
+   "t": 9.365,
+   "end": 9.822,
+   "text": "dele",
+   "sw": true
+  },
+  {
+   "t": 9.822,
+   "end": 10.042,
+   "text": "Depois",
+   "sw": true
+  },
+  {
+   "t": 10.042,
+   "end": 10.282,
+   "text": "dos",
+   "sw": true
+  },
+  {
+   "t": 10.282,
+   "end": 10.942,
+   "text": "episódios",
+   "sw": true
+  },
+  {
+   "t": 10.942,
+   "end": 11.202,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 11.202,
+   "end": 11.462,
+   "text": "revelou",
+   "sw": true
+  },
+  {
+   "t": 11.462,
+   "end": 11.662,
+   "text": "um",
+   "sw": true
+  },
+  {
+   "t": 11.662,
+   "end": 12.37,
+   "text": "diagnóstico",
+   "sw": true
+  },
+  {
+   "t": 12.37,
+   "end": 12.61,
+   "text": "uma",
+   "sw": true
+  },
+  {
+   "t": 12.61,
+   "end": 13.31,
+   "text": "disfunção",
+   "sw": true
+  },
+  {
+   "t": 13.31,
+   "end": 14.27,
+   "text": "neurológica",
+   "sw": true
+  },
+  {
+   "t": 14.27,
+   "end": 14.37,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 14.37,
+   "end": 14.63,
+   "text": "segundo",
+   "sw": true
+  },
+  {
+   "t": 14.63,
+   "end": 14.91,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 14.91,
+   "end": 15.13,
+   "text": "é",
+   "sw": true
+  },
+  {
+   "t": 15.13,
+   "end": 15.64,
+   "text": "tratável",
+   "sw": true
+  },
+  {
+   "t": 15.64,
+   "end": 15.8,
+   "text": "Mas",
+   "sw": true
+  },
+  {
+   "t": 15.8,
+   "end": 15.96,
+   "text": "no",
+   "sw": true
+  },
+  {
+   "t": 15.96,
+   "end": 16.16,
+   "text": "meio",
+   "sw": true
+  },
+  {
+   "t": 16.16,
+   "end": 16.82,
+   "text": "disso",
+   "sw": true
+  },
+  {
+   "t": 16.82,
+   "end": 16.92,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 16.92,
+   "end": 17.597,
+   "text": "Rummenigge",
+   "sw": true
+  },
+  {
+   "t": 17.597,
+   "end": 17.857,
+   "text": "ex",
+   "sw": true
+  },
+  {
+   "t": 17.857,
+   "end": 18.417,
+   "text": "-presidente",
+   "sw": true
+  },
+  {
+   "t": 18.417,
+   "end": 18.617,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 18.617,
+   "end": 18.957,
+   "text": "hoje",
+   "sw": true
+  },
+  {
+   "t": 18.957,
+   "end": 19.377,
+   "text": "presidente",
+   "sw": true
+  },
+  {
+   "t": 19.377,
+   "end": 19.677,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 19.677,
+   "end": 19.857,
+   "text": "honra",
+   "sw": true
+  },
+  {
+   "t": 19.857,
+   "end": 20.017,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 20.017,
+   "end": 20.664,
+   "text": "Bayern",
+   "sw": true
+  },
+  {
+   "t": 20.664,
+   "end": 21.024,
+   "text": "questionou",
+   "sw": true
+  },
+  {
+   "t": 21.024,
+   "end": 21.744,
+   "text": "publicamente",
+   "sw": true
+  },
+  {
+   "t": 21.744,
+   "end": 21.944,
+   "text": "se",
+   "sw": true
+  },
+  {
+   "t": 21.944,
+   "end": 22.164,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 22.164,
+   "end": 22.324,
+   "text": "vale",
+   "sw": true
+  },
+  {
+   "t": 22.324,
+   "end": 22.444,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 22.444,
+   "end": 22.624,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 22.624,
+   "end": 22.906,
+   "text": "ganha",
+   "sw": true
+  },
+  {
+   "t": 22.906,
+   "end": 23.206,
+   "text": "Agora",
+   "sw": true
+  },
+  {
+   "t": 23.206,
+   "end": 23.761,
+   "text": "compara",
+   "sw": true
+  },
+  {
+   "t": 23.761,
+   "end": 23.981,
+   "text": "Quando",
+   "sw": true
+  },
+  {
+   "t": 23.981,
+   "end": 24.141,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 24.141,
+   "end": 24.581,
+   "text": "Carvajal",
+   "sw": true
+  },
+  {
+   "t": 24.581,
+   "end": 25.061,
+   "text": "rompeu",
+   "sw": true
+  },
+  {
+   "t": 25.061,
+   "end": 25.161,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 25.161,
+   "end": 25.786,
+   "text": "ligamento",
+   "sw": true
+  },
+  {
+   "t": 25.786,
+   "end": 25.906,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 25.906,
+   "end": 26.086,
+   "text": "Real",
+   "sw": true
+  },
+  {
+   "t": 26.086,
+   "end": 26.346,
+   "text": "Madrid",
+   "sw": true
+  },
+  {
+   "t": 26.346,
+   "end": 26.966,
+   "text": "renovou",
+   "sw": true
+  },
+  {
+   "t": 26.966,
+   "end": 27.186,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 27.186,
+   "end": 27.506,
+   "text": "contrato",
+   "sw": true
+  },
+  {
+   "t": 27.506,
+   "end": 27.726,
+   "text": "dele",
+   "sw": true
+  },
+  {
+   "t": 27.726,
+   "end": 28.246,
+   "text": "poucos",
+   "sw": true
+  },
+  {
+   "t": 28.246,
+   "end": 28.486,
+   "text": "dias",
+   "sw": true
+  },
+  {
+   "t": 28.486,
+   "end": 29.039,
+   "text": "depois",
+   "sw": true
+  },
+  {
+   "t": 29.039,
+   "end": 29.199,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 29.199,
+   "end": 29.399,
+   "text": "quando",
+   "sw": true
+  },
+  {
+   "t": 29.399,
+   "end": 29.539,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 29.539,
+   "end": 29.899,
+   "text": "Abidal",
+   "sw": true
+  },
+  {
+   "t": 29.899,
+   "end": 30.339,
+   "text": "enfrentou",
+   "sw": true
+  },
+  {
+   "t": 30.339,
+   "end": 30.539,
+   "text": "um",
+   "sw": true
+  },
+  {
+   "t": 30.539,
+   "end": 31.099,
+   "text": "câncer",
+   "sw": true
+  },
+  {
+   "t": 31.099,
+   "end": 31.259,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 31.259,
+   "end": 31.659,
+   "text": "Barcelona",
+   "sw": true
+  },
+  {
+   "t": 31.659,
+   "end": 32.019,
+   "text": "ficou",
+   "sw": true
+  },
+  {
+   "t": 32.019,
+   "end": 32.179,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 32.179,
+   "end": 32.379,
+   "text": "lado",
+   "sw": true
+  },
+  {
+   "t": 32.379,
+   "end": 32.734,
+   "text": "dele",
+   "sw": true
+  },
+  {
+   "t": 32.734,
+   "end": 32.874,
+   "text": "Na",
+   "sw": true
+  },
+  {
+   "t": 32.874,
+   "end": 33.134,
+   "text": "final",
+   "sw": true
+  },
+  {
+   "t": 33.134,
+   "end": 33.334,
+   "text": "da",
+   "sw": true
+  },
+  {
+   "t": 33.334,
+   "end": 33.654,
+   "text": "Champions",
+   "sw": true
+  },
+  {
+   "t": 33.654,
+   "end": 33.854,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 33.854,
+   "end": 34.735,
+   "text": "2011",
+   "sw": true
+  },
+  {
+   "t": 34.735,
+   "end": 34.875,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 34.875,
+   "end": 35.175,
+   "text": "Puyol",
+   "sw": true
+  },
+  {
+   "t": 35.175,
+   "end": 35.575,
+   "text": "passou",
+   "sw": true
+  },
+  {
+   "t": 35.575,
+   "end": 35.735,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 35.735,
+   "end": 36.195,
+   "text": "braçadeira",
+   "sw": true
+  },
+  {
+   "t": 36.195,
+   "end": 36.375,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 36.375,
+   "end": 36.575,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 36.575,
+   "end": 37.035,
+   "text": "levantar",
+   "sw": true
+  },
+  {
+   "t": 37.035,
+   "end": 37.195,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 37.195,
+   "end": 37.563,
+   "text": "taça",
+   "sw": true
+  },
+  {
+   "t": 37.563,
+   "end": 37.723,
+   "text": "Tem",
+   "sw": true
+  },
+  {
+   "t": 37.723,
+   "end": 38.023,
+   "text": "clube",
+   "sw": true
+  },
+  {
+   "t": 38.023,
+   "end": 38.283,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 38.283,
+   "end": 38.423,
+   "text": "trata",
+   "sw": true
+  },
+  {
+   "t": 38.423,
+   "end": 38.923,
+   "text": "jogador",
+   "sw": true
+  },
+  {
+   "t": 38.923,
+   "end": 39.183,
+   "text": "como",
+   "sw": true
+  },
+  {
+   "t": 39.183,
+   "end": 39.849,
+   "text": "família",
+   "sw": true
+  },
+  {
+   "t": 39.849,
+   "end": 39.949,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 39.949,
+   "end": 40.069,
+   "text": "tem",
+   "sw": true
+  },
+  {
+   "t": 40.069,
+   "end": 40.389,
+   "text": "clube",
+   "sw": true
+  },
+  {
+   "t": 40.389,
+   "end": 40.689,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 40.689,
+   "end": 40.829,
+   "text": "trata",
+   "sw": true
+  },
+  {
+   "t": 40.829,
+   "end": 41.069,
+   "text": "como",
+   "sw": true
+  },
+  {
+   "t": 41.069,
+   "end": 41.731,
+   "text": "investimento",
+   "sw": true
+  },
+  {
+   "t": 41.731,
+   "end": 41.891,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 41.891,
+   "end": 42.157,
+   "text": "aí",
+   "sw": true
+  },
+  {
+   "t": 42.157,
+   "end": 42.277,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 42.277,
+   "end": 42.397,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 42.397,
+   "end": 42.617,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 42.617,
+   "end": 42.857,
+   "text": "Bayern",
+   "sw": true
+  },
+  {
+   "t": 42.857,
+   "end": 43.297,
+   "text": "deveria",
+   "sw": true
+  },
+  {
+   "t": 43.297,
+   "end": 43.617,
+   "text": "fazer",
+   "sw": true
+  },
+  {
+   "t": 43.617,
+   "end": 43.817,
+   "text": "com",
+   "sw": true
+  },
+  {
+   "t": 43.817,
+   "end": 43.857,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 43.857,
+   "end": 44.648,
+   "text": "Musiala?",
+   "sw": true
+  }
+ ],
+ "duration": 44.9
+}
