@@ -19,7 +19,7 @@
    "fx": []
   },
   {
-   "dur": 8.923,
+   "dur": 2.968,
    "bg": {
     "type": "photo",
     "src": "media/yuri_ouvido.jpg",
@@ -28,21 +28,35 @@
    "fx": [
     {
      "type": "circle",
-     "t": 0.4
-    },
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "dur": 5.955,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_penalti.mp4",
+    "start": 12.344,
+    "hd": true,
+    "speed": 0.87,
+    "cropX": 0.12
+   },
+   "fx": [
     {
      "type": "sticker",
-     "t": 6.469,
+     "t": 3.201,
      "src": "media/escudo_westham.png",
      "hold": 0.7
     },
     {
      "type": "sticker",
-     "t": 7.269,
+     "t": 4.001,
      "src": "media/escudo_atalanta.png",
      "hold": 1.4
     }
-   ]
+   ],
+   "riser": true
   },
   {
    "dur": 3.27,
@@ -61,10 +75,16 @@
    },
    "fx": [
     {
-     "type": "title",
-     "t": 0.684,
-     "text": "4 meses",
-     "color": "vermelho"
+     "type": "number",
+     "t": 0.6,
+     "items": [
+      {
+       "v": "4",
+       "l": "Meses de atraso",
+       "hi": true
+      }
+     ],
+     "sub": "direito de imagem"
     }
    ],
    "trans": "laranja"
@@ -101,9 +121,8 @@
    "bg": {
     "type": "clip",
     "src": "media/yuri_penalti.mp4",
-    "start": 2.788,
-    "hd": true,
-    "speed": 0.45
+    "start": 3.141,
+    "hd": true
    },
    "fx": []
   },
@@ -152,9 +171,9 @@
    "bg": {
     "type": "clip",
     "src": "media/yuri_penalti.mp4",
-    "start": 12.247,
+    "start": 18.547,
     "hd": true,
-    "cropX": 0.12
+    "cropX": 0.05
    },
    "fx": []
   },
@@ -163,16 +182,25 @@
    "bg": {
     "type": "clip",
     "src": "media/yuri_penalti.mp4",
-    "start": 6.371,
+    "start": 21.815,
     "hd": true,
-    "cropX": 0.2
+    "speed": 0.85
    },
    "fx": [
     {
-     "type": "title",
-     "t": 0.6,
-     "text": "79 gols",
-     "color": "amarelo"
+     "type": "number",
+     "t": 0.5,
+     "items": [
+      {
+       "v": "79+",
+       "l": "Gols pelo Timão",
+       "hi": true
+      },
+      {
+       "v": "2024",
+       "l": "Artilheiro do BR"
+      }
+     ]
     }
    ],
    "trans": "amarelo"
@@ -193,10 +221,24 @@
    },
    "fx": [
     {
-     "type": "title",
+     "type": "number",
      "t": 1.608,
-     "text": "11 em 40",
-     "color": "vermelho"
+     "items": [
+      {
+       "v": "40",
+       "l": "Jogos"
+      },
+      {
+       "v": "11",
+       "l": "Gols",
+       "hi": true
+      },
+      {
+       "v": "5",
+       "l": "Assist."
+      }
+     ],
+     "sub": "em 2026"
     }
    ]
   },
@@ -221,9 +263,8 @@
    "bg": {
     "type": "clip",
     "src": "media/yuri_penalti.mp4",
-    "start": 26.244,
+    "start": 26.394,
     "hd": true,
-    "speed": 0.62,
     "cropX": 0.7,
     "delogo": [
      492,
@@ -239,11 +280,9 @@
    "dur": 4.954,
    "bg": {
     "type": "clip",
-    "src": "media/yuri_penalti.mp4",
-    "start": 18.257,
-    "hd": true,
-    "speed": 0.65,
-    "cropX": 0.05
+    "src": "media/yuri_pedalada.mp4",
+    "start": 0.396,
+    "hd": true
    },
    "fx": [
     {
@@ -252,16 +291,17 @@
      "text": "Máquina de gol",
      "color": "azul"
     }
-   ]
+   ],
+   "trans": "azul"
   },
   {
    "dur": 3.055,
    "bg": {
     "type": "clip",
-    "src": "media/yuri_penalti.mp4",
-    "start": 30.054,
+    "src": "media/yuri_pedalada.mp4",
+    "start": 13.152,
     "hd": true,
-    "speed": 0.88
+    "speed": 0.44
    },
    "fx": [
     {
@@ -270,17 +310,15 @@
      "text": "Seleção",
      "color": "verde"
     }
-   ],
-   "trans": "azul"
+   ]
   },
   {
    "dur": 4.69,
    "bg": {
     "type": "clip",
-    "src": "media/yuri_penalti.mp4",
-    "start": 21.631,
-    "hd": true,
-    "speed": 0.45
+    "src": "media/yuri_pedalada.mp4",
+    "start": 7.29,
+    "hd": true
    },
    "fx": [],
    "trans": "vermelho"
