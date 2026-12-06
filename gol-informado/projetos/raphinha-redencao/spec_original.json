@@ -1,0 +1,325 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "azul",
+  "vermelho"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "alias",
+ "noCaptions": true,
+ "duration": 61.1,
+ "scenes": [
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/raphinha_comemora.mp4",
+    "start": 0.0,
+    "hd": true,
+    "kb": "out"
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_corrida.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.4
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/raphinha_2425.mp4",
+    "start": 27.0,
+    "hd": true,
+    "cropX": 0.6
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.3,
+     "items": [
+      {
+       "v": "30+",
+       "l": "Gols",
+       "hi": true
+      },
+      {
+       "v": "3",
+       "l": "Títulos"
+      }
+     ],
+     "sub": "temporada 2024/25"
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/dembele_bola_de_ouro.jpg",
+    "kb": "in",
+    "box": [
+     166,
+     1037,
+     470,
+     470
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.8,
+     "target": "box",
+     "color": "dourado"
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/raphinha_2425.mp4",
+    "start": 46.5,
+    "hd": true,
+    "speed": 0.75
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.5,
+     "text": "Lesões",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_casaco.jpg",
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 1.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol1_celta.mp4",
+    "start": 17.0,
+    "hd": true,
+    "speed": 0.82
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/raphinha_2425.mp4",
+    "start": 14.0,
+    "hd": true
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.0,
+     "text": "Centroavante",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/raphinha_2425.mp4",
+    "start": 58.6,
+    "hd": true
+   },
+   "fx": [],
+   "trans": "laranja"
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol1_celta.mp4",
+    "start": 11.3,
+    "hd": true,
+    "cropX": 0.82
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "board",
+    "tag": "LALIGA · 15ª RODADA",
+    "home": {
+     "name": "BARCELONA",
+     "src": "media/escudo_barcelona.png",
+     "score": 4
+    },
+    "away": {
+     "name": "CELTA",
+     "src": "media/escudo_celta.png",
+     "score": 1
+    }
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol2_celta.mp4",
+    "start": 0.6,
+    "hd": true
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.3,
+     "items": [
+      {
+       "v": "100",
+       "l": "Gols pelo Barça",
+       "hi": true
+      }
+     ]
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_beija_camisa.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.6,
+     "items": [
+      {
+       "v": "130",
+       "l": "Rivaldo"
+      },
+      {
+       "v": "105",
+       "l": "Neymar"
+      },
+      {
+       "v": "105",
+       "l": "Evaristo"
+      },
+      {
+       "v": "100",
+       "l": "Raphinha",
+       "hi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol1_celta.mp4",
+    "start": 14.5,
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe.jpg",
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.6,
+     "items": [
+      {
+       "v": "2",
+       "l": "Pichichis",
+       "hi": true
+      }
+     ],
+     "sub": "24/25 e 25/26"
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol1_celta.mp4",
+    "start": 27.6,
+    "hd": true,
+    "cropX": 0.75
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.5,
+     "items": [
+      {
+       "v": "21",
+       "l": "Raphinha",
+       "hi": true
+      },
+      {
+       "v": "14",
+       "l": "Mbappé"
+      }
+     ],
+     "sub": "gols na LaLiga"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_grito.jpg",
+    "kb": "in"
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/raphinha_comemora.mp4",
+    "start": 7.0,
+    "hd": true
+   },
+   "fx": [],
+   "trans": "vermelho"
+  }
+ ]
+}
