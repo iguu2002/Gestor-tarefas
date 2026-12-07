@@ -113,3 +113,8 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - **Círculo pega o rosto inteiro**: nunca encolhe para caber na tela (o motor agora garante raio mínimo do tamanho do rosto). Para o círculo, escolher foto com o rosto longe da borda.
 - **Decupagem apertada**: cortar as pausas da narração (`cortar_silencios.py --min 0.2 --manter 0.15 --db -32`) e cenas de ~1,5–3s. Ritmo vale mais que bater 60s.
 - **Gol: mostrar o jogador chutando e a bola entrando.** Se a câmera principal não mostra o jogador, usar o replay/ângulo que mostra; conferir o `cropX` quadro a quadro no momento do chute e da rede.
+
+### Escudos (v2, atual)
+- **Sem quadrado branco.** Escudo solto, grande (~380px; 330px quando são dois juntos, lado a lado), **embaixo da área da legenda** (centro em y≈1470), com **pop-in suave** (cresce de 55% com leve overshoot), **flutuando em onda** (sobe/desce e balança bem devagar), **contorno branco fino + sombra** atrás para não ficar seco.
+- Spec: `{ "type": "sticker", "t": 1.0, "src": "media/escudo_x.png", "hold": 1.6 }` (opcional `"y"`, `"size"`). O quadrado antigo só com `"boxed": true` ou quando tem `label`.
+- Escudos que aparecem ao mesmo tempo se alinham sozinhos lado a lado.

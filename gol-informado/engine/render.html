@@ -29,6 +29,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 .wm{position:absolute;left:0;right:0;text-align:center;font-family:Archivo;font-size:30px;letter-spacing:6px;color:rgba(255,255,255,.26)}
 /* figurinha */
 .sticker{position:absolute;width:300px;transform-origin:50% 50%}
+.crest{position:absolute;object-fit:contain;transform-origin:50% 50%;filter:drop-shadow(0 0 2px rgba(255,255,255,.95)) drop-shadow(0 0 1px rgba(255,255,255,.9)) drop-shadow(0 16px 26px rgba(0,0,0,.6)) drop-shadow(0 4px 8px rgba(0,0,0,.45))}
 .sticker .card{background:#fff;border-radius:26px;padding:14px;display:flex;align-items:center;justify-content:center;height:240px;
   box-shadow:0 0 0 6px var(--pri),0 0 34px color-mix(in srgb,var(--pri) 60%,transparent),0 18px 30px rgba(0,0,0,.5)}
 .sticker img{display:block;max-width:100%;max-height:100%;border-radius:10px}
@@ -296,6 +297,7 @@ window.render=async(T)=>{
   ov.innerHTML=html;
 };
 function sticker(f,ft,faces,lt,s){
+  if(f.src&&!f.label&&!f.boxed)return crest(f,ft,lt,s);
   const sw=300,sh=f.label?240+18+100:240;
   const cands=[];
   for(const fc of faces)cands.push({x:fc.x+fc.w/2-sw/2,y:fc.y-sh-40,w:sw,h:sh});
@@ -307,6 +309,17 @@ function sticker(f,ft,faces,lt,s){
   const im=f.flag?`node_modules/flag-icons/flags/4x3/${f.flag}.svg`:src(f.src);
   return `<div class="sticker" style="left:${spot.x}px;top:${spot.y+bob}px;transform:scale(${(k*end).toFixed(3)}) rotate(${rot.toFixed(2)}deg)">
     <div class="card"><img src="${im}"></div>${f.label?`<div class="label">${esc(f.label)}</div>`:''}</div>`;
+}
+// escudo solto (sem quadrado branco): grande, embaixo da legenda, pop-in suave + flutuando em onda, sombra e contorno leve
+function crest(f,ft,lt,s){
+  const hold=f.hold||2.6,end=Math.min(fadeOut(lt,s.dur,.25),clamp((hold+.3-ft)/.3));if(end<=0)return '';
+  const grp=s.fx.filter(g=>g.type==='sticker'&&g.src&&!g.label&&!g.boxed&&g.t<f.t+(f.hold||2.6)+.3&&f.t<g.t+(g.hold||2.6)+.3);
+  const n=grp.length,i=grp.indexOf(f),sz=f.size||(n>1?330:380),gap=60;
+  const cx=W/2+(i-(n-1)/2)*(sz+gap),cy=f.y||1470;
+  const e=1-Math.pow(1-clamp(ft/.55),3),over=Math.sin(clamp(ft/.55)*Math.PI)*0.06;
+  const k=(0.55+0.45*e+over)*(0.85+0.15*end),o=clamp(ft/.25)*end;
+  const bob=Math.sin(ft*2.1+i*1.3)*14,rot=Math.sin(ft*1.5+i)*3.5;
+  return `<img class="crest" src="${src(f.src)}" style="left:${(cx-sz/2).toFixed(1)}px;top:${(cy-sz/2+bob).toFixed(1)}px;width:${sz}px;height:${sz}px;opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)}) rotate(${rot.toFixed(2)}deg)">`;
 }
 function title(f,ft,faces,s,lt,capY,until){
   const th=230;
