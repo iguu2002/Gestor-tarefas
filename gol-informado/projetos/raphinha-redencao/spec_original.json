@@ -12,7 +12,7 @@
  "duration": 61.1,
  "scenes": [
   {
-   "dur": 4.7,
+   "dur": 2.4,
    "bg": {
     "type": "clip",
     "src": "media/raphinha_comemora.mp4",
@@ -23,32 +23,42 @@
    "fx": []
   },
   {
-   "dur": 3.9,
+   "dur": 2.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/raphinha_2425.mp4",
+    "start": 0.0,
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.6,
    "bg": {
     "type": "photo",
-    "src": "media/raphinha_corrida.jpg",
+    "src": "media/raphinha_punho_alto.jpg",
     "kb": "in"
    },
    "fx": [
     {
      "type": "circle",
-     "t": 1.4
+     "t": 1.2
     }
    ]
   },
   {
-   "dur": 3.3,
+   "dur": 2.6,
    "bg": {
     "type": "clip",
     "src": "media/raphinha_2425.mp4",
-    "start": 27.0,
+    "start": 27.5,
     "hd": true,
     "cropX": 0.6
    },
    "fx": [
     {
      "type": "number",
-     "t": 0.3,
+     "t": 1.3,
      "items": [
       {
        "v": "30+",
@@ -65,7 +75,17 @@
    ]
   },
   {
-   "dur": 4.0,
+   "dur": 2.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/raphinha_2425.mp4",
+    "start": 22.0,
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.9,
    "bg": {
     "type": "photo",
     "src": "media/dembele_bola_de_ouro.jpg",
@@ -106,14 +126,24 @@
    ]
   },
   {
-   "dur": 4.4,
+   "dur": 1.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/raphinha_2425.mp4",
+    "start": 49.4,
+    "hd": true
+   },
+   "fx": [],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 2.9,
    "bg": {
     "type": "photo",
     "src": "media/raphinha_casaco.jpg",
     "kb": "in"
    },
-   "fx": [],
-   "trans": "vermelho"
+   "fx": []
   },
   {
    "dur": 1.7,
@@ -159,9 +189,9 @@
    "bg": {
     "type": "clip",
     "src": "media/gol1_celta.mp4",
-    "start": 11.3,
+    "start": 29.4,
     "hd": true,
-    "cropX": 0.82
+    "cropX": 0.3
    },
    "fx": []
   },
@@ -184,17 +214,17 @@
    "fx": []
   },
   {
-   "dur": 3.6,
+   "dur": 3.1,
    "bg": {
     "type": "clip",
     "src": "media/gol2_celta.mp4",
-    "start": 0.6,
+    "start": 1.55,
     "hd": true
    },
    "fx": [
     {
      "type": "number",
-     "t": 1.3,
+     "t": 1.2,
      "items": [
       {
        "v": "100",
@@ -207,7 +237,17 @@
    "trans": "azul"
   },
   {
-   "dur": 4.1,
+   "dur": 1.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol2_celta.mp4",
+    "start": 8.6,
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.9,
    "bg": {
     "type": "photo",
     "src": "media/raphinha_beija_camisa.jpg",
@@ -216,7 +256,7 @@
    "fx": [
     {
      "type": "number",
-     "t": 1.6,
+     "t": 0.5,
      "items": [
       {
        "v": "130",
@@ -260,7 +300,7 @@
    "fx": [
     {
      "type": "number",
-     "t": 1.6,
+     "t": 1.0,
      "items": [
       {
        "v": "2",
@@ -278,10 +318,9 @@
    "dur": 4.2,
    "bg": {
     "type": "clip",
-    "src": "media/gol1_celta.mp4",
-    "start": 27.6,
-    "hd": true,
-    "cropX": 0.75
+    "src": "media/raphinha_2425.mp4",
+    "start": 66.0,
+    "hd": true
    },
    "fx": [
     {

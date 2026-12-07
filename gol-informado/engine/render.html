@@ -367,7 +367,7 @@ function circle(f,ft,regions,bgType){
   const cxp=fc.x+fc.w/2,cyp=fc.y+fc.h/2;
   let r=Math.max(fc.w,fc.h)*(isBox?0.95:0.66);r=Math.max(r,isBox?70:120);
   const sw=Math.round(clamp(r*0.11,16,30)),m=10+sw/2;
-  r=Math.min(r,cxp-m,W-m-cxp,cyp-m,H-m-cyp);
+  const rMin=isBox?0:Math.max(fc.w,fc.h)*0.62;r=Math.max(Math.min(r,cxp-m,W-m-cxp,cyp-m,H-m-cyp),rMin);   // nunca encolhe a ponto de pegar só parte do rosto
   const C=2*Math.PI*r,pad=sw+14,S=2*(r+pad);
   const RING={branco:'#F4F4F4',grena:'#A50044',celeste:'#5EC8FF',dourado:'#FFC845',roxo:'#A855F7',azul:'#2F8CFF',verde:'#7CFF2B',vermelho:'#FF3B4E',laranja:'#FF7A1A',ciano:'#22D3EE',rosa:'#FF4FA3'};
   const pal=SPEC.ringColors||(SPEC.ringColor?[SPEC.ringColor]:null);

@@ -110,3 +110,6 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - **Lance de gol em velocidade normal**, sempre até a bola entrar. Câmera lenta só em comemoração curta, nunca no chute.
 - **Foto não segura cena longa** (máx. ~3,5s). Se faltar material para não repetir nem esticar foto, **pedir mais fotos/vídeos antes de montar**.
 - Cena de clipe não pode cair em trecho morto (gente na área sem lance): conferir o trecho que sobra depois do corte de silêncios.
+- **Círculo pega o rosto inteiro**: nunca encolhe para caber na tela (o motor agora garante raio mínimo do tamanho do rosto). Para o círculo, escolher foto com o rosto longe da borda.
+- **Decupagem apertada**: cortar as pausas da narração (`cortar_silencios.py --min 0.2 --manter 0.15 --db -32`) e cenas de ~1,5–3s. Ritmo vale mais que bater 60s.
+- **Gol: mostrar o jogador chutando e a bola entrando.** Se a câmera principal não mostra o jogador, usar o replay/ângulo que mostra; conferir o `cropX` quadro a quadro no momento do chute e da rede.
