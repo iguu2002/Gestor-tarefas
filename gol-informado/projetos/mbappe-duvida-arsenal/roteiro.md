@@ -16,7 +16,7 @@ Só da matéria enviada: "primeira vez no banco na temporada" e Arsenal com 11 p
    `[foto: Mbappé (círculo)] [escudos: Arsenal, Real Madrid]`
 3. Contra o Athletic Bilbao, ele começou no banco por causa de uma dor muscular na perna esquerda.
    `[foto: Mbappé no banco / sério] [título: Perna esquerda]`
-4. O Mourinho segurou o quanto deu. Mas com o Tchouaméni expulso e o time atrás no placar, mandou o francês pro jogo.
+4. O Mourinho segurou o quanto deu. Mas com o Tchouaméni expulso e o jogo complicado, mandou o francês pro jogo.
    `[vídeo: Mourinho na beira do campo] [vídeo: Tchouaméni expulso]`
 5. Resultado: só uns vinte minutos em campo, porque os médicos avisaram que ele não aguentava mais que isso.
    `[vídeo: Mbappé entrando / em campo] [card: 20 minutos]`
@@ -37,7 +37,7 @@ Só da matéria enviada: "primeira vez no banco na temporada" e Arsenal com 11 p
 
 ## Texto corrido (ElevenLabs)
 
-O Real Madrid pode chegar em Londres sem o seu maior jogador. O Kylian Mbappé virou dúvida pro jogo contra o Arsenal, quarta-feira, pela Champions. Contra o Athletic Bilbao, ele começou no banco por causa de uma dor muscular na perna esquerda. O Mourinho segurou o quanto deu. Mas com o Tchouaméni expulso e o time atrás no placar, mandou o francês pro jogo. Resultado: só uns vinte minutos em campo, porque os médicos avisaram que ele não aguentava mais que isso. Empate em um a um, e o Real ficou oito pontos atrás do Barcelona na LaLiga. E depois do jogo, o próprio Mourinho jogou o balde de água fria: não dá pra garantir o Mbappé contra o Arsenal. Sem ele, o Real perde o cara que transforma qualquer contra-ataque em gol. E pior: o Arsenal do Arteta marca em bloco e pressiona alto. Sem a velocidade do Mbappé, ninguém faz essa defesa recuar. Aí sobra tudo pro Vinícius, que provavelmente vai ter que jogar mais por dentro. O Real lidera a Champions com cem por cento de aproveitamento. Mas sem o Mbappé, essa invencibilidade corre risco em Londres. E aí: sem o Mbappé, o Real Madrid ganha do Arsenal?
+O Real Madrid pode chegar em Londres sem o seu maior jogador. O Kylian Mbappé virou dúvida pro jogo contra o Arsenal, quarta-feira, pela Champions. Contra o Athletic Bilbao, ele começou no banco por causa de uma dor muscular na perna esquerda. O Mourinho segurou o quanto deu. Mas com o Tchouaméni expulso e o jogo complicado, mandou o francês pro jogo. Resultado: só uns vinte minutos em campo, porque os médicos avisaram que ele não aguentava mais que isso. Empate em um a um, e o Real ficou oito pontos atrás do Barcelona na LaLiga. E depois do jogo, o próprio Mourinho jogou o balde de água fria: não dá pra garantir o Mbappé contra o Arsenal. Sem ele, o Real perde o cara que transforma qualquer contra-ataque em gol. E pior: o Arsenal do Arteta marca em bloco e pressiona alto. Sem a velocidade do Mbappé, ninguém faz essa defesa recuar. Aí sobra tudo pro Vinícius, que provavelmente vai ter que jogar mais por dentro. O Real lidera a Champions com cem por cento de aproveitamento. Mas sem o Mbappé, essa invencibilidade corre risco em Londres. E aí: sem o Mbappé, o Real Madrid ganha do Arsenal?
 
 ## Mídias para buscar (sem repetir nenhuma)
 
