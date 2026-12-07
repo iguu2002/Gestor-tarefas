@@ -285,8 +285,9 @@
    "bg": {
     "type": "clip",
     "src": "media/gol1_celta.mp4",
-    "start": 14.5,
-    "hd": true
+    "start": 20.0,
+    "hd": true,
+    "speed": 0.75
    },
    "fx": []
   },
@@ -356,7 +357,7 @@
    "bg": {
     "type": "clip",
     "src": "media/raphinha_comemora.mp4",
-    "start": 7.0,
+    "start": 8.2,
     "hd": true
    },
    "fx": [],
