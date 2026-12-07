@@ -6,10 +6,10 @@
   "vermelho"
  ],
  "watermark": "GOL INFORMADO",
- "audio": "media/narracao.mp3",
+ "audio": "media/narracao.wav",
  "music": "alias",
  "noCaptions": true,
- "duration": 61.1,
+ "duration": 67.37,
  "scenes": [
   {
    "dur": 2.4,
@@ -316,7 +316,7 @@
    "trans": "amarelo"
   },
   {
-   "dur": 4.2,
+   "dur": 4.0,
    "bg": {
     "type": "clip",
     "src": "media/raphinha_2425.mp4",
@@ -344,7 +344,45 @@
    "trans": "azul"
   },
   {
-   "dur": 2.6,
+   "dur": 2.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/raphinha_2425.mp4",
+    "start": 75.0,
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.37,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_punhos.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.6,
+     "items": [
+      {
+       "v": "45",
+       "l": "Barcelona",
+       "hi": true
+      },
+      {
+       "v": "36",
+       "l": "Real Madrid"
+      }
+     ],
+     "sub": "pontos na LaLiga",
+     "y": 1250
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 2.8,
    "bg": {
     "type": "photo",
     "src": "media/raphinha_grito.jpg",

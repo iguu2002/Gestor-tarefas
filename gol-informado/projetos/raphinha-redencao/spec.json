@@ -284,7 +284,7 @@
    "bg": {
     "type": "clip",
     "src": "media/gol1_celta.mp4",
-    "start": 20.4,
+    "start": 20.319,
     "hd": true,
     "speed": 0.75
    },
@@ -319,7 +319,7 @@
    "bg": {
     "type": "clip",
     "src": "media/raphinha_2425.mp4",
-    "start": 66.44,
+    "start": 66.24,
     "hd": true
    },
    "fx": [
@@ -343,7 +343,45 @@
    "trans": "azul"
   },
   {
-   "dur": 2.509,
+   "dur": 2.594,
+   "bg": {
+    "type": "clip",
+    "src": "media/raphinha_2425.mp4",
+    "start": 75.306,
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.259,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_punhos.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.6,
+     "items": [
+      {
+       "v": "45",
+       "l": "Barcelona",
+       "hi": true
+      },
+      {
+       "v": "36",
+       "l": "Real Madrid"
+      }
+     ],
+     "sub": "pontos na LaLiga",
+     "y": 1250
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 2.51,
    "bg": {
     "type": "photo",
     "src": "media/raphinha_grito.jpg",
@@ -356,7 +394,7 @@
    "bg": {
     "type": "clip",
     "src": "media/raphinha_comemora.mp4",
-    "start": 9.0,
+    "start": 8.977,
     "hd": true
    },
    "fx": [],
