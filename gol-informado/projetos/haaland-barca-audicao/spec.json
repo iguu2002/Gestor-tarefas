@@ -1,0 +1,306 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "azul",
+  "celeste"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_a.mp4",
+    "start": 2.0,
+    "kb": "out"
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.781,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_2.mp4",
+    "start": 0.219
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/haaland_palmas.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 1.666,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_2.mp4",
+    "start": 6.334
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2034",
+       "l": "contrato com o City",
+       "hi": true
+      }
+     ],
+     "sub": "sem multa rescisória",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 2.155,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_b.mp4",
+    "start": 2.245,
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.876,
+   "bg": {
+    "type": "photo",
+    "src": "media/guardiola.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "114",
+       "l": "de 115 acusações",
+       "hi": true
+      }
+     ],
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 2.525,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_b.mp4",
+    "start": 17.275
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.719,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_b.mp4",
+    "start": 10.081
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.275,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_b.mp4",
+    "start": 12.825
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Rebaixamento?",
+     "color": "vermelho",
+     "t": 2.4
+    }
+   ],
+   "trans": "vermelho",
+   "riser": true
+  },
+  {
+   "dur": 2.972,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_a.mp4",
+    "start": 6.728
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 1.86,
+     "hold": 1.3
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/flick_bracos.jpg",
+    "kb": "in"
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.21,
+   "bg": {
+    "type": "photo",
+    "src": "media/flick_sorriso.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Três vezes sim",
+     "color": "dourado",
+     "t": 1.206,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 1.537,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_a.mp4",
+    "start": 20.363
+   },
+   "fx": [],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_2.mp4",
+    "start": 9.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.325,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_a.mp4",
+    "start": 26.375
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_city.png",
+     "t": 0.3,
+     "hold": 2.2
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 1.45,
+     "hold": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 2.464,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_b.mp4",
+    "start": 22.036
+   },
+   "fx": [],
+   "trans": "laranja"
+  },
+  {
+   "dur": 1.668,
+   "bg": {
+    "type": "photo",
+    "src": "media/haaland_bracos.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Audição",
+     "color": "dourado",
+     "t": 0,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.857,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_1.mp4",
+    "start": 0.243
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.468,
+   "bg": {
+    "type": "photo",
+    "src": "media/haaland_serio.jpg",
+    "kb": "in"
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.014,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_1.mp4",
+    "start": 5.886
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.285,
+   "bg": {
+    "type": "photo",
+    "src": "media/haaland_careta.jpg",
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "De propósito?",
+     "color": "dourado",
+     "t": 0.8,
+     "y": 1150
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.707,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_1.mp4",
+    "start": 10.593,
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "laranja"
+  }
+ ]
+}
