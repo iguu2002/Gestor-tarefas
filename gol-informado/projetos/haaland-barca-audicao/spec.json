@@ -11,21 +11,12 @@
  "noCaptions": true,
  "scenes": [
   {
-   "dur": 2.0,
-   "bg": {
-    "type": "clip",
-    "src": "media/v_a.mp4",
-    "start": 2.0,
-    "kb": "out"
-   },
-   "fx": []
-  },
-  {
-   "dur": 1.781,
+   "dur": 3.781,
    "bg": {
     "type": "clip",
     "src": "media/haaland_2.mp4",
-    "start": 0.219
+    "start": 0.219,
+    "kb": "in"
    },
    "fx": []
   },
@@ -49,7 +40,7 @@
    "bg": {
     "type": "clip",
     "src": "media/haaland_2.mp4",
-    "start": 6.334
+    "start": 4.634
    },
    "fx": [
     {
@@ -62,7 +53,7 @@
       }
      ],
      "sub": "sem multa rescisória",
-     "y": 1250
+     "y": 1150
     }
    ]
   },
@@ -78,7 +69,7 @@
    "trans": "azul"
   },
   {
-   "dur": 2.876,
+   "dur": 3.176,
    "bg": {
     "type": "photo",
     "src": "media/guardiola.jpg",
@@ -94,41 +85,32 @@
        "hi": true
       }
      ],
-     "y": 1250
+     "y": 1150
     }
    ]
   },
   {
-   "dur": 2.525,
+   "dur": 2.225,
    "bg": {
     "type": "clip",
-    "src": "media/v_b.mp4",
-    "start": 17.275
+    "src": "media/haaland_2.mp4",
+    "start": 6.875
    },
    "fx": []
   },
   {
-   "dur": 1.719,
+   "dur": 4.994,
    "bg": {
     "type": "clip",
     "src": "media/v_b.mp4",
-    "start": 10.081
-   },
-   "fx": []
-  },
-  {
-   "dur": 3.275,
-   "bg": {
-    "type": "clip",
-    "src": "media/v_b.mp4",
-    "start": 12.825
+    "start": 10.406
    },
    "fx": [
     {
      "type": "title",
      "text": "Rebaixamento?",
      "color": "vermelho",
-     "t": 2.4
+     "t": 4.119
     }
    ],
    "trans": "vermelho",
@@ -146,7 +128,8 @@
      "type": "sticker",
      "src": "media/escudo_barcelona.png",
      "t": 1.86,
-     "hold": 1.3
+     "hold": 1.3,
+     "y": 1150
     }
    ],
    "trans": "azul"
@@ -181,8 +164,8 @@
    "dur": 1.537,
    "bg": {
     "type": "clip",
-    "src": "media/v_a.mp4",
-    "start": 20.363
+    "src": "media/haaland_2.mp4",
+    "start": 9.863
    },
    "fx": [],
    "trans": "amarelo"
@@ -190,9 +173,18 @@
   {
    "dur": 3.0,
    "bg": {
-    "type": "clip",
-    "src": "media/haaland_2.mp4",
-    "start": 9.0
+    "type": "board",
+    "tag": "HOJE · CHAMPIONS",
+    "home": {
+     "name": "BARCELONA",
+     "src": "media/escudo_barcelona.png",
+     "score": "?"
+    },
+    "away": {
+     "name": "MAN. CITY",
+     "src": "media/escudo_city.png",
+     "score": "?"
+    }
    },
    "fx": []
   },
@@ -203,33 +195,10 @@
     "src": "media/v_a.mp4",
     "start": 26.375
    },
-   "fx": [
-    {
-     "type": "sticker",
-     "src": "media/escudo_city.png",
-     "t": 0.3,
-     "hold": 2.2
-    },
-    {
-     "type": "sticker",
-     "src": "media/escudo_barcelona.png",
-     "t": 1.45,
-     "hold": 0.9
-    }
-   ]
+   "fx": []
   },
   {
-   "dur": 2.464,
-   "bg": {
-    "type": "clip",
-    "src": "media/v_b.mp4",
-    "start": 22.036
-   },
-   "fx": [],
-   "trans": "laranja"
-  },
-  {
-   "dur": 1.668,
+   "dur": 3.064,
    "bg": {
     "type": "photo",
     "src": "media/haaland_bracos.jpg",
@@ -240,17 +209,18 @@
      "type": "title",
      "text": "Audição",
      "color": "dourado",
-     "t": 0,
+     "t": 2.364,
      "y": 1150
     }
-   ]
+   ],
+   "trans": "laranja"
   },
   {
-   "dur": 2.857,
+   "dur": 3.925,
    "bg": {
     "type": "clip",
     "src": "media/haaland_1.mp4",
-    "start": 0.243
+    "start": 0.575
    },
    "fx": [],
    "trans": "azul"
