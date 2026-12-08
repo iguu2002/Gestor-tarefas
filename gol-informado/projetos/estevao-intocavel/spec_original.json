@@ -103,7 +103,7 @@
    "dur": 3.1,
    "bg": {
     "type": "photo",
-    "src": "media/estevao_bola.jpg",
+    "src": "media/xabi.jpg",
     "kb": "in"
    },
    "fx": [],
@@ -112,9 +112,9 @@
   {
    "dur": 2.7,
    "bg": {
-    "type": "clip",
-    "src": "media/lance_4.mp4",
-    "start": 2.0
+    "type": "photo",
+    "src": "media/estevao_bola.jpg",
+    "kb": "out"
    },
    "fx": [
     {
@@ -289,8 +289,8 @@
    "dur": 2.6,
    "bg": {
     "type": "clip",
-    "src": "media/lance_1.mp4",
-    "start": 17.0
+    "src": "media/romano.mp4",
+    "start": 2.0
    },
    "fx": []
   },
