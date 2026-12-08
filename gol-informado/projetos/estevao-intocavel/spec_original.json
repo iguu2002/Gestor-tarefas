@@ -144,9 +144,9 @@
   {
    "dur": 3.0,
    "bg": {
-    "type": "clip",
-    "src": "media/lance_4.mp4",
-    "start": 10.0
+    "type": "photo",
+    "src": "media/kvara.jpg",
+    "kb": "in"
    },
    "fx": [
     {
@@ -251,22 +251,31 @@
    ]
   },
   {
-   "dur": 3.2,
+   "dur": 1.4,
    "bg": {
     "type": "clip",
     "src": "media/lance_1.mp4",
     "start": 1.0
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/rooney.jpg",
+    "kb": "in"
    },
    "fx": [
     {
      "type": "title",
      "text": "Rooney e Iheanacho",
      "color": "dourado",
-     "t": 1.4,
+     "t": 0.1,
      "y": 1150
     }
-   ],
-   "trans": "azul"
+   ]
   },
   {
    "dur": 6.4,
