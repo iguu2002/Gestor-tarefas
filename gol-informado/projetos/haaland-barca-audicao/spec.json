@@ -14,8 +14,8 @@
    "dur": 3.781,
    "bg": {
     "type": "clip",
-    "src": "media/haaland_2.mp4",
-    "start": 0.219,
+    "src": "media/haaland_1.mp4",
+    "start": 10.219,
     "kb": "in"
    },
    "fx": []
@@ -265,11 +265,19 @@
    "dur": 3.707,
    "bg": {
     "type": "clip",
-    "src": "media/haaland_1.mp4",
-    "start": 10.593,
+    "src": "media/haaland_2.mp4",
+    "start": 0.593,
     "kb": "in"
    },
-   "fx": [],
+   "fx": [
+    {
+     "type": "title",
+     "text": "Quantos gols?",
+     "color": "dourado",
+     "t": 0.607,
+     "y": 1150
+    }
+   ],
    "trans": "laranja"
   }
  ]
