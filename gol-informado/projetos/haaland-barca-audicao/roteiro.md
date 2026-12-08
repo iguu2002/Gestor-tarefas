@@ -19,7 +19,7 @@ Ajustado da transcrição: "contrato de 10 anos" → "contrato até 2034"; "se o
    `[foto/vídeo: City / Guardiola sério] [card: 114 de 115]`
 4. A punição ainda vai ser decidida. E no pior cenário, o City pode até ser rebaixado.
    `[vídeo: Etihad / torcida do City] [título: Rebaixamento?]`
-5. E aí, quem tá de olho? O Barcelona, que procura um centroavante de peso pro futuro.
+5. E aí, quem pode se aproveitar disso? O Barcelona.
    `[escudo: Barcelona] [vídeo: Camp Nou]`
 6. Perguntaram pro Flick se ele gostaria de treinar o Haaland. A resposta: sim, sim, sim. Três vezes sim.
    `[vídeo/foto: Flick coletiva] [título: Três vezes sim]`
@@ -36,7 +36,7 @@ Ajustado da transcrição: "contrato de 10 anos" → "contrato até 2034"; "se o
 
 ## Texto corrido (ElevenLabs)
 
-O Haaland pode estar fazendo hoje um teste pro próximo clube dele. Ele assinou com o Manchester City até 2034, sem multa rescisória. Parecia casamento pra vida toda. Só que o City foi condenado em cento e catorze das cento e quinze acusações financeiras da Premier League. A punição ainda vai ser decidida. E no pior cenário, o City pode até ser rebaixado. E aí, quem tá de olho? O Barcelona, que procura um centroavante de peso pro futuro. Perguntaram pro Flick se ele gostaria de treinar o Haaland. A resposta: sim, sim, sim. Três vezes sim. E olha a coincidência: hoje o Haaland joga pela primeira vez uma partida oficial no Camp Nou, contra o próprio Barcelona. Ou seja, esse jogo de Champions pode virar a audição dele pro novo clube. O Flick já avisou que acha que consegue parar o Haaland. Esse é o jeito mais educado de dizer: mostra aí o que você sabe. O problema é que o coitado nem sabe se faz três gols pra impressionar, ou se perde gol de propósito pra não irritar a torcida do City. E aí: quantos gols o Haaland faria numa temporada com o Flick?
+O Haaland pode estar fazendo hoje um teste pro próximo clube dele. Ele assinou com o Manchester City até 2034, sem multa rescisória. Parecia casamento pra vida toda. Só que o City foi condenado em cento e catorze das cento e quinze acusações financeiras da Premier League. A punição ainda vai ser decidida. E no pior cenário, o City pode até ser rebaixado. E aí, quem pode se aproveitar disso? O Barcelona. Perguntaram pro Flick se ele gostaria de treinar o Haaland. A resposta: sim, sim, sim. Três vezes sim. E olha a coincidência: hoje o Haaland joga pela primeira vez uma partida oficial no Camp Nou, contra o próprio Barcelona. Ou seja, esse jogo de Champions pode virar a audição dele pro novo clube. O Flick já avisou que acha que consegue parar o Haaland. Esse é o jeito mais educado de dizer: mostra aí o que você sabe. O problema é que o coitado nem sabe se faz três gols pra impressionar, ou se perde gol de propósito pra não irritar a torcida do City. E aí: quantos gols o Haaland faria numa temporada com o Flick?
 
 ## Mídias para buscar (sem repetir nenhuma)
 
