@@ -90,27 +90,28 @@
    ]
   },
   {
-   "dur": 2.225,
+   "dur": 3.944,
    "bg": {
     "type": "clip",
-    "src": "media/haaland_2.mp4",
-    "start": 6.875
+    "src": "media/v_b.mp4",
+    "start": 10.356
    },
    "fx": []
   },
   {
-   "dur": 4.994,
+   "dur": 3.275,
    "bg": {
     "type": "clip",
-    "src": "media/v_b.mp4",
-    "start": 10.406
+    "src": "media/haaland_2.mp4",
+    "start": 6.925
    },
    "fx": [
     {
      "type": "title",
      "text": "Rebaixamento?",
      "color": "vermelho",
-     "t": 4.119
+     "t": 2.2,
+     "y": 1150
     }
    ],
    "trans": "vermelho",
