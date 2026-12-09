@@ -301,8 +301,14 @@
    "dur": 1.931,
    "bg": {
     "type": "clip",
-    "src": "media/brasil_a.mp4",
-    "start": 4.769
+    "src": "media/selecao.mp4",
+    "start": 0.569,
+    "crop": [
+     520,
+     924,
+     20,
+     70
+    ]
    },
    "fx": []
   },
