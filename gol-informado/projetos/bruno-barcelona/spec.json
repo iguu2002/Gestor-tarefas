@@ -119,7 +119,7 @@
    "bg": {
     "type": "clip",
     "src": "media/lances.mp4",
-    "start": 11.317
+    "start": 10.767
    },
    "fx": [],
    "trans": "azul"
@@ -129,7 +129,13 @@
    "bg": {
     "type": "clip",
     "src": "media/entrevista.mp4",
-    "start": 10.0
+    "start": 10.0,
+    "crop": [
+     472,
+     839,
+     20,
+     185
+    ]
    },
    "fx": []
   },
@@ -274,7 +280,13 @@
    "bg": {
     "type": "clip",
     "src": "media/entrevista.mp4",
-    "start": 5.227
+    "start": 5.227,
+    "crop": [
+     472,
+     839,
+     20,
+     185
+    ]
    },
    "fx": [
     {
@@ -294,28 +306,39 @@
    ]
   },
   {
-   "dur": 1.753,
+   "dur": 0.698,
    "bg": {
     "type": "clip",
     "src": "media/lances.mp4",
-    "start": 16.347
+    "start": 16.422
    },
    "fx": [],
    "trans": "laranja"
   },
   {
-   "dur": 3.974,
+   "dur": 5.029,
    "bg": {
     "type": "clip",
     "src": "media/entrevista.mp4",
-    "start": 36.226
+    "start": 35.171,
+    "crop": [
+     472,
+     839,
+     20,
+     185
+    ]
    },
    "fx": [
+    {
+     "type": "sfx",
+     "k": "idea",
+     "t": 0.6
+    },
     {
      "type": "title",
      "text": "Liga Espanhola",
      "color": "dourado",
-     "t": 1.8,
+     "t": 2.855,
      "y": 1150
     }
    ]
@@ -383,7 +406,13 @@
    "bg": {
     "type": "clip",
     "src": "media/entrevista.mp4",
-    "start": 24.446
+    "start": 24.446,
+    "crop": [
+     472,
+     839,
+     20,
+     185
+    ]
    },
    "fx": [
     {
@@ -392,6 +421,11 @@
      "color": "dourado",
      "t": 1.932,
      "y": 1150
+    },
+    {
+     "type": "sfx",
+     "k": "awkward",
+     "t": 2.982
     }
    ]
   },

@@ -293,6 +293,8 @@ window.render=async(T)=>{
       html+=`<div class="cap${sw} ghost" style="top:${capY+26*g}px;opacity:${(0.32*g).toFixed(3)};transform:scale(${(k*1.12).toFixed(3)})">${capHTML(c.text)}</div>`;}
     html+=`<div class="cap${sw}" style="top:${capY}px;transform:scale(${k.toFixed(3)})">${capHTML(c.text)}</div>`;
   }
+  // flash branco suave na abertura (solid color com fade out)
+  if(!SPEC.noFlash&&T<0.55){const u=clamp(T/0.55),o=0.92*(1-u*u*(3-2*u));if(o>0.004)html+=`<div style="position:absolute;inset:0;background:#fff;opacity:${o.toFixed(3)}"></div>`;}
   html+=`<div class="wm" style="top:${SPEC.noCaptions?1720:capY+WM_GAP}px">${esc(SPEC.watermark||'')}</div>`;
   ov.innerHTML=html;
 };

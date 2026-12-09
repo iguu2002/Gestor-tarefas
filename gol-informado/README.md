@@ -118,3 +118,10 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - **Sem quadrado branco.** Escudo solto, grande (~380px; 330px quando são dois juntos, lado a lado), **embaixo da área da legenda** (centro em y≈1470), com **pop-in suave** (cresce de 55% com leve overshoot), **flutuando em onda** (sobe/desce e balança bem devagar), **contorno branco fino + sombra** atrás para não ficar seco.
 - Spec: `{ "type": "sticker", "t": 1.0, "src": "media/escudo_x.png", "hold": 1.6 }` (opcional `"y"`, `"size"`). O quadrado antigo só com `"boxed": true` ou quando tem `label`.
 - Escudos que aparecem ao mesmo tempo se alinham sozinhos lado a lado.
+
+## Abertura e efeitos (padrão)
+- Todo vídeo abre com o zoom de sempre + flash branco suave (solid color com fade out ~0,55s). Desligar com `"noFlash": true`.
+- SFX extras em `engine/sfx`: `idea` (momento "deu a dica"/ideia) e `awkward` (momento constrangedor/ironia). Uso: fx `{"type":"sfx","k":"idea","t":...}`.
+- Gol/pênalti só entra se o trecho mostrar a bola entrando; se o clipe corta antes, não usar o chute.
+- Logo de emissora (DAZN etc.) em entrevista: tirar com `crop` (zoom), não deixar aparecer.
+- Conferir fim dos clipes com `blackdetect` (edições do TikTok costumam terminar em preto).
