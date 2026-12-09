@@ -1,4 +1,4 @@
-# Raphinha x Haaland: do carrasco ao parceiro
+# Raphinha revela conversa com Haaland
 
 Formato: Opinião ácida (~55s). Fonte: matéria enviada (entrevista à TNT Sports) + checagem na web (9/12/2026).
 Checado:
@@ -15,11 +15,11 @@ Fora do roteiro: "26 gols na temporada" (fonte única), minuto exato dos gols da
 
 ## Roteiro
 
-1. O cara que tirou o Brasil da Copa agora tá sendo chamado pro Barça. E quem chamou foi o Raphinha.
-   `[abertura: Haaland comemorando gol x Brasil → corte seco pro Raphinha e Haaland conversando] [escudo: Barcelona]`
+1. O Raphinha revelou o que o Haaland falou pra ele depois do Barça x City. E no fim, ficou claro: ele quer o Haaland no Barça.
+   `[abertura: Raphinha e Haaland conversando no gramado] [escudo: Barcelona]`
 2. O Barça venceu o City por 2 a 1. O Haaland empatou aos 28 do segundo tempo, e cinco minutos depois o Raphinha decidiu, no contra-ataque, depois do passe do Dani Olmo.
    `[placar: Barcelona 2 x 1 City] [vídeo: gol do Haaland] [vídeo: gol do Raphinha, até a bola entrar]`
-3. Depois do jogo, os dois ficaram um tempão conversando. E o Raphinha contou o que ouviu.
+3. Depois do jogo, os dois ficaram um tempão conversando.
    `[vídeo: Raphinha e Haaland conversando no gramado]`
 4. Segundo ele, o Haaland parabenizou pelo jogo, pela temporada, mandou continuar fazendo o que ele está fazendo, e disse que acompanhava ele desde a época da Inglaterra.
    `[foto: Raphinha no Leeds] [foto: Haaland (círculo)]`
@@ -29,7 +29,7 @@ Fora do roteiro: "26 gols na temporada" (fonte única), minuto exato dos gols da
    `[foto: Raphinha sorrindo] [título: Bom demais]`
 7. Lembra do Flick dizendo sim, sim, sim? Agora é o capitão do Barça que também quer.
    `[foto: Flick] [foto: Raphinha com a braçadeira]`
-8. E olha que há cinco meses, foi esse mesmo Haaland que fez os dois gols da Noruega nas oitavas da Copa. E o Raphinha estava naquele grupo.
+8. E olha que, há cinco meses, foi esse mesmo Haaland que tirou o Brasil da Copa, com dois gols nas oitavas. E o Raphinha estava naquele grupo.
    `[vídeo: Haaland gols x Brasil / Raphinha na Seleção] [card: Noruega 2 x 1 Brasil]`
 9. Ou seja: se não pode vencer, junta-se a ele.
    `[vídeo: Haaland comemorando]`
@@ -38,7 +38,7 @@ Fora do roteiro: "26 gols na temporada" (fonte única), minuto exato dos gols da
 
 ## Texto corrido (ElevenLabs)
 
-O cara que tirou o Brasil da Copa agora tá sendo chamado pro Barça. E quem chamou foi o Raphinha. O Barça venceu o City por 2 a 1. O Haaland empatou aos 28 do segundo tempo, e cinco minutos depois o Raphinha decidiu, no contra-ataque, depois do passe do Dani Olmo. Depois do jogo, os dois ficaram um tempão conversando. E o Raphinha contou o que ouviu. Segundo ele, o Haaland parabenizou pelo jogo, pela temporada, mandou continuar fazendo o que ele está fazendo, e disse que acompanhava ele desde a época da Inglaterra. E o Raphinha retribuiu: chamou o Haaland de referência mundial, um dos melhores jogadores do mundo. Aí perguntaram se ele gostaria de jogar com o Haaland um dia. A resposta: seria bom. Jogar com um atacante como ele é bom demais. Lembra do Flick dizendo sim, sim, sim? Agora é o capitão do Barça que também quer. E olha que há cinco meses, foi esse mesmo Haaland que fez os dois gols da Noruega nas oitavas da Copa. E o Raphinha estava naquele grupo. Ou seja: se não pode vencer, junta-se a ele. E aí: Raphinha e Haaland juntos no Barça daria certo?
+O Raphinha revelou o que o Haaland falou pra ele depois do Barça x City. E no fim, ficou claro: ele quer o Haaland no Barça. O Barça venceu o City por 2 a 1. O Haaland empatou aos 28 do segundo tempo, e cinco minutos depois o Raphinha decidiu, no contra-ataque, depois do passe do Dani Olmo. Depois do jogo, os dois ficaram um tempão conversando. Segundo ele, o Haaland parabenizou pelo jogo, pela temporada, mandou continuar fazendo o que ele está fazendo, e disse que acompanhava ele desde a época da Inglaterra. E o Raphinha retribuiu: chamou o Haaland de referência mundial, um dos melhores jogadores do mundo. Aí perguntaram se ele gostaria de jogar com o Haaland um dia. A resposta: seria bom. Jogar com um atacante como ele é bom demais. Lembra do Flick dizendo sim, sim, sim? Agora é o capitão do Barça que também quer. E olha que, há cinco meses, foi esse mesmo Haaland que tirou o Brasil da Copa, com dois gols nas oitavas. E o Raphinha estava naquele grupo. Ou seja: se não pode vencer, junta-se a ele. E aí: Raphinha e Haaland juntos no Barça daria certo?
 
 ## Mídias para buscar (sem repetir nenhuma; ~20 cenas)
 
