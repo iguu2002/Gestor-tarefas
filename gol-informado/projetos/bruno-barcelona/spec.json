@@ -1,0 +1,402 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 2.925,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 0.275,
+    "kb": "in"
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.512,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 0.288
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 0.4,
+     "hold": 1.3,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno_capitao.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 0.6,
+     "hold": 2.5,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_united.png",
+     "t": 2.4,
+     "hold": 0.7,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 1.797,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 15.203
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2027",
+       "l": "verão na mira do Barça",
+       "hi": true
+      }
+     ],
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 1.735,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 6.265
+   },
+   "fx": [],
+   "trans": "laranja"
+  },
+  {
+   "dur": 3.885,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno_cabisbaixo.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2",
+       "l": "renovações recusadas",
+       "hi": true
+      }
+     ],
+     "sub": "por causa de salário",
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 1.683,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 11.317
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/entrevista.mp4",
+    "start": 10.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.605,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno_palmas.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    },
+    {
+     "type": "title",
+     "text": "Muito mais dinheiro",
+     "color": "dourado",
+     "t": 1.605,
+     "y": 1150
+    }
+   ],
+   "trans": "vermelho",
+   "riser": true
+  },
+  {
+   "dur": 1.987,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno_bola.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_united.png",
+     "t": 0.203,
+     "hold": 1.8,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 4.133,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 2.067
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2028",
+       "l": "contrato até junho",
+       "hi": true
+      }
+     ],
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.469,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 13.531
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.819,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 9.381
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_bayern.png",
+     "t": 1.819,
+     "hold": 1.9,
+     "y": 1150,
+     "size": 280
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_psg.png",
+     "t": 2.319,
+     "hold": 1.4,
+     "y": 1150,
+     "size": 280
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_juventus.png",
+     "t": 3.019,
+     "hold": 0.7,
+     "y": 1150,
+     "size": 280
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 2.681,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 17.319
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_atletico.png",
+     "t": 0.1,
+     "hold": 2.6,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_milan.png",
+     "t": 1.1,
+     "hold": 1.6,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.973,
+   "bg": {
+    "type": "clip",
+    "src": "media/entrevista.mp4",
+    "start": 5.227
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_milan.png",
+     "t": 1.3,
+     "hold": 2.6,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_juventus.png",
+     "t": 1.8,
+     "hold": 2.1,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 1.753,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 17.447
+   },
+   "fx": [],
+   "trans": "laranja"
+  },
+  {
+   "dur": 3.974,
+   "bg": {
+    "type": "clip",
+    "src": "media/entrevista.mp4",
+    "start": 36.226
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Liga Espanhola",
+     "color": "dourado",
+     "t": 1.8,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.86,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno_samp.jpg",
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 1.48,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 13.52
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "32 anos",
+       "l": "quer seguir na Europa",
+       "hi": true
+      }
+     ],
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 1.391,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 3.409
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.894,
+   "bg": {
+    "type": "clip",
+    "src": "media/camp_nou.mp4",
+    "start": 6.106
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 1.194,
+     "hold": 2.4,
+     "y": 1150
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.354,
+   "bg": {
+    "type": "clip",
+    "src": "media/entrevista.mp4",
+    "start": 24.446
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Quem paga?",
+     "color": "dourado",
+     "t": 1.932,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.487,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 5.713,
+    "kb": "in"
+   },
+   "fx": []
+  }
+ ]
+}
