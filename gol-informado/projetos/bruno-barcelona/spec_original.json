@@ -139,12 +139,19 @@
    "bg": {
     "type": "photo",
     "src": "media/bruno_palmas.jpg",
-    "kb": "in"
+    "kb": "in",
+    "box": [
+     380,
+     140,
+     330,
+     400
+    ]
    },
    "fx": [
     {
      "type": "circle",
-     "t": 0.3
+     "t": 0.3,
+     "target": "box"
     },
     {
      "type": "title",

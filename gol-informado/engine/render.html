@@ -352,7 +352,7 @@ function numberCard(f,ft,faces,lt,s,capY){
   const until=f.until?f.until:s.dur;if(lt>until)return '';
   // entrada suave: zoom de 1.25 → 1 com fade (sem quique)
   const k=1+0.25*(1-eOut(ft/.35)),o=clamp(ft/.2)*fadeOut(lt,until,.15);
-  const isMoney=f.cash??/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS/i.test((f.text||'')+' '+(f.sub||''));
+  const isMoney=f.cash??(!f.items&&/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS/i.test((f.text||'')+' '+(f.sub||'')));
   const top=f._spot2||(f._spot2=f.y||freeSpot([260,420,600].map(y=>({x:120,y,w:W-240,h:220})),faces)?.y||260);
   if(isMoney){const sym=/R\$/.test(f.text)?'R$':/US\$/.test(f.text)?'$':'€';const val=f.text.replace(/≈\s*/,'');
     return `<div class="money" style="top:${top}px;opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})"><div class="pill"><div class="ic">${sym==='R$'?'R$':sym}</div><div><div class="v">${esc(val)}</div>${f.sub?`<div class="s">${esc(f.sub)}</div>`:''}</div></div></div>`;}
@@ -419,7 +419,7 @@ window.events=()=>{
       const t=s.t0+(f.t||0);
       if(f.type==='sfx')ev.push({t,k:f.k});
       if(f.type==='sticker')ev.push({t,k:'pop1'});
-      if(f.type==='title'||f.type==='number'){const money=f.cash??/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS/i.test((f.text||'')+' '+(f.sub||''));ev.push({t,k:money?((ev.filter(e=>e.k.startsWith('cash')).length%2)?'cash2':'cash'):'hit'});}
+      if(f.type==='title'||f.type==='number'){const money=f.cash??/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS/i.test((f.text||'')+' '+(f.sub||'')));ev.push({t,k:money?((ev.filter(e=>e.k.startsWith('cash')).length%2)?'cash2':'cash'):'hit'});}
       if(f.type==='post'&&f.heart!=null)ev.push({t:s.t0+f.heart,k:'pop1'});
       if(f.type==='circle'&&s.bg.type!=='clip'){   // som só se o círculo realmente aparece
         const src=s.bg.src||'';const hasFace=(f.target&&f.target!=='face')||((FACES[src]||[]).length>0);
