@@ -47,6 +47,7 @@ const port=srv.address().port,U=p=>`http://127.0.0.1:${port}${p}`;
   const fkey=require('crypto').createHash('md5').update(JSON.stringify([...images,spec.scenes.map(s=>[s.bg.src,s.bg.start,s.bg.speed,s.bg.crop,s.bg.cropX,s._n])])).digest('hex');
   const fcache=path.join(cache,'faces.json');let cached=null;
   try{const c=JSON.parse(fs.readFileSync(fcache));if(c._key===fkey||process.env.FACES_CACHE)cached=c;}catch(e){}
+  if(process.env.NO_FACES)cached={};  // pula a detecção (render rápido; círculo usa box manual)
   if(cached){Object.assign(faces,cached);delete faces._key;console.log('rostos: cache reaproveitado');}
   else{
   for(const im of images)faces[im]=await fp.evaluate(u=>detect(u),U(rel(path.join(proj,im))));
