@@ -3,7 +3,7 @@
 ## Roteiro com marcações
 
 1. **Gancho**
-   > Em 2024, o Vini Jr disse não pra 1 bilhão da Arábia. Agora o bilhão voltou. Só que dessa vez, o Real Madrid já tem preço.
+   > Em 2024, o Vini Jr disse não pra 1 bilhão da Arábia. Agora o bilhão voltou. Só que dessa vez, o Real Madrid já colocou preço nele.
    `[abertura: Vini comemorando gol com flash → corte seco pra foto dele com a camisa do Al Hilal (montagem)]`
 
 2. > Segundo a imprensa espanhola, o Al Hilal prepara mais de 100 milhões de euros pro Real e um pacote de salários que pode chegar a 1 bilhão nas próximas temporadas.
@@ -38,7 +38,7 @@
 
 ## Texto corrido (ElevenLabs)
 
-Em 2024, o Vini Jr disse não pra 1 bilhão da Arábia. Agora o bilhão voltou. Só que dessa vez, o Real Madrid já tem preço. Segundo a imprensa espanhola, o Al Hilal prepara mais de 100 milhões de euros pro Real e um pacote de salários que pode chegar a 1 bilhão nas próximas temporadas. E isso não é a primeira vez. Em 2024, o Al Ahli ofereceu 1 bilhão em cinco anos. O Vini recusou, o Real nem quis ouvir, e todo mundo achou que o assunto tinha morrido. Só que de lá pra cá, muita coisa mudou. Ele renovou até 2032, mas depois de quase 19 meses de novela. Pediu 30 milhões por ano e levou 24. Em campo, vem passando jogo atrás de jogo sem fazer gol. E depois do jogo contra a Inter, foi vaiado pela própria torcida no Bernabéu. O Mourinho defendeu ele em público. Mas olha o detalhe: segundo o jornalista Paco González, se chegar uma proposta acima de 130 milhões em janeiro, o Real vende. Ou seja: em 2024, o Vini era intocável. Hoje, ele tem preço. Por enquanto, o Fabrizio Romano garante que ele não sai em janeiro. Mas aí fica a pergunta: quantas vezes dá pra dizer não pra 1 bilhão? E você: no lugar do Vini, aceitaria o bilhão da Arábia?
+Em 2024, o Vini Jr disse não pra 1 bilhão da Arábia. Agora o bilhão voltou. Só que dessa vez, o Real Madrid já colocou preço nele. Segundo a imprensa espanhola, o Al Hilal prepara mais de 100 milhões de euros pro Real e um pacote de salários que pode chegar a 1 bilhão nas próximas temporadas. E isso não é a primeira vez. Em 2024, o Al Ahli ofereceu 1 bilhão em cinco anos. O Vini recusou, o Real nem quis ouvir, e todo mundo achou que o assunto tinha morrido. Só que de lá pra cá, muita coisa mudou. Ele renovou até 2032, mas depois de quase 19 meses de novela. Pediu 30 milhões por ano e levou 24. Em campo, vem passando jogo atrás de jogo sem fazer gol. E depois do jogo contra a Inter, foi vaiado pela própria torcida no Bernabéu. O Mourinho defendeu ele em público. Mas olha o detalhe: segundo o jornalista Paco González, se chegar uma proposta acima de 130 milhões em janeiro, o Real vende. Ou seja: em 2024, o Vini era intocável. Hoje, ele tem preço. Por enquanto, o Fabrizio Romano garante que ele não sai em janeiro. Mas aí fica a pergunta: quantas vezes dá pra dizer não pra 1 bilhão? E você: no lugar do Vini, aceitaria o bilhão da Arábia?
 
 ## Mídias
 
