@@ -43,15 +43,22 @@ const port=srv.address().port,U=p=>`http://127.0.0.1:${port}${p}`;
   // 2. detecção de rostos (coordenadas da imagem original)
   const fp=await br.newPage();await fp.goto(U(rel(path.join(__dirname,'faces.html'))));await fp.evaluate(()=>window.ready);
   const faces={},STEP=3;
+  // cache: se os fundos (src/start/dur/crop) não mudaram desde o último render, reaproveita os rostos
+  const fkey=require('crypto').createHash('md5').update(JSON.stringify([...images,spec.scenes.map(s=>[s.bg.src,s.bg.start,s.bg.speed,s.bg.crop,s.bg.cropX,s._n])])).digest('hex');
+  const fcache=path.join(cache,'faces.json');let cached=null;
+  try{const c=JSON.parse(fs.readFileSync(fcache));if(c._key===fkey||process.env.FACES_CACHE)cached=c;}catch(e){}
+  if(cached){Object.assign(faces,cached);delete faces._key;console.log('rostos: cache reaproveitado');}
+  else{
   for(const im of images)faces[im]=await fp.evaluate(u=>detect(u),U(rel(path.join(proj,im))));
   for(const [i,s] of spec.scenes.entries()){
     if(s.bg.type!=='clip')continue;const fr=[];
     for(let k=0;k<s._n;k+=STEP)fr.push(await fp.evaluate(u=>detect(u),U(rel(path.join(cache,'scene'+i,String(k+1).padStart(4,'0')+'.jpg')))));
     faces['scene'+i]={step:STEP,frames:fr};
   }
+  }
   // rostos marcados à mão no spec têm prioridade
   for(const [k,v] of Object.entries(spec.faces||{}))faces[k]=v.map(([x,y,w,h])=>({x,y,w,h}));
-  fs.writeFileSync(path.join(cache,'faces.json'),JSON.stringify(faces));
+  fs.writeFileSync(fcache,JSON.stringify({...faces,_key:fkey}));
   console.log('rostos:',Object.entries(faces).map(([k,v])=>path.basename(k)+':'+(Array.isArray(v)?v.length:v.frames.filter(f=>f.length).length+'/'+v.frames.length)).join('  '));
   await fp.close();
   // 3. render quadro a quadro
