@@ -280,7 +280,8 @@
    "bg": {
     "type": "clip",
     "src": "media/gol_vini2.mp4",
-    "start": 3.6
+    "start": 3.4,
+    "speed": 0.85
    },
    "fx": [
     {
