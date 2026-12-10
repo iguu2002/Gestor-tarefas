@@ -204,7 +204,7 @@
    "trans": "vermelho"
   },
   {
-   "dur": 1.772,
+   "dur": 3.072,
    "bg": {
     "type": "photo",
     "src": "media/olise_palmas.jpg",
@@ -226,7 +226,7 @@
    "riser": true
   },
   {
-   "dur": 3.753,
+   "dur": 2.453,
    "bg": {
     "type": "photo",
     "src": "media/olise_agasalho.jpg",
@@ -236,8 +236,8 @@
     {
      "type": "sticker",
      "src": "media/escudo_real.png",
-     "t": 2.6,
-     "hold": 1.1,
+     "t": 1.6,
+     "hold": 0.9,
      "y": 1150
     }
    ]
@@ -399,14 +399,14 @@
      "type": "sticker",
      "src": "media/escudo_real.png",
      "t": 0.188,
-     "hold": 1.2,
+     "hold": 0.9,
      "y": 1150
     },
     {
      "type": "title",
      "text": "Trocaria?",
      "color": "dourado",
-     "t": 1.356,
+     "t": 1.456,
      "y": 1150
     }
    ]
