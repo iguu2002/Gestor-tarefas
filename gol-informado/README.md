@@ -121,6 +121,7 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 
 ## Abertura e efeitos (padrão)
 - Todo vídeo abre com o zoom de sempre + flash branco suave (solid color com fade out ~0,55s). Desligar com `"noFlash": true`. O flash vem com efeito sonoro junto, bem audível (volume `flashSfxVol`, padrão 2.8): padrão `awkward` (troque com `flashSfx: "idea"` ou desligue com `flashSfx: false`).
+- Vídeo com borda preta (faixas em cima/embaixo ou nos lados) é recortado automaticamente e ganha zoom pra preencher a tela. Para desligar numa cena: `"noAutoCrop": true` no `bg`.
 - SFX extras em `engine/sfx`: `idea` (momento "deu a dica"/ideia) e `awkward` (momento constrangedor/ironia). Uso: fx `{"type":"sfx","k":"idea","t":...}`.
 - Gol/pênalti só entra se o trecho mostrar a bola entrando; se o clipe corta antes, não usar o chute.
 - Logo de emissora (DAZN etc.) em entrevista: tirar com `crop` (zoom), não deixar aparecer.

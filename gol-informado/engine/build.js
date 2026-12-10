@@ -16,6 +16,14 @@ spec.scenes.forEach((s,i)=>{
     if(s.bg.start!=null&&(s.bg.end-s.bg.start)>s.dur*sp0)s.bg.speed=Math.min(1.6,(s.bg.end-s.bg.start)/s.dur);
     s.bg.start=Math.max(0,s.bg.end-s.dur*(s.bg.speed||1));}
   const sp=s.bg.speed||1;
+  // borda preta (vídeo com faixa em cima/embaixo ou nos lados): detecta e recorta, o COVER dá o zoom pra preencher
+  if(s.bg.type==='clip'&&!s.bg.crop&&!s.bg.noAutoCrop){try{
+    const lg=require('child_process').spawnSync('ffmpeg',['-hide_banner','-ss',String(s.bg.start||0),'-t',String(Math.max(1,s.dur*sp)),'-i',path.join(proj,s.bg.src),'-an','-vf','cropdetect=limit=24:round=2:reset=0','-f','null','-'],{encoding:'utf8'}).stderr;
+    const m=[...lg.matchAll(/crop=(\d+):(\d+):(\d+):(\d+)/g)].pop();
+    const dim=require('child_process').spawnSync('ffprobe',['-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0',path.join(proj,s.bg.src)],{encoding:'utf8'}).stdout.trim().split(',').map(Number);
+    if(m){const [cw,ch,cx,cy]=m.slice(1).map(Number);
+      if(cw>dim[0]*0.3&&ch>dim[1]*0.3&&(cw<dim[0]*0.96||ch<dim[1]*0.96)){s.bg.crop=[cw,ch,cx,cy];console.log(`cena ${i}: borda preta recortada (${dim.join('x')} -> ${cw}x${ch})`);}}
+  }catch(e){}}
   const cvr=s.bg.cropX!=null?`scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}:(iw-${W})*${s.bg.cropX}:(ih-${H})/2`:COVER;
   const cr=s.bg.crop?`crop=${s.bg.crop.join(':')},`:'';const dl=(s.bg.crop?cr:'')+(s.bg.delogo?`delogo=x=${s.bg.delogo[0]}:y=${s.bg.delogo[1]}:w=${s.bg.delogo[2]}:h=${s.bg.delogo[3]},`:'');
   if(s.bg.hd){  // vídeo de baixa resolução: recorta o 9:16 na resolução original e passa Real-ESRGAN 4x quadro a quadro (com cache)
