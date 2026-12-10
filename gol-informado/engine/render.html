@@ -380,7 +380,7 @@ function circle(f,ft,regions,bgType){
   const DRAW=f.draw||0.75,dur=f.hold||1.6,draw=Math.pow(clamp(ft/DRAW),2.6),o=clamp((dur+DRAW+.35-ft)/.35);if(o<=0)return '';  // começa lento e termina rápido (tipo time remapping)
   const isBox=f.target==='box';
   const cxp=fc.x+fc.w/2,cyp=fc.y+fc.h/2;
-  let r=Math.max(fc.w,fc.h)*(isBox?0.95:0.66);r=Math.max(r,isBox?70:120);
+  let r=Math.max(fc.w,fc.h)*(isBox?0.56:0.66);r=Math.max(r,isBox?70:120);   // box = testa ao queixo: o anel abraça o rosto
   const sw=Math.round(clamp(r*0.11,16,30)),m=10+sw/2;
   const rMin=isBox?0:Math.max(fc.w,fc.h)*0.62;r=Math.max(Math.min(r,cxp-m,W-m-cxp,cyp-m,H-m-cyp),rMin);   // nunca encolhe a ponto de pegar só parte do rosto
   const C=2*Math.PI*r,pad=sw+14,S=2*(r+pad);
