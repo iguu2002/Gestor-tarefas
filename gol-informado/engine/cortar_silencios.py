@@ -10,6 +10,7 @@ Depois rode: python3 legendas.py <projeto>"""
 import sys, os, json, re, subprocess, shutil, argparse
 ap = argparse.ArgumentParser(); ap.add_argument('proj'); ap.add_argument('--min', type=float, default=0.2)
 ap.add_argument('--manter', type=float, default=0.15); ap.add_argument('--db', type=float, default=-35)
+ap.add_argument('--palavras', action='store_true', help='corta pelas pausas entre palavras (voz gravada com ruído de fundo)')
 a = ap.parse_args(); P = a.proj
 orig_spec = os.path.join(P, 'spec_original.json'); orig_words = os.path.join(P, '.cache', 'words_original.json')
 if not os.path.exists(orig_spec): shutil.copy(os.path.join(P, 'spec.json'), orig_spec)
@@ -21,6 +22,12 @@ st = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', log)]; en = [floa
 dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', audio], capture_output=True, text=True).stdout)
 h = a.manter / 2
 cuts = [(s + h, e - h) for s, e in zip(st, en) if e - s > a.manter + 0.02]   # trechos removidos
+if a.palavras:  # pausa = espaço entre o fim de uma palavra e o começo da próxima (ignora barulho de fundo)
+    def fim(w): return min(w['e'], w['s'] + 0.25 + 0.07 * len(w['w']))   # Whisper às vezes estica a palavra pela pausa
+    cuts = [(fim(w0) + 0.12, w1['s'] - 0.06) for w0, w1 in zip(words, words[1:])
+            if (w1['s'] - 0.06) - (fim(w0) + 0.12) > max(0.05, a.min - 0.18)]
+    if words and words[0]['s'] > 0.3: cuts.insert(0, (0.0, words[0]['s'] - 0.1))
+    if words and dur - words[-1]['e'] > 0.5: cuts.append((words[-1]['e'] + 0.3, dur))
 def T(t):  # tempo original -> tempo novo
     r = 0.0
     for s, e in cuts:
