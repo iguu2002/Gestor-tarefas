@@ -11,7 +11,7 @@
  "noCaptions": true,
  "scenes": [
   {
-   "dur": 4.1,
+   "dur": 3.4,
    "bg": {
     "type": "clip",
     "src": "media/gol_bellingham.mp4",
@@ -34,13 +34,13 @@
        "hi": true
       }
      ],
-     "t": 1.6,
+     "t": 1.4,
      "y": 430
     }
    ]
   },
   {
-   "dur": 2.9,
+   "dur": 2.3,
    "bg": {
     "type": "clip",
     "src": "media/vini_a.mp4",
@@ -50,13 +50,13 @@
     {
      "type": "sfx",
      "k": "awkward",
-     "t": 0.8
+     "t": 0.3
     },
     {
      "type": "title",
      "text": "Do banco",
      "color": "dourado",
-     "t": 1.6,
+     "t": 1.3,
      "y": 1150
     }
    ]
@@ -84,16 +84,16 @@
    ]
   },
   {
-   "dur": 2.6,
+   "dur": 2.9,
    "bg": {
     "type": "clip",
     "src": "media/gol_diomande.mp4",
-    "start": 3.7
+    "start": 3.4
    },
    "fx": []
   },
   {
-   "dur": 2.9,
+   "dur": 2.8,
    "bg": {
     "type": "photo",
     "src": "media/diomande.jpg",
@@ -115,13 +115,13 @@
      "type": "title",
      "text": "Posição do Vini",
      "color": "dourado",
-     "t": 1.5,
+     "t": 1.4,
      "y": 1150
     }
    ]
   },
   {
-   "dur": 2.3,
+   "dur": 2.4,
    "bg": {
     "type": "clip",
     "src": "media/gol_odegaard.mp4",
@@ -138,29 +138,29 @@
    ]
   },
   {
-   "dur": 2.0,
+   "dur": 1.9,
    "bg": {
     "type": "clip",
     "src": "media/gol_mbappe2.mp4",
-    "start": 4.4
+    "start": 4.5
    },
    "fx": []
   },
   {
-   "dur": 2.4,
+   "dur": 1.8,
    "bg": {
     "type": "clip",
     "src": "media/gol_gyokeres.mp4",
-    "start": 3.1
+    "start": 3.7
    },
    "fx": []
   },
   {
-   "dur": 4.2,
+   "dur": 3.7,
    "bg": {
     "type": "clip",
     "src": "media/gol_bellingham.mp4",
-    "start": 1.5
+    "start": 2.0
    },
    "fx": [
     {
@@ -172,13 +172,13 @@
        "hi": true
       }
      ],
-     "t": 3.3,
+     "t": 2.9,
      "y": 430
     }
    ]
   },
   {
-   "dur": 4.3,
+   "dur": 3.5,
    "bg": {
     "type": "clip",
     "src": "media/gol_odegaard.mp4",
@@ -194,7 +194,7 @@
        "hi": true
       }
      ],
-     "t": 1.6,
+     "t": 1.0,
      "y": 430,
      "sub": "4 gols no 1º tempo, em casa"
     }
@@ -202,16 +202,16 @@
    "trans": "laranja"
   },
   {
-   "dur": 3.8,
+   "dur": 4.5,
    "bg": {
     "type": "clip",
     "src": "media/gol_mbappe1.mp4",
-    "start": 16.4
+    "start": 16.0
    },
    "fx": []
   },
   {
-   "dur": 5.3,
+   "dur": 5.6,
    "bg": {
     "type": "clip",
     "src": "media/aperto_mao.mp4",
@@ -237,14 +237,14 @@
        "hi": true
       }
      ],
-     "t": 2.6,
+     "t": 2.8,
      "y": 430
     }
    ],
    "trans": "azul"
   },
   {
-   "dur": 2.1,
+   "dur": 1.6,
    "bg": {
     "type": "photo",
     "src": "media/mourinho_serio.jpg",
@@ -255,13 +255,13 @@
      "type": "title",
      "text": "Desculpa pronta",
      "color": "vermelho",
-     "t": 1.0,
+     "t": 0.7,
      "y": 1150
     }
    ]
   },
   {
-   "dur": 2.2,
+   "dur": 1.7,
    "bg": {
     "type": "photo",
     "src": "media/mbappe_aceno.jpg",
@@ -272,13 +272,13 @@
      "type": "title",
      "text": "4 no 1º tempo",
      "color": "dourado",
-     "t": 0.7,
+     "t": 0.3,
      "y": 1150
     }
    ]
   },
   {
-   "dur": 3.9,
+   "dur": 3.2,
    "bg": {
     "type": "clip",
     "src": "media/vini_a.mp4",
@@ -294,14 +294,14 @@
        "hi": true
       }
      ],
-     "t": 2.3,
+     "t": 1.8,
      "y": 430
     }
    ],
    "trans": "vermelho"
   },
   {
-   "dur": 2.9,
+   "dur": 2.2,
    "bg": {
     "type": "photo",
     "src": "media/mourinho.jpg",
@@ -316,13 +316,13 @@
    "fx": [
     {
      "type": "circle",
-     "t": 0.3,
+     "t": 0.2,
      "target": "box"
     }
    ]
   },
   {
-   "dur": 2.4,
+   "dur": 1.4,
    "bg": {
     "type": "clip",
     "src": "media/vini_b.mp4",
@@ -333,13 +333,13 @@
      "type": "title",
      "text": "Empatado? Entrava",
      "color": "dourado",
-     "t": 0.9,
+     "t": 0.1,
      "y": 1150
     }
    ]
   },
   {
-   "dur": 2.3,
+   "dur": 2.0,
    "bg": {
     "type": "clip",
     "src": "media/gol_diomande.mp4",
@@ -350,13 +350,13 @@
      "type": "title",
      "text": "Sem espaço",
      "color": "vermelho",
-     "t": 1.0,
+     "t": 1.2,
      "y": 1150
     }
    ]
   },
   {
-   "dur": 2.6,
+   "dur": 1.8,
    "bg": {
     "type": "clip",
     "src": "media/vini_b.mp4",
@@ -366,19 +366,19 @@
     {
      "type": "sfx",
      "k": "idea",
-     "t": 1.8
+     "t": 1.5
     },
     {
      "type": "title",
      "text": "Elogiou quem?",
      "color": "dourado",
-     "t": 1.3,
+     "t": 0.9,
      "y": 1150
     }
    ]
   },
   {
-   "dur": 3.2,
+   "dur": 3.4,
    "bg": {
     "type": "clip",
     "src": "media/dio_a.mp4",
@@ -389,13 +389,13 @@
      "type": "title",
      "text": "Trabalho defensivo",
      "color": "dourado",
-     "t": 1.4,
+     "t": 1.3,
      "y": 1150
     }
    ]
   },
   {
-   "dur": 3.9,
+   "dur": 3.3,
    "bg": {
     "type": "photo",
     "src": "media/vini_peito.jpg",
@@ -405,7 +405,7 @@
     {
      "type": "sticker",
      "src": "media/escudo_arsenal.png",
-     "t": 1.0,
+     "t": 1.2,
      "hold": 1.2,
      "y": 1150
     },
@@ -413,14 +413,14 @@
      "type": "title",
      "text": "Quase no Arsenal",
      "color": "dourado",
-     "t": 2.4,
+     "t": 2.0,
      "y": 1150
     }
    ],
    "trans": "amarelo"
   },
   {
-   "dur": 3.5,
+   "dur": 3.7,
    "bg": {
     "type": "clip",
     "src": "media/dio_a.mp4",
@@ -431,7 +431,7 @@
      "type": "title",
      "text": "Ponta esquerda",
      "color": "dourado",
-     "t": 1.6,
+     "t": 1.4,
      "y": 1150
     }
    ]
@@ -460,14 +460,14 @@
        "hi": true
       }
      ],
-     "t": 1.8,
+     "t": 1.5,
      "y": 430,
      "sub": "Oitavas garantidas"
     }
    ]
   },
   {
-   "dur": 3.3,
+   "dur": 3.5,
    "bg": {
     "type": "clip",
     "src": "media/cabisbaixo.mp4",
@@ -483,19 +483,19 @@
     {
      "type": "sfx",
      "k": "awkward",
-     "t": 2.2
+     "t": 3.0
     },
     {
      "type": "title",
      "text": "No banco",
      "color": "vermelho",
-     "t": 2.0,
+     "t": 2.5,
      "y": 1150
     }
    ]
   },
   {
-   "dur": 4.6,
+   "dur": 2.6,
    "bg": {
     "type": "photo",
     "src": "media/mourinho_lingua.jpg",
@@ -505,15 +505,15 @@
     {
      "type": "sticker",
      "src": "media/escudo_real.png",
-     "t": 0.3,
-     "hold": 0.9,
+     "t": 0.2,
+     "hold": 0.7,
      "y": 1150
     },
     {
      "type": "title",
      "text": "Com ou sem?",
      "color": "dourado",
-     "t": 1.6,
+     "t": 1.0,
      "y": 1150
     }
    ]

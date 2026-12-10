@@ -22,27 +22,32 @@ SR = 48000
 def run(*c): return subprocess.run(c, capture_output=True, text=True, check=True)
 
 # ---------- 1. tratamento ----------
-# acha o trecho mais silencioso (0,4 s) pra servir de amostra de ruído
-raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', a.bruto, '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'],
-                     capture_output=True, check=True).stdout
-x = np.frombuffer(raw, np.float32); win = int(0.4 * SR); hop = win // 2
-rms = [np.sqrt(np.mean(x[i:i + win] ** 2) + 1e-12) for i in range(0, max(1, len(x) - win), hop)]
-i0 = int(np.argmin(rms)) * hop / SR
-nf = max(-80, min(-25, 20 * np.log10(min(rms)) + 3))
+# a) DeepFilterNet (IA): separa a voz principal de tudo o resto (ruído, TV, gente falando longe)
+DF = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bin', 'deep-filter')
+if not os.path.exists(DF):
+    os.makedirs(os.path.dirname(DF), exist_ok=True)
+    run('curl', '-sL', '-o', DF, 'https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-unknown-linux-musl')
+    os.chmod(DF, 0o755)
+tmp = os.path.join(P, '.cache', 'df'); os.makedirs(tmp, exist_ok=True)
+entrada = os.path.join(tmp, 'voz.wav')
+run('ffmpeg', '-y', '-v', 'error', '-i', a.bruto, '-ac', '1', '-ar', str(SR), entrada)
+run(DF, '-o', os.path.join(tmp, 'out'), entrada)
+limpo = os.path.join(tmp, 'out', 'voz.wav')
+# b) acabamento de voz: grave de manuseio, "embolado", presença, sibilância, compressão,
+#    expansor (o que sobrar de fundo nas pausas cai ainda mais) e volume final
 chain = ','.join([
     'highpass=f=80',
-    f"asendcmd=c='{i0:.2f} afftdn sn start\\; {i0 + 0.35:.2f} afftdn sn stop'",
-    f'afftdn=nf={nf:.0f}:nr=14:tn=1',                    # redução de ruído (perfil do trecho silencioso)
     'equalizer=f=250:t=q:w=1.2:g=-3',                    # tira o "embolado"
     'equalizer=f=3500:t=q:w=1.5:g=3',                    # presença
     'equalizer=f=9000:t=q:w=1:g=1.5',                    # ar
     'deesser=i=0.4',
     'acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2',
+    'agate=threshold=0.02:ratio=4:range=0.05:attack=5:release=150',
     'loudnorm=I=-16:TP=-1.5:LRA=9',
 ])
 tratado = os.path.join(P, '.cache', 'voz_tratada.wav')
-run('ffmpeg', '-y', '-v', 'error', '-i', a.bruto, '-ac', '1', '-ar', str(SR), '-af', chain, tratado)
-print(f'tratamento ok (amostra de ruído em {i0:.2f}s, piso {nf:.0f} dB)')
+run('ffmpeg', '-y', '-v', 'error', '-i', limpo, '-ac', '1', '-ar', str(SR), '-af', chain, tratado)
+print('tratamento ok (DeepFilterNet + acabamento)')
 
 # ---------- 2. recomeços ----------
 cortes = []
