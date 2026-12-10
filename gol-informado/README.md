@@ -120,7 +120,7 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - Escudos que aparecem ao mesmo tempo se alinham sozinhos lado a lado.
 
 ## Abertura e efeitos (padrão)
-- Todo vídeo abre com o zoom de sempre + flash branco suave (solid color com fade out ~0,55s). Desligar com `"noFlash": true`. O flash vem com efeito sonoro junto: padrão `awkward` (troque com `flashSfx: "idea"` ou desligue com `flashSfx: false`).
+- Todo vídeo abre com o zoom de sempre + flash branco suave (solid color com fade out ~0,55s). Desligar com `"noFlash": true`. O flash vem com efeito sonoro junto, bem audível (volume `flashSfxVol`, padrão 2.8): padrão `awkward` (troque com `flashSfx: "idea"` ou desligue com `flashSfx: false`).
 - SFX extras em `engine/sfx`: `idea` (momento "deu a dica"/ideia) e `awkward` (momento constrangedor/ironia). Uso: fx `{"type":"sfx","k":"idea","t":...}`.
 - Gol/pênalti só entra se o trecho mostrar a bola entrando; se o clipe corta antes, não usar o chute.
 - Logo de emissora (DAZN etc.) em entrevista: tirar com `crop` (zoom), não deixar aparecer.
