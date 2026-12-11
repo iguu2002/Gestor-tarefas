@@ -6,6 +6,10 @@ const cache=path.join(proj,'.cache');fs.mkdirSync(cache,{recursive:true});
 const rel=p=>'/'+path.relative(ROOT,p).split(path.sep).join('/');
 const ff=(args)=>execFileSync('ffmpeg',['-v','error','-y',...args]);
 const COVER=`scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}`;
+// 0. escudo solto precisa ser PNG transparente: se o recorte for um quadrado opaco, para com erro
+spec.scenes.forEach(s=>(s.fx||[]).forEach(f=>{if(f.type!=='sticker'||!f.src||f.label||f.boxed)return;
+  const m=parseFloat(execFileSync('convert',[path.join(proj,f.src),'-trim','+repage','-alpha','extract','-format','%[fx:mean]','info:']).toString());
+  if(m>0.95)throw new Error(`escudo com fundo quadrado (não é PNG transparente): ${f.src}`);}));
 // 1. pré-processa os clipes (início, velocidade, recorte vertical)
 spec.scenes.forEach((s,i)=>{
   if(s.bg.type!=='clip')return;

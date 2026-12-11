@@ -116,6 +116,7 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 
 ### Escudos (v2, atual)
 - **Sem quadrado branco.** Escudo solto, grande (~380px; 330px quando são dois juntos, lado a lado), **embaixo da área da legenda** (centro em y≈1470), com **pop-in suave** (cresce de 55% com leve overshoot), **flutuando em onda** (sobe/desce e balança bem devagar), **contorno branco fino + sombra** atrás para não ficar seco.
+- **Escudo sempre PNG transparente** (sem quadrado de fundo). O motor para com erro se o escudo for um quadrado opaco.
 - Spec: `{ "type": "sticker", "t": 1.0, "src": "media/escudo_x.png", "hold": 1.6 }` (opcional `"y"`, `"size"`). O quadrado antigo só com `"boxed": true` ou quando tem `label`.
 - Escudos que aparecem ao mesmo tempo se alinham sozinhos lado a lado.
 
