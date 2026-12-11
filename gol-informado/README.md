@@ -32,6 +32,7 @@ Tudo é renderizado em código: HTML/CSS animado no Chromium (Playwright), quadr
 - **Lance de gol: usar `"end"` no clipe = segundo logo depois da bola entrar** (o motor encurta o começo ou acelera até 1.6x, nunca corta o gol). Conferir quadro a quadro que a bola na rede aparece **dentro do enquadramento** (cuidado com zoom/zoomAt).
 - **Chute ao gol (pênalti, finalização, falta) sempre mostrado até o fim: corrida, batida e a bola entrando.** Só lance de drible/condução pode ser cortado no meio.
 - **Lance de gol sempre até a bola na rede** antes de trocar de cena (conferir o trecho exato no vídeo).
+- **Lance de vídeo precisa fazer sentido sozinho**: nunca 1–2s de jogada cortando do nada pra foto. Cena de lance com no mínimo ~3s e com começo e fim (drible completo, gol até a bola entrar, comemoração inteira). Se o trecho não fecha a jogada, a cena fica só com foto.
 - **1ª cena = a pessoa/assunto** (vídeo ou foto), nunca só escudo. Se o gancho esconde o nome: pixelado até revelar.
 - **Abertura aprovada pelo canal:** a 1ª cena entra com zoom + desfoque que vai revelando a imagem nas primeiras palavras. Manter; variar entre zoom-in (`"kb": "in"`) e zoom-out (`"kb": "out"`) de vídeo para vídeo.
 - **Foto sempre preenche 100% da tela** (recorte + upscale). Foto pequena: `python3 engine/upscale.py foto.jpg saida.jpg` (Real-ESRGAN 4x, modelo em `engine/models/`). Nada de faixa desfocada em cima/embaixo nem card pequeno.

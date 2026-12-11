@@ -276,7 +276,8 @@ window.render=async(T)=>{
   // efeitos
   const fx=s.fx||[];
   const titles=fx.filter(f=>f.type==='title'&&lt>=f.t);
-  if(titles.length){const f=titles[titles.length-1];const nx=fx.find(g=>g.type==='title'&&g.t>f.t);html+=title(f,lt-f.t,faces,s,lt,capY,nx?nx.t:s.dur);}
+  if(titles.length&&titles[titles.length-1].until!=null&&lt>titles[titles.length-1].until){}else
+  if(titles.length){const f=titles[titles.length-1];const nx=fx.find(g=>g.type==='title'&&g.t>f.t);html+=title(f,lt-f.t,faces,s,lt,capY,f.until??(nx?nx.t:s.dur));}
   for(const f of fx){
     const ft=lt-(f.t||0);if(f.type==='pixelate'||f.type==='title'||ft<0)continue;
     if(f.type==='sticker')html+=sticker(f,ft,faces,lt,s);

@@ -52,7 +52,7 @@
    "fx": []
   },
   {
-   "dur": 3.6,
+   "dur": 5.5,
    "bg": {
     "type": "photo",
     "src": "media/carr_sorriso2.jpg",
@@ -77,28 +77,17 @@
      ],
      "t": 2.0,
      "y": 1250
-    }
-   ]
-  },
-  {
-   "dur": 1.9,
-   "bg": {
-    "type": "clip",
-    "src": "media/carr_a.mp4",
-    "start": 4.0
-   },
-   "fx": [
+    },
     {
      "type": "title",
      "text": "Nem conversou",
      "color": "vermelho",
-     "t": 0.6,
-     "y": 1150
+     "t": 4.2
     }
    ]
   },
   {
-   "dur": 3.9,
+   "dur": 5.7,
    "bg": {
     "type": "photo",
     "src": "media/carr_sorriso.jpg",
@@ -117,26 +106,15 @@
      "t": 1.6,
      "y": 1250,
      "sub": "mais que o dobro"
-    }
-   ],
-   "trans": "laranja"
-  },
-  {
-   "dur": 1.8,
-   "bg": {
-    "type": "clip",
-    "src": "media/carr_a.mp4",
-    "start": 7.0
-   },
-   "fx": [
+    },
     {
      "type": "title",
      "text": "Não chega",
      "color": "vermelho",
-     "t": 0.8,
-     "y": 1150
+     "t": 4.7
     }
-   ]
+   ],
+   "trans": "laranja"
   },
   {
    "dur": 3.5,
@@ -299,7 +277,8 @@
    "bg": {
     "type": "clip",
     "src": "media/carr_a.mp4",
-    "start": 31.0
+    "start": 39.4,
+    "speed": 0.86
    },
    "fx": [
     {
@@ -362,11 +341,11 @@
    ]
   },
   {
-   "dur": 2.6,
+   "dur": 6.5,
    "bg": {
     "type": "clip",
     "src": "media/carr_a.mp4",
-    "start": 27.5
+    "start": 26.6
    },
    "fx": [
     {
@@ -379,27 +358,19 @@
       }
      ],
      "t": 1.0,
-     "y": 430
-    }
-   ]
-  },
-  {
-   "dur": 3.9,
-   "bg": {
-    "type": "clip",
-    "src": "media/carr_a.mp4",
-    "start": 34.6
-   },
-   "fx": [
+     "y": 430,
+     "until": 5.2
+    },
     {
      "type": "title",
      "text": "Não pediu pra sair",
      "color": "dourado",
-     "t": 0.6,
-     "y": 1150
+     "t": 3.2,
+     "y": 150,
+     "until": 5.2
     }
    ],
-   "trans": "amarelo"
+   "trans": null
   },
   {
    "dur": 3.5,
