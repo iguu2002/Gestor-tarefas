@@ -45,9 +45,9 @@
   {
    "dur": 1.2,
    "bg": {
-    "type": "clip",
-    "src": "media/lino_lances.mp4",
-    "start": 0.0
+    "type": "photo",
+    "src": "media/lino_maos_olhos.jpg",
+    "kb": "in"
    },
    "fx": []
   },
@@ -76,7 +76,7 @@
       }
      ],
      "t": 2.0,
-     "y": 430
+     "y": 1250
     }
    ]
   },
@@ -115,7 +115,7 @@
       }
      ],
      "t": 1.6,
-     "y": 430,
+     "y": 1250,
      "sub": "mais que o dobro"
     }
    ],
@@ -249,7 +249,7 @@
       }
      ],
      "t": 0.2,
-     "y": 430,
+     "y": 1300,
      "sub": "em 2026"
     }
    ]
@@ -307,7 +307,7 @@
      "text": "Vende o Carrascal",
      "color": "vermelho",
      "t": 2.6,
-     "y": 1150
+     "y": 1550
     },
     {
      "type": "sfx",
@@ -355,9 +355,9 @@
     {
      "type": "sticker",
      "src": "media/escudo_roma.png",
-     "t": 3.5,
-     "hold": 0.9,
-     "y": 1150
+     "t": 3.7,
+     "hold": 0.7,
+     "y": 1500
     }
    ]
   },
