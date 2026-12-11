@@ -3,11 +3,11 @@
 ## Roteiro com marcações
 
 1. **Gancho**
-   > Chega no Barça, aparece com faixa no pulso. Sai do Barça, a faixa some. A internet quer saber: o que tá acontecendo no vestiário do Barcelona?
-   `[abertura: close do pulso enfaixado do Lamine Yamal → corte seco pro Lewandowski]`
+   > Oito anos de Bayern, e nenhuma faixa no pulso. Bastou o Lewandowski chegar no Barça pra aparecer enfaixado. E ele não é o único: uma faixa misteriosa tomou conta do vestiário do Barcelona, e até um ex-médico do Real Madrid já entrou na história.
+   `[abertura: Lewandowski no Bayern comemorando → corte seco pro Lewandowski no Barça com a faixa → close do pulso do Lamine]`
 
-2. > O Lewandowski passou anos no Bayern e a internet não acha uma foto dele com faixa. Chegou no Barça, apareceu com uma. Saiu pro Chicago Fire, e a faixa sumiu.
-   `[Lewandowski no Bayern → Lewandowski no Barça com a faixa → escudo do Chicago Fire]`
+2. > E olha o detalhe: saiu do Barça pro Chicago Fire, e a faixa sumiu.
+   `[Lewandowski no Chicago Fire comemorando → escudo do Chicago Fire]`
 
 3. > O Raphinha começou, o Lamine Yamal entrou na onda, o Gavi também. E agora até o Cancelo, que nunca usou na carreira, apareceu enfaixado.
    `[fotos: Raphinha, Yamal, Gavi, Cancelo — todos com a faixa]`
@@ -35,7 +35,7 @@
 
 ## Texto corrido (ElevenLabs)
 
-Chega no Barça, aparece com faixa no pulso. Sai do Barça, a faixa some. A internet quer saber: o que tá acontecendo no vestiário do Barcelona? O Lewandowski passou anos no Bayern e a internet não acha uma foto dele com faixa. Chegou no Barça, apareceu com uma. Saiu pro Chicago Fire, e a faixa sumiu. O Raphinha começou, o Lamine Yamal entrou na onda, o Gavi também. E agora até o Cancelo, que nunca usou na carreira, apareceu enfaixado. E o detalhe que mais viralizou: o Lamine usa a faixa em todo jogo do Barça. Mas, segundo a internet, quando veste a camisa da Espanha, ela desaparece. Aí veio a polêmica. Um ex-médico do Real Madrid, o Niko Mihić, insinuou que a faixa no pulso podia esconder outra coisa: disse que, se você quer um acesso fácil à veia, é na mão e no pulso. Só que ele não apresentou nenhuma prova. E o vestiário do Barça respondeu rindo: o Pau Víctor mandou três emojis de risada. E o Lamine contou a verdade no canal dele: machucou os dedos jogando videogame. Os amigos zoaram, disseram que ele parecia o Benzema, e ele resolveu deixar a faixa. Um médico italiano resumiu: é superstição. Pegou no time, virou amuleto. Ou seja: no Barça, a faixa virou moda. E quem chega, entra na onda. E aí: é só superstição, ou tem coisa aí? Comenta.
+Oito anos de Bayern, e nenhuma faixa no pulso. Bastou o Lewandowski chegar no Barça pra aparecer enfaixado. E ele não é o único: uma faixa misteriosa tomou conta do vestiário do Barcelona, e até um ex-médico do Real Madrid já entrou na história. E olha o detalhe: saiu do Barça pro Chicago Fire, e a faixa sumiu. O Raphinha começou, o Lamine Yamal entrou na onda, o Gavi também. E agora até o Cancelo, que nunca usou na carreira, apareceu enfaixado. E o detalhe que mais viralizou: o Lamine usa a faixa em todo jogo do Barça. Mas, segundo a internet, quando veste a camisa da Espanha, ela desaparece. Aí veio a polêmica. Um ex-médico do Real Madrid, o Niko Mihić, insinuou que a faixa no pulso podia esconder outra coisa: disse que, se você quer um acesso fácil à veia, é na mão e no pulso. Só que ele não apresentou nenhuma prova. E o vestiário do Barça respondeu rindo: o Pau Víctor mandou três emojis de risada. E o Lamine contou a verdade no canal dele: machucou os dedos jogando videogame. Os amigos zoaram, disseram que ele parecia o Benzema, e ele resolveu deixar a faixa. Um médico italiano resumiu: é superstição. Pegou no time, virou amuleto. Ou seja: no Barça, a faixa virou moda. E quem chega, entra na onda. E aí: é só superstição, ou tem coisa aí? Comenta.
 
 ## Mídias (manda tudo de uma vez)
 
@@ -63,6 +63,6 @@ Chega no Barça, aparece com faixa no pulso. Sai do Barça, a faixa some. A inte
 - **Niko Mihić:** confirmado (Marca, abril de 2025: "acesso venoso mais fácil é nas mãos e nos pulsos"). Sem prova; coloquei como "insinuou".
 - **Pau Víctor com três emojis:** confirmado.
 - **Médico italiano (vice-presidente da Federação de Médicos do Esporte):** confirmado, disse que provavelmente é superstição.
-- **Sem faixa no Bayern e na Espanha:** é o que viralizou; não achei checagem jornalística, por isso o roteiro fala "a internet não acha" e "segundo a internet".
+- **Oito anos de Bayern (2014–2022) sem faixa / sem faixa na Espanha:** é o que viralizou; não achei checagem jornalística, por isso o roteiro fala "a internet não acha" e "segundo a internet".
 - **Cancelo com faixa:** citado em matéria sobre a polêmica, sem explicação dele. Ele voltou ao Barça em agosto de 2026.
 - **Fora do roteiro:** o Carlos Espí, do texto original, não joga no Barça (foi pro Real Madrid). O boato de que Yamal e Lewandowski "recusaram antidoping" saiu sem prova, então deixei de fora.
