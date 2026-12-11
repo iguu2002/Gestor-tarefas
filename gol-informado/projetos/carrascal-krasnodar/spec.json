@@ -1,0 +1,422 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/carr_a.mp4",
+    "start": 22.0
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_krasnodar.png",
+     "t": 1.0,
+     "hold": 1.2,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/carr_b.mp4",
+    "start": 8.0,
+    "crop": [
+     576,
+     880,
+     0,
+     120
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/lino_lances.mp4",
+    "start": 0.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/carr_sorriso2.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_krasnodar.png",
+     "t": 0.5,
+     "hold": 1.1,
+     "y": 1150
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€7 mi",
+       "l": "setembro",
+       "hi": true
+      }
+     ],
+     "t": 2.0,
+     "y": 430
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/carr_a.mp4",
+    "start": 4.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Nem conversou",
+     "color": "vermelho",
+     "t": 0.6,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/carr_sorriso.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€15 mi",
+       "l": "Krasnodar",
+       "hi": true
+      }
+     ],
+     "t": 1.6,
+     "y": 430,
+     "sub": "mais que o dobro"
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/carr_a.mp4",
+    "start": 7.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Não chega",
+     "color": "vermelho",
+     "t": 0.8,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/carr_serio.jpg",
+    "kb": "in",
+    "box": [
+     510,
+     360,
+     480,
+     560
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.4,
+     "target": "box"
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/carr_a.mp4",
+    "start": 10.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€20 mi",
+       "l": "pedida do Flamengo",
+       "hi": true
+      },
+      {
+       "v": "R$ 124 mi",
+       "l": "em reais"
+      }
+     ],
+     "t": 0.1,
+     "y": 430
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/carr_a.mp4",
+    "start": 17.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€12 mi",
+       "l": "pagos em 2025",
+       "hi": true
+      }
+     ],
+     "t": 1.2,
+     "y": 430
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/carr_b.mp4",
+    "start": 3.8,
+    "crop": [
+     576,
+     880,
+     0,
+     120
+    ]
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/carr_comemora.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "52",
+       "l": "jogos"
+      },
+      {
+       "v": "9",
+       "l": "gols"
+      },
+      {
+       "v": "12",
+       "l": "assist.",
+       "hi": true
+      }
+     ],
+     "t": 0.2,
+     "y": 430,
+     "sub": "em 2026"
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/carr_dinamo.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "CSKA e Dínamo",
+     "color": "dourado",
+     "t": 1.8,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "split",
+    "left": {
+     "src": "media/carr_aponta.jpg"
+    },
+    "right": {
+     "src": "media/lino_branca.jpg",
+     "t": 0.3
+    }
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Quem sai?",
+     "color": "dourado",
+     "t": 1.2,
+     "y": 1150
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/carr_a.mp4",
+    "start": 31.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Vende o Carrascal",
+     "color": "vermelho",
+     "t": 2.6,
+     "y": 1150
+    },
+    {
+     "type": "sfx",
+     "k": "awkward",
+     "t": 2.8
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/lino_grito.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_flamengo.png",
+     "t": 0.3,
+     "hold": 1.0,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_lino_palmeiras.mp4",
+    "start": 7.0,
+    "cropX": [
+     0.27,
+     0.55
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Gol do título",
+     "color": "dourado",
+     "t": 0.5,
+     "y": 430
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_roma.png",
+     "t": 3.5,
+     "hold": 0.9,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/carr_a.mp4",
+    "start": 27.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2029",
+       "l": "contrato",
+       "hi": true
+      }
+     ],
+     "t": 1.0,
+     "y": 430
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/carr_a.mp4",
+    "start": 34.6
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Não pediu pra sair",
+     "color": "dourado",
+     "t": 0.6,
+     "y": 1150
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/lino_telefone.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Carrascal ou Lino?",
+     "color": "dourado",
+     "t": 0.6,
+     "y": 1150
+    }
+   ]
+  }
+ ]
+}

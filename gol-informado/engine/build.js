@@ -24,7 +24,8 @@ spec.scenes.forEach((s,i)=>{
     if(m){const [cw,ch,cx,cy]=m.slice(1).map(Number);
       if(cw>dim[0]*0.3&&ch>dim[1]*0.3&&(cw<dim[0]*0.96||ch<dim[1]*0.96)){s.bg.crop=[cw,ch,cx,cy];console.log(`cena ${i}: borda preta recortada (${dim.join('x')} -> ${cw}x${ch})`);}}
   }catch(e){}}
-  const cvr=s.bg.cropX!=null?`scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}:(iw-${W})*${s.bg.cropX}:(ih-${H})/2`:COVER;
+  const cxe=Array.isArray(s.bg.cropX)?`(${s.bg.cropX[0]}+(${s.bg.cropX[1]}-${s.bg.cropX[0]})*min(1\\,t/${(s.dur*sp).toFixed(3)}))`:s.bg.cropX;   // [início, fim]: câmera acompanha a jogada (vídeo horizontal)
+  const cvr=s.bg.cropX!=null?`scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}:(iw-${W})*${cxe}:(ih-${H})/2`:COVER;
   const cr=s.bg.crop?`crop=${s.bg.crop.join(':')},`:'';const dl=(s.bg.crop?cr:'')+(s.bg.delogo?`delogo=x=${s.bg.delogo[0]}:y=${s.bg.delogo[1]}:w=${s.bg.delogo[2]}:h=${s.bg.delogo[3]},`:'');
   if(s.bg.hd){  // vídeo de baixa resolução: recorta o 9:16 na resolução original e passa Real-ESRGAN 4x quadro a quadro (com cache)
     const X=s.bg.cropX??0.5,key=require('crypto').createHash('md5').update(JSON.stringify([s.bg.src,s.bg.start,sp,s.dur,s.bg.crop,s.bg.delogo,X,fps])).digest('hex').slice(0,12);
