@@ -129,3 +129,5 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - Gol/pênalti só entra se o trecho mostrar a bola entrando; se o clipe corta antes, não usar o chute.
 - Logo de emissora (DAZN etc.) em entrevista: tirar com `crop` (zoom), não deixar aparecer.
 - Conferir fim dos clipes com `blackdetect` (edições do TikTok costumam terminar em preto).
+
+- **Títulos com tremidinha + RGB (padrão):** entrada com tremida forte que acalma em ~0,4s, micro-tremor contínuo, RGB discreto (vermelho/ciano) que aumenta na entrada e na saída, saída em glitch. Desligue com `"titleFx": false` no spec.
