@@ -317,7 +317,7 @@ function sticker(f,ft,faces,lt,s){
 function crest(f,ft,lt,s){
   const hold=f.hold||2.6,end=Math.min(fadeOut(lt,s.dur,.25),clamp((hold+.3-ft)/.3));if(end<=0)return '';
   const grp=s.fx.filter(g=>g.type==='sticker'&&g.src&&!g.label&&!g.boxed&&g.t<f.t+(f.hold||2.6)+.3&&f.t<g.t+(g.hold||2.6)+.3);
-  const n=grp.length,i=grp.indexOf(f),sz=f.size||(n>1?330:380),gap=60;
+  const n=grp.length,i=grp.indexOf(f),sz=f.size||(n>1?420:520),gap=60;
   const cx=W/2+(i-(n-1)/2)*(sz+gap),cy=f.y||1470;
   const e=1-Math.pow(1-clamp(ft/.55),3),over=Math.sin(clamp(ft/.55)*Math.PI)*0.06;
   const k=(0.55+0.45*e+over)*(0.85+0.15*end),o=clamp(ft/.25)*end;
@@ -417,13 +417,13 @@ window.events=()=>{
     if(s.i>0){
       if(s.riser)ev.push({t:s.t0-1.55,k:'riser_metallic'});
       else if(s.trans)ev.push({t:s.t0,k:'burn_'+s.trans});           // som original do film burn
-      else if(!s.noPunch&&(s.whoosh??(s.i%3===2)))ev.push({t:s.t0-0.12,k:W3[(wi++)%W3.length]});  // whoosh só em parte das trocas
+      else if(!s.noPunch&&(s.whoosh??(s.i%3===2))){const w=wi++;ev.push(SPEC.click&&w%2?{t:s.t0-0.03,k:'click'}:{t:s.t0-0.12,k:W3[(w>>(SPEC.click?1:0))%W3.length]});}  // com SPEC.click, metade das trocas vira clique de mouse  // whoosh só em parte das trocas
     }
     for(const f of (s.fx||[])){
       const t=s.t0+(f.t||0);
       if(f.type==='sfx')ev.push({t,k:f.k});
       if(f.type==='sticker')ev.push({t,k:'pop1'});
-      if(f.type==='title'||f.type==='number'){const money=f.cash??/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS|BILH/i.test((f.text||'')+' '+(f.sub||'')+' '+(f.items||[]).map(i=>(i.v||'')+' '+(i.l||'')).join(' '));ev.push({t,k:money?((ev.filter(e=>e.k.startsWith('cash')).length%2)?'cash2':'cash'):'hit'});}
+      if(f.type==='title'||f.type==='number'){const money=f.cash??/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS|BILH/i.test((f.text||'')+' '+(f.sub||'')+' '+(f.items||[]).map(i=>(i.v||'')+' '+(i.l||'')).join(' '));ev.push({t,k:money?((ev.filter(e=>e.k.startsWith('cash')).length%2)?'cash2':'cash'):(SPEC.click&&f.type==='number'?'click':'hit')});}
       if(f.type==='post'&&f.heart!=null)ev.push({t:s.t0+f.heart,k:'pop1'});
       if(f.type==='circle'&&s.bg.type!=='clip'){   // som só se o círculo realmente aparece
         const src=s.bg.src||'';const hasFace=(f.target&&f.target!=='face')||((FACES[src]||[]).length>0);
