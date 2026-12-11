@@ -332,11 +332,16 @@ function title(f,ft,faces,s,lt,capY,until){
   const spot=f._spot||(f._spot=freeSpot(bands.filter(b=>b.y+b.h<capY-20),faces)||bands[0]);
   // entrada: pop-in suave no próprio lugar (sem deslizar), saída com fade
   const e=eOut(ft/.35),k=0.8+0.2*e,dy=0,o=clamp(ft/.2)*fadeOut(lt,until,.2);
+  // tremidinha + RGB discreto: forte na entrada/saída, micro-tremor contínuo (troca a cada ~2 quadros)
+  const gl=SPEC.titleFx!==false,hr=n=>{const x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x)-0.5;};
+  const fr=Math.floor(ft*15),left=until-lt,burst=Math.max(1-ft/.4,left<.25?1-left/.25:0,0);
+  const amp=gl?1.6+14*burst:0,jx=hr(fr)*amp,jy=hr(fr+7.3)*amp*.6,jr=gl?hr(fr+3.1)*(0.5+2.5*burst):0;
+  const rgb=gl?2.5+7*burst:0,rx=rgb*(1+hr(fr+9.9)*.6);
   const size=f.size||(f.text.length>9?Math.max(120,Math.round(220*9/f.text.length)):220);
   // cor e peso por título (combinar com as cores do clube/cena)
   const TC={amarelo:'#FFE14D',dourado:'#FFC845',vermelho:'#E8233F',azul:'#2F7BFF',grena:'#A50044',celeste:'#5EC8FF',verde:'#2EE87A',roxo:'#A855F7',laranja:'#FF7A1A',branco:'#FFFFFF',rosa:'#FF5FA8'};
   const col=TC[f.color]||f.color,heavy=f.font==='black';
-  const st=(col?`color:${col};-webkit-text-stroke:5px color-mix(in srgb,${col} 15%,#000);paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.55);`:'')
+  const st=(col?`color:${col};-webkit-text-stroke:5px color-mix(in srgb,${col} 15%,#000);paint-order:stroke fill;text-shadow:${gl?`${(-rx).toFixed(1)}px 0 0 rgba(255,0,70,.55),${rx.toFixed(1)}px 0 0 rgba(0,225,255,.55),`:''}0 6px 18px rgba(0,0,0,.55);`:'')
     +`font-family:Barlow;font-weight:800;letter-spacing:0;`;
   // texto longo quebra em 2 linhas equilibradas; tamanho pela linha mais longa
   let lines=[f.text];
@@ -346,7 +351,7 @@ function title(f,ft,faces,s,lt,capY,until){
   const longest=Math.max(...lines.map(l=>l.length));
   const sz=f.size||Math.min(190,Math.round(1650/Math.max(4,longest)));
   const txt=lines.map(esc).join('<br>');
-  return `<div class="title" style="top:${spot.y+(th-sz*lines.length)/2}px;font-size:${sz}px;line-height:0.9;${st}opacity:${o.toFixed(3)};transform:translateY(${dy.toFixed(1)}px) scale(${k.toFixed(3)})">${txt}</div>`;
+  return `<div class="title" style="top:${spot.y+(th-sz*lines.length)/2}px;font-size:${sz}px;line-height:0.9;${st}opacity:${o.toFixed(3)};transform:translate(${jx.toFixed(1)}px,${(dy+jy).toFixed(1)}px) rotate(${jr.toFixed(2)}deg) scale(${k.toFixed(3)})">${txt}</div>`;
 }
 function numberCard(f,ft,faces,lt,s,capY){
   const h=300,ys=[300,520,760,980].map(y=>({x:120,y,w:W-240,h}));
