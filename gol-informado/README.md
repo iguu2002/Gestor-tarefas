@@ -131,3 +131,4 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - Conferir fim dos clipes com `blackdetect` (edições do TikTok costumam terminar em preto).
 
 - **Títulos com tremidinha + RGB (padrão):** entrada com tremida forte que acalma em ~0,4s, micro-tremor contínuo, RGB discreto (vermelho/ciano) que aumenta na entrada e na saída, saída em glitch. Desligue com `"titleFx": false` no spec.
+- **Círculo com box manual:** nunca chutar a posição do rosto. Antes do render, recorte a foto com grade (linhas a cada 100px) e marque o box da testa ao queixo, de orelha a orelha; depois confira 1 quadro do vídeo no momento do círculo.
