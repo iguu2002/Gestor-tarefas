@@ -3,7 +3,7 @@
 ## Roteiro com marcações
 
 1. **Gancho**
-   > Lembra da rivalidade Messi e Cristiano Ronaldo? Pois é, o futebol pode ter achado a próxima. E o novo Messi não é quem você imagina.
+   > O futebol pode ter achado o novo Messi e Cristiano Ronaldo. Só que o novo Messi não é quem você imagina.
    `[abertura: Messi e Cristiano frente a frente → corte seco pro Raphinha comemorando]`
 2. > Durante quase uma década, os dois dominaram o futebol. Um quebrava o recorde do outro, e o Clássico virou o maior jogo do planeta.
    `[Messi x Cristiano em El Clásico]`
@@ -27,7 +27,7 @@
 
 ## Texto corrido (ElevenLabs)
 
-Lembra da rivalidade Messi e Cristiano Ronaldo? Pois é, o futebol pode ter achado a próxima. E o novo Messi não é quem você imagina. Durante quase uma década, os dois dominaram o futebol. Um quebrava o recorde do outro, e o Clássico virou o maior jogo do planeta. Quando o Mbappé chegou no Real, todo mundo já sabia quem seria o novo Cristiano. E ele tá cumprindo: na quarta, contra o Arsenal, tirou um recorde do próprio Messi. Virou o jogador com mais gols na Champions antes dos 28 anos: 78. Só que ninguém esperava que o novo Messi fosse o Raphinha. O mesmo Raphinha que quase saiu do Barça em 2024. Teve proposta da Arábia, parte da torcida queria trocar ele pelo Nico Williams, e ele mesmo pensou em ir embora. Quem segurou foi o Flick, com uma ligação. Hoje, ele virou uma máquina de gols: são 26 na temporada. Só na LaLiga, 21 gols em 15 jogos. Mais que o Mbappé. E olha o ritmo: se continuar assim, ele chega perto dos 50 gols do Messi em 2012, o recorde de uma única temporada de LaLiga. E não é só número: nessa semana, foi ele que decidiu contra o City do Haaland na Champions. Ou seja: de um lado, o Mbappé no Real. Do outro, o Raphinha no Barça. E o Clássico volta a ter dois artilheiros brigando por tudo. E aí: quem leva a Bola de Ouro dessa temporada? Raphinha ou Mbappé? Comenta.
+O futebol pode ter achado o novo Messi e Cristiano Ronaldo. Só que o novo Messi não é quem você imagina. Durante quase uma década, os dois dominaram o futebol. Um quebrava o recorde do outro, e o Clássico virou o maior jogo do planeta. Quando o Mbappé chegou no Real, todo mundo já sabia quem seria o novo Cristiano. E ele tá cumprindo: na quarta, contra o Arsenal, tirou um recorde do próprio Messi. Virou o jogador com mais gols na Champions antes dos 28 anos: 78. Só que ninguém esperava que o novo Messi fosse o Raphinha. O mesmo Raphinha que quase saiu do Barça em 2024. Teve proposta da Arábia, parte da torcida queria trocar ele pelo Nico Williams, e ele mesmo pensou em ir embora. Quem segurou foi o Flick, com uma ligação. Hoje, ele virou uma máquina de gols: são 26 na temporada. Só na LaLiga, 21 gols em 15 jogos. Mais que o Mbappé. E olha o ritmo: se continuar assim, ele chega perto dos 50 gols do Messi em 2012, o recorde de uma única temporada de LaLiga. E não é só número: nessa semana, foi ele que decidiu contra o City do Haaland na Champions. Ou seja: de um lado, o Mbappé no Real. Do outro, o Raphinha no Barça. E o Clássico volta a ter dois artilheiros brigando por tudo. E aí: quem leva a Bola de Ouro dessa temporada? Raphinha ou Mbappé? Comenta.
 
 ## Mídias
 
