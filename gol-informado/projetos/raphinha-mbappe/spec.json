@@ -38,7 +38,7 @@
    "dur": 2.8,
    "bg": {
     "type": "photo",
-    "src": "media/raphinha_punhos.jpg",
+    "src": "media/r_sorri.jpg",
     "kb": "in"
    },
    "fx": [
@@ -347,26 +347,16 @@
   {
    "dur": 4.3,
    "bg": {
-    "type": "clip",
-    "src": "media/gol_mbappe1.mp4",
-    "start": 8.6
-   },
-   "fx": [
-    {
-     "type": "sticker",
-     "src": "media/escudo_real.png",
-     "t": 0.4,
-     "hold": 1.2,
-     "y": 1150
+    "type": "split",
+    "left": {
+     "src": "media/mbappe_joelho.jpg"
     },
-    {
-     "type": "sticker",
-     "src": "media/escudo_barcelona.png",
-     "t": 2.6,
-     "hold": 1.4,
-     "y": 1150
+    "right": {
+     "src": "media/r_grito.jpg",
+     "t": 2.9
     }
-   ],
+   },
+   "fx": [],
    "trans": "vermelho"
   },
   {
