@@ -1,0 +1,285 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "azul",
+  "celeste"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 3.781,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_1.mp4",
+    "start": 10.219,
+    "kb": "in"
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/haaland_palmas.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 1.666,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_2.mp4",
+    "start": 4.634
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2034",
+       "l": "contrato com o City",
+       "hi": true
+      }
+     ],
+     "sub": "sem multa rescisória",
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.155,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_b.mp4",
+    "start": 2.245,
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.176,
+   "bg": {
+    "type": "photo",
+    "src": "media/guardiola.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "114",
+       "l": "de 115 acusações",
+       "hi": true
+      }
+     ],
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.944,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_b.mp4",
+    "start": 10.356
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.275,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_2.mp4",
+    "start": 6.925
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Rebaixamento?",
+     "color": "vermelho",
+     "t": 2.2,
+     "y": 1150
+    }
+   ],
+   "trans": "vermelho",
+   "riser": true
+  },
+  {
+   "dur": 2.972,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_a.mp4",
+    "start": 6.728
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 1.86,
+     "hold": 1.3,
+     "y": 1150
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/flick_bracos.jpg",
+    "kb": "in"
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.21,
+   "bg": {
+    "type": "photo",
+    "src": "media/flick_sorriso.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Três vezes sim",
+     "color": "dourado",
+     "t": 1.206,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 1.537,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_2.mp4",
+    "start": 9.863
+   },
+   "fx": [],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "board",
+    "tag": "HOJE · CHAMPIONS",
+    "home": {
+     "name": "BARCELONA",
+     "src": "media/escudo_barcelona.png",
+     "score": "?"
+    },
+    "away": {
+     "name": "MAN. CITY",
+     "src": "media/escudo_city.png",
+     "score": "?"
+    }
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.325,
+   "bg": {
+    "type": "clip",
+    "src": "media/v_a.mp4",
+    "start": 26.375
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.064,
+   "bg": {
+    "type": "photo",
+    "src": "media/haaland_bracos.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Audição",
+     "color": "dourado",
+     "t": 2.364,
+     "y": 1150
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 3.925,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_1.mp4",
+    "start": 0.575
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.468,
+   "bg": {
+    "type": "photo",
+    "src": "media/haaland_serio.jpg",
+    "kb": "in"
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.014,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_1.mp4",
+    "start": 5.886
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.285,
+   "bg": {
+    "type": "photo",
+    "src": "media/haaland_careta.jpg",
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "De propósito?",
+     "color": "dourado",
+     "t": 0.8,
+     "y": 1150
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.707,
+   "bg": {
+    "type": "clip",
+    "src": "media/haaland_2.mp4",
+    "start": 0.593,
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Quantos gols?",
+     "color": "dourado",
+     "t": 0.607,
+     "y": 1150
+    }
+   ],
+   "trans": "laranja"
+  }
+ ]
+}

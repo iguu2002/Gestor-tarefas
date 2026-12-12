@@ -1,0 +1,207 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColor": "azul",
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_juventus.png",
+    "imgW": 420,
+    "y": 820,
+    "kb": "out"
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_bayern.png",
+    "imgW": 480,
+    "y": 820
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.9,
+     "text": "RUMORES",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1250
+    },
+    {
+     "type": "sfx",
+     "t": 2.72,
+     "k": "vineboom"
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/kj_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.2
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/kj_juventus.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.0,
+     "text": "QUASE NÃO JOGOU",
+     "font": "black",
+     "color": "branco"
+    }
+   ]
+  },
+  {
+   "dur": 6.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/kj_video.mp4",
+    "start": 8.6,
+    "delogo": [
+     440,
+     25,
+     120,
+     110
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 3.7,
+     "text": "45 GOLS · 95 JOGOS",
+     "sub": "PELO CRUZEIRO"
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 5.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/kj_video.mp4",
+    "start": 15.3,
+    "delogo": [
+     440,
+     25,
+     120,
+     110
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 2.9,
+     "text": "≈ R$ 152 MILHÕES",
+     "sub": "TRANSFERMARKT",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/kj_celular.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.4,
+     "text": "EUROPA"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/pedrinho.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.4
+    },
+    {
+     "type": "title",
+     "t": 1.9,
+     "text": "CONHECE MEU DESEJO",
+     "font": "black",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 6.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/kj_video.mp4",
+    "start": 0.0,
+    "delogo": [
+     440,
+     25,
+     120,
+     110
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 4.7,
+     "text": "CONTRATO ATÉ 2030",
+     "sub": "COM O CRUZEIRO"
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/kj_comemorando.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.8,
+     "text": "EUROPA OU CRUZEIRO?",
+     "font": "black",
+     "y": 1400
+    }
+   ],
+   "trans": "amarelo"
+  }
+ ],
+ "faces": {
+  "media/kj_serio.jpg": [
+   [
+    1150,
+    190,
+    520,
+    620
+   ]
+  ]
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "talk",
+ "noCaptions": true,
+ "duration": 81.0,
+ "scenes": [
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_vini.mp4",
+    "start": 3.0,
+    "kb": "in"
+   },
+   "fx": []
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_grito.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 3.0,
+     "hold": 2.0,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_vini2.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_hilal.png",
+     "t": 1.0,
+     "hold": 2.2,
+     "y": 1150
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_vini2.mp4",
+    "start": 8.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "+€100 mi",
+       "l": "pro Real Madrid",
+       "hi": true
+      }
+     ],
+     "y": 1150,
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_vini.mp4",
+    "start": 8.3
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€1 bilhão",
+       "l": "em salários",
+       "hi": true
+      }
+     ],
+     "y": 1150,
+     "t": 1.2
+    }
+   ]
+  },
+  {
+   "dur": 6.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_peito.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_ahli.png",
+     "t": 2.4,
+     "hold": 1.7,
+     "y": 1150
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€1 bi",
+       "l": "Al Ahli · 2024, em 5 anos",
+       "hi": true
+      }
+     ],
+     "y": 1150,
+     "t": 4.3
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 5.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_vini2.mp4",
+    "start": 12.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Recusou",
+     "color": "dourado",
+     "t": 0.5,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/cabisbaixo.mp4",
+    "start": 7.5,
+    "crop": [
+     520,
+     924,
+     28,
+     80
+    ]
+   },
+   "fx": [],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 5.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_sorriso.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2032",
+       "l": "renovou após 19 meses de novela",
+       "hi": true
+      }
+     ],
+     "y": 1150,
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_vini.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "30 → 24",
+       "l": "pediu x levou (€ mi por ano)",
+       "hi": true
+      }
+     ],
+     "y": 1150,
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/cabisbaixo.mp4",
+    "start": 0.3,
+    "crop": [
+     520,
+     924,
+     28,
+     80
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sem gol",
+     "color": "dourado",
+     "t": 3.0,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_aplaude.jpg",
+    "kb": "in",
+    "box": [
+     580,
+     440,
+     350,
+     400
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.2,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Vaiado no Bernabéu",
+     "color": "dourado",
+     "t": 2.0,
+     "y": 1150
+    }
+   ],
+   "trans": "amarelo",
+   "riser": true
+  },
+  {
+   "dur": 5.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/mourinho.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sfx",
+     "k": "idea",
+     "t": 2.6
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_vini2.mp4",
+    "start": 3.4,
+    "speed": 0.85
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€130 mi",
+       "l": "em janeiro, o Real vende",
+       "hi": true
+      }
+     ],
+     "y": 1150,
+     "t": 1.6
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_camisa.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Era intocável",
+     "color": "dourado",
+     "t": 2.4,
+     "y": 1150
+    },
+    {
+     "type": "sfx",
+     "k": "awkward",
+     "t": 5.0
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/romano.mp4",
+    "start": 2.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Não sai em janeiro",
+     "color": "dourado",
+     "t": 2.6,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 8.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_hilal.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_hilal.png",
+     "t": 1.0,
+     "hold": 2.6,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Aceitaria?",
+     "color": "dourado",
+     "t": 5.4,
+     "y": 1150
+    }
+   ],
+   "trans": "laranja"
+  }
+ ]
+}
