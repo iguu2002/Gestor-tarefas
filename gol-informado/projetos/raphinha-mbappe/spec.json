@@ -190,7 +190,7 @@
    "dur": 6.0,
    "bg": {
     "type": "photo",
-    "src": "media/raphinha_chuva.jpg",
+    "src": "media/r_grito.jpg",
     "kb": "in"
    },
    "fx": [
@@ -345,18 +345,39 @@
    "trans": "laranja"
   },
   {
-   "dur": 4.3,
+   "dur": 2.7,
    "bg": {
-    "type": "split",
-    "left": {
-     "src": "media/mbappe_joelho.jpg"
-    },
-    "right": {
-     "src": "media/r_grito.jpg",
-     "t": 2.9
-    }
+    "type": "photo",
+    "src": "media/mbappe_joelho.jpg",
+    "kb": "in"
    },
-   "fx": [],
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 0.7,
+     "hold": 1.4,
+     "y": 1150
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 1.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_sorri.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 0.3,
+     "hold": 1.0,
+     "y": 1150
+    }
+   ],
    "trans": "vermelho"
   },
   {
