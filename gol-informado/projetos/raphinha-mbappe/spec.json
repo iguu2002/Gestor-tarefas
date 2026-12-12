@@ -395,5 +395,7 @@
    ],
    "trans": "amarelo"
   }
- ]
+ ],
+ "flashSfx": "flash_cam",
+ "flashSfxVol": 1.6
 }
