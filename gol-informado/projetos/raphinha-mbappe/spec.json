@@ -1,0 +1,409 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "scenes": [
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1.mp4",
+    "start": 13.0,
+    "crop": [
+     576,
+     600,
+     0,
+     0
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Novo Messi e CR7?",
+     "t": 0.6,
+     "y": 1350,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_punhos.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Não é quem você imagina",
+     "t": 0.4,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1.mp4",
+    "start": 9.0
+   },
+   "fx": [],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1.mp4",
+    "start": 34.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Clássico",
+     "t": 2.3,
+     "y": 1350,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe_bracos.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 0.8,
+     "hold": 1.4,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Novo Cristiano",
+     "t": 3.2,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_mbappe2.mp4",
+    "start": 1.5
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe_aceno.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Recorde do Messi",
+     "t": 0.2,
+     "y": 1300,
+     "color": "amarelo",
+     "until": 3.9
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "78",
+       "l": "gols na Champions antes dos 28",
+       "hi": true
+      }
+     ],
+     "t": 4.2,
+     "y": 1300
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_palmas.jpg",
+    "kb": "in",
+    "box": [
+     545,
+     240,
+     400,
+     470
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 2.6,
+     "target": "box"
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_sorriso.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Quase saiu",
+     "t": 1.2,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 6.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_chuva.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Arábia",
+     "t": 0.6,
+     "y": 1300,
+     "color": "amarelo",
+     "until": 2.9
+    },
+    {
+     "type": "title",
+     "text": "Nico Williams",
+     "t": 3.1,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/flick_sorriso.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Flick ligou",
+     "t": 1.0,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/c2.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "26",
+       "l": "gols na temporada",
+       "hi": true
+      }
+     ],
+     "t": 2.3,
+     "y": 250
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/c2.mp4",
+    "start": 8.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "21 gols",
+       "l": "em 15 jogos na LaLiga",
+       "hi": true
+      }
+     ],
+     "t": 0.6,
+     "y": 250,
+     "until": 2.9
+    },
+    {
+     "type": "title",
+     "text": "Mais que o Mbappé",
+     "t": 3.1,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_braco.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Ritmo",
+     "t": 0.4,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/messi.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "50",
+       "l": "gols do Messi na LaLiga 2011/12",
+       "hi": true
+      }
+     ],
+     "t": 1.0,
+     "y": 1300
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 5.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_raphinha.mp4",
+    "start": 8.7,
+    "speed": 0.85
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_city.png",
+     "t": 0.2,
+     "hold": 1.5,
+     "y": 1150
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_mbappe1.mp4",
+    "start": 8.6
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 0.4,
+     "hold": 1.2,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 2.6,
+     "hold": 1.4,
+     "y": 1150
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1.mp4",
+    "start": 44.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Brigando por tudo",
+     "t": 1.6,
+     "y": 1350,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.73,
+   "bg": {
+    "type": "clip",
+    "src": "media/c2.mp4",
+    "start": 13.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Raphinha ou Mbappé?",
+     "t": 0.4,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "amarelo"
+  }
+ ]
+}
