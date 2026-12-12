@@ -37,9 +37,9 @@
   {
    "dur": 2.8,
    "bg": {
-    "type": "photo",
-    "src": "media/r_sorri.jpg",
-    "kb": "in"
+    "type": "clip",
+    "src": "media/meme.mp4",
+    "start": 1.5
    },
    "fx": [
     {
