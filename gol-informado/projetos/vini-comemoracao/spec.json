@@ -1,0 +1,275 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "flash_cam",
+ "flashSfxVol": 1.6,
+ "scenes": [
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/c2.mp4",
+    "start": 0.2
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "O que significa?",
+     "t": 1.2,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3.mp4",
+    "start": 1.2
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Não era dinheiro",
+     "t": 0.4,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1b.mp4",
+    "start": 0.0,
+    "cropX": [
+     0.2,
+     0.45
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Tão mal...",
+     "t": 0.2,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_rosto.jpg",
+    "kb": "in"
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_fita.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "meme",
+     "src": "media/meme_harold.jpg",
+     "t": 0.05,
+     "hold": 1.6,
+     "w": 820,
+     "y": 950
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1b.mp4",
+    "start": 10.6,
+    "cropX": 0.8,
+    "speed": 0.62
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Ainda dá tempo",
+     "t": 0.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_corre.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Voltando",
+     "t": 0.2,
+     "y": 250,
+     "color": "amarelo"
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 0.6,
+     "hold": 1.4,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/c2.mp4",
+    "start": 8.7,
+    "speed": 0.71
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Cristiano no auge",
+     "t": 3.4,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 5.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3.mp4",
+    "start": 17.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Ostentação?",
+     "t": 1.7,
+     "y": 250,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Arrogância?",
+     "t": 3.4,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_maos.jpg",
+    "kb": "in",
+    "box": [
+     640,
+     160,
+     290,
+     380
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.2,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Nada a ver com dinheiro",
+     "t": 1.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/c4.mp4",
+    "start": 10.75
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Passar a borracha",
+     "t": 1.3,
+     "y": 250,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Capítulo novo",
+     "t": 4.6,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_camisa.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Seremos nós de novo",
+     "t": 2.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.27,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_grito.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Outra chance?",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  }
+ ]
+}
