@@ -137,4 +137,4 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 
 - **Meme (fx `meme`):** imagem solta, sem preencher a tela, com zoom out rápido no começo e desacelerando, mais o "vine boom". Ex.: `{type:"meme",src:"media/x.jpg",t:3.0,hold:0.85,w:760,y:900}`.
 
-- **`fit` nos clipes (menos zoom):** `bg.fit: 1.05` (vídeo 3:4) ou `1.3` (horizontal) mostra o vídeo quase inteiro sobre o próprio vídeo desfocado. Usar em vídeo de baixa resolução ou horizontal, pra não cortar o jogador pela metade nem perder qualidade.
+- **Lances com zoom (padrão):** o usuário prefere o vídeo preenchendo a tela, com zoom. O modo `bg.fit` (vídeo menor sobre fundo desfocado) ficou feio: não usar. Pra não cortar o jogador, usar `cropX`.

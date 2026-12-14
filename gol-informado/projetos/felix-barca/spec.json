@@ -41,8 +41,7 @@
    "bg": {
     "type": "clip",
     "src": "media/v1.mp4",
-    "start": 0.0,
-    "fit": 1.3
+    "start": 0.0
    },
    "fx": [
     {
@@ -174,8 +173,7 @@
    "bg": {
     "type": "clip",
     "src": "media/v1.mp4",
-    "start": 11.0,
-    "fit": 1.3
+    "start": 11.0
    },
    "fx": [
     {
@@ -221,8 +219,7 @@
    "bg": {
     "type": "clip",
     "src": "media/v2.mp4",
-    "start": 16.0,
-    "fit": 1.05
+    "start": 16.0
    },
    "fx": [
     {
@@ -262,8 +259,7 @@
    "bg": {
     "type": "clip",
     "src": "media/v2.mp4",
-    "start": 56.0,
-    "fit": 1.05
+    "start": 56.0
    },
    "fx": [
     {
@@ -302,8 +298,7 @@
    "bg": {
     "type": "clip",
     "src": "media/v1.mp4",
-    "start": 8.2,
-    "fit": 1.3
+    "start": 8.2
    },
    "fx": [
     {
