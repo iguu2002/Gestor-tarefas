@@ -29,6 +29,9 @@ spec.scenes.forEach((s,i)=>{
       if(cw>dim[0]*0.3&&ch>dim[1]*0.3&&(cw<dim[0]*0.96||ch<dim[1]*0.96)){s.bg.crop=[cw,ch,cx,cy];console.log(`cena ${i}: borda preta recortada (${dim.join('x')} -> ${cw}x${ch})`);}}
   }catch(e){}}
   const cxe=Array.isArray(s.bg.cropX)?`(${s.bg.cropX[0]}+(${s.bg.cropX[1]}-${s.bg.cropX[0]})*min(1\\,t/${(s.dur*sp).toFixed(3)}))`:s.bg.cropX;   // [início, fim]: câmera acompanha a jogada (vídeo horizontal)
+  // fit: mostra o vídeo inteiro (menos zoom, mais qualidade) sobre um fundo desfocado do próprio vídeo; número = zoom do vídeo da frente
+  const fitv=s.bg.fit===true?1:s.bg.fit;
+  const FIT=fitv?`split[fa][fb];[fa]${COVER},boxblur=28:2,eq=brightness=-0.12[fbg];[fb]scale=${Math.round(W*fitv/2)*2}:-2[ffg];[fbg][ffg]overlay=(W-w)/2:(H-h)/2`:null;
   const cvr=s.bg.cropX!=null?`scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}:(iw-${W})*${cxe}:(ih-${H})/2`:COVER;
   const cr=s.bg.crop?`crop=${s.bg.crop.join(':')},`:'';const dl=(s.bg.crop?cr:'')+(s.bg.delogo?`delogo=x=${s.bg.delogo[0]}:y=${s.bg.delogo[1]}:w=${s.bg.delogo[2]}:h=${s.bg.delogo[3]},`:'');
   if(s.bg.hd){  // vídeo de baixa resolução: recorta o 9:16 na resolução original e passa Real-ESRGAN 4x quadro a quadro (com cache)
@@ -39,7 +42,7 @@ spec.scenes.forEach((s,i)=>{
       execFileSync('python3',[path.join(__dirname,'upscale_dir.py'),raw,up],{stdio:'inherit'});fs.writeFileSync(path.join(hd,'ok'),'');}
     for(const f of fs.readdirSync(up))fs.copyFileSync(path.join(up,f),path.join(d,f));
   } else
-  ff(['-ss',String(s.bg.start||0),'-t',String(s.dur*sp+0.2),'-i',path.join(proj,s.bg.src),'-an','-vf',`${dl}setpts=PTS/${sp},fps=${fps},${cvr}`,'-q:v','3',path.join(d,'%04d.jpg')]);
+  ff(['-ss',String(s.bg.start||0),'-t',String(s.dur*sp+0.2),'-i',path.join(proj,s.bg.src),'-an','-vf',`${dl}setpts=PTS/${sp},fps=${fps},${FIT||cvr}`,'-q:v','3',path.join(d,'%04d.jpg')]);
   s._n=fs.readdirSync(d).length;
 });
 // imagens usadas (para detecção de rosto)
