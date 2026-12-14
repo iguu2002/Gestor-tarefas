@@ -43,11 +43,12 @@
    },
    "fx": [
     {
-     "type": "title",
-     "text": "Disse não",
-     "t": 2.9,
-     "y": 1300,
-     "color": "amarelo"
+     "type": "meme",
+     "src": "media/meme_eunao.jpg",
+     "t": 3.0,
+     "hold": 0.85,
+     "w": 760,
+     "y": 900
     }
    ],
    "trans": "azul"

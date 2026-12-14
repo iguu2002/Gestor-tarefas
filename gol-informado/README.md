@@ -134,3 +134,5 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - **Círculo com box manual:** nunca chutar a posição do rosto. Antes do render, recorte a foto com grade (linhas a cada 100px) e marque o box da testa ao queixo, de orelha a orelha; depois confira 1 quadro do vídeo no momento do círculo.
 
 - **Som da abertura alternado:** não repetir o mesmo som em vídeos seguidos. Revezar entre `awkward`, `idea` e `flash_cam` (flash de câmera) com `"flashSfx": "..."` no spec.
+
+- **Meme (fx `meme`):** imagem solta, sem preencher a tela, com zoom out rápido no começo e desacelerando, mais o "vine boom". Ex.: `{type:"meme",src:"media/x.jpg",t:3.0,hold:0.85,w:760,y:900}`.

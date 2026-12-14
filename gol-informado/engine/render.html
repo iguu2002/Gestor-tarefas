@@ -308,7 +308,7 @@ function meme(f,ft){
   const o=Math.min(clamp(ft/0.08),ft>hold?1-clamp((ft-hold)/0.25):1);
   const w=f.w??820,y=f.y??960;
   return `<div style="position:absolute;left:${(W-w)/2}px;top:${y}px;width:${w}px;transform:translate(0,-50%) scale(${k.toFixed(4)}) rotate(${(f.rot??-2)}deg);transform-origin:50% 50%;opacity:${o.toFixed(3)}">
-    <img src="${f.src}" style="display:block;width:100%;border-radius:22px;border:8px solid #fff;box-shadow:0 18px 50px rgba(0,0,0,.55)"></div>`;
+    <img src="${src(f.src)}" style="display:block;width:100%;border-radius:22px;border:8px solid #fff;box-shadow:0 18px 50px rgba(0,0,0,.55)"></div>`;
 }
 function sticker(f,ft,faces,lt,s){
   if(f.src&&!f.label&&!f.boxed)return crest(f,ft,lt,s);
