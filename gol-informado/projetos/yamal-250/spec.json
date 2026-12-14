@@ -290,11 +290,11 @@
    },
    "fx": [
     {
-     "type": "sticker",
-     "src": "media/escudo_barcelona.png",
-     "t": 0.3,
-     "hold": 1.6,
-     "y": 1150
+     "type": "title",
+     "text": "Abraça o projeto",
+     "t": 0.4,
+     "y": 250,
+     "color": "amarelo"
     }
    ],
    "trans": "vermelho"
