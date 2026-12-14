@@ -14,31 +14,21 @@
  "flashSfxVol": 1.6,
  "scenes": [
   {
-   "dur": 4.0,
+   "dur": 6.7,
    "bg": {
     "type": "clip",
     "src": "media/v4.mp4",
     "start": 0.0
    },
-   "fx": []
-  },
-  {
-   "dur": 2.7,
-   "bg": {
-    "type": "clip",
-    "src": "media/v4.mp4",
-    "start": 5.5
-   },
    "fx": [
     {
      "type": "title",
      "text": "Nunca esteve tão perto",
-     "t": 0.6,
+     "t": 4.6,
      "y": 1300,
      "color": "amarelo"
     }
-   ],
-   "trans": "azul"
+   ]
   },
   {
    "dur": 3.7,
@@ -62,8 +52,8 @@
    "dur": 4.5,
    "bg": {
     "type": "clip",
-    "src": "media/v4.mp4",
-    "start": 9.5
+    "src": "media/v5.mp4",
+    "start": 1.5
    },
    "fx": [
     {
@@ -112,7 +102,7 @@
    "dur": 4.9,
    "bg": {
     "type": "photo",
-    "src": "media/pai_filho.jpg",
+    "src": "media/j_azul.jpg",
     "kb": "in"
    },
    "fx": [
@@ -134,9 +124,9 @@
   {
    "dur": 4.0,
    "bg": {
-    "type": "clip",
-    "src": "media/v4.mp4",
-    "start": 13.5
+    "type": "photo",
+    "src": "media/j_treino.jpg",
+    "kb": "in"
    },
    "fx": [
     {
@@ -236,14 +226,14 @@
    "dur": 4.4,
    "bg": {
     "type": "clip",
-    "src": "media/v3.mp4",
-    "start": 14.0
+    "src": "media/v5.mp4",
+    "start": 8.0
    },
    "fx": [
     {
      "type": "title",
      "text": "Liga saudita",
-     "t": 1.6,
+     "t": 3.2,
      "y": 250,
      "color": "amarelo"
     }
@@ -332,9 +322,9 @@
   {
    "dur": 3.76,
    "bg": {
-    "type": "clip",
-    "src": "media/v4.mp4",
-    "start": 17.6
+    "type": "photo",
+    "src": "media/pai_filho.jpg",
+    "kb": "in"
    },
    "fx": [
     {
