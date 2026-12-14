@@ -1,0 +1,339 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "idea",
+ "scenes": [
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_2.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€250 mi",
+       "l": "oferta do PSG",
+       "hi": true
+      }
+     ],
+     "t": 1.4,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_1.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Disse não",
+     "t": 2.9,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 7.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/laporta.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Joan Laporta",
+     "t": 2.4,
+     "y": 1300,
+     "color": "amarelo",
+     "until": 4.6
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "17",
+       "l": "anos",
+       "hi": true
+      }
+     ],
+     "t": 4.7,
+     "y": 1500
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/neymar_psg.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€250 mi",
+       "l": "Lamine",
+       "hi": true
+      },
+      {
+       "v": "€222 mi",
+       "l": "Neymar"
+      }
+     ],
+     "t": 1.0,
+     "y": 1500
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/y_escudo.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Não tem preço",
+     "t": 3.0,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_1.mp4",
+    "start": 23.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Não existe outro igual",
+     "t": 3.3,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/y_olhar.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_psg.png",
+     "t": 0.4,
+     "hold": 1.2,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "PSG nega",
+     "t": 1.8,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_1.mp4",
+    "start": 36.8
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Parece barato",
+     "t": 2.6,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 6.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/y_punho.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "15",
+       "l": "gols"
+      },
+      {
+       "v": "16",
+       "l": "assistências",
+       "hi": true
+      }
+     ],
+     "t": 2.4,
+     "y": 1500
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_3.mp4",
+    "start": 8.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Campeão do mundo",
+     "t": 3.4,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/kane_bola.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Pódio",
+     "t": 1.6,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 5.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/y_palmas.jpg",
+    "kb": "in",
+    "box": [
+     370,
+     360,
+     330,
+     400
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Portas escancaradas",
+     "t": 2.8,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_1.mp4",
+    "start": 56.0
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 0.3,
+     "hold": 1.6,
+     "y": 1150
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 6.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_3.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Volta em janeiro",
+     "t": 3.6,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.89,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_3.mp4",
+    "start": 15.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Vendia por 250?",
+     "t": 1.0,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  }
+ ]
+}

@@ -284,6 +284,7 @@ window.render=async(T)=>{
     if(f.type==='circle')html+=circle(f,ft,regions,b.type);
     if(f.type==='number')html+=numberCard(f,ft,faces,lt,s,capY);
     if(f.type==='post')html+=postCard(f,ft,lt,s);
+    if(f.type==='meme')html+=meme(f,ft);
   }
   // legenda (tempos absolutos)
   const caps=SPEC.noCaptions?[]:(SPEC.captions||[]);let c=null;   // noCaptions: legenda feita fora (ex.: CapCut)
@@ -299,6 +300,16 @@ window.render=async(T)=>{
   html+=`<div class="wm" style="top:${SPEC.noCaptions?1720:capY+WM_GAP}px">${esc(SPEC.watermark||'')}</div>`;
   ov.innerHTML=html;
 };
+// meme: imagem solta (não preenche a tela), zoom out rápido no começo e desacelerando
+function meme(f,ft){
+  const hold=f.hold??2.2;if(ft>hold+0.25)return '';
+  const u=clamp(ft/(f.dur??0.9)),e=1-Math.pow(1-u,4);          // ease-out forte
+  const k=(f.from??1.9)+((f.to??1)-(f.from??1.9))*e - 0.03*clamp((ft-0.9)/Math.max(hold,1));  // segue afastando bem devagar
+  const o=Math.min(clamp(ft/0.08),ft>hold?1-clamp((ft-hold)/0.25):1);
+  const w=f.w??820,y=f.y??960;
+  return `<div style="position:absolute;left:${(W-w)/2}px;top:${y}px;width:${w}px;transform:translate(0,-50%) scale(${k.toFixed(4)}) rotate(${(f.rot??-2)}deg);transform-origin:50% 50%;opacity:${o.toFixed(3)}">
+    <img src="${f.src}" style="display:block;width:100%;border-radius:22px;border:8px solid #fff;box-shadow:0 18px 50px rgba(0,0,0,.55)"></div>`;
+}
 function sticker(f,ft,faces,lt,s){
   if(f.src&&!f.label&&!f.boxed)return crest(f,ft,lt,s);
   const sw=300,sh=f.label?240+18+100:240;
@@ -428,6 +439,7 @@ window.events=()=>{
       const t=s.t0+(f.t||0);
       if(f.type==='sfx')ev.push({t,k:f.k});
       if(f.type==='sticker')ev.push({t,k:'pop1'});
+      if(f.type==='meme')ev.push({t,k:f.sfx||'vineboom'});
       if(f.type==='title'||f.type==='number'){const money=f.cash??/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS|BILH/i.test((f.text||'')+' '+(f.sub||'')+' '+(f.items||[]).map(i=>(i.v||'')+' '+(i.l||'')).join(' '));ev.push({t,k:money?((ev.filter(e=>e.k.startsWith('cash')).length%2)?'cash2':'cash'):(SPEC.click&&f.type==='number'?'click':'hit')});}
       if(f.type==='post'&&f.heart!=null)ev.push({t:s.t0+f.heart,k:'pop1'});
       if(f.type==='circle'&&s.bg.type!=='clip'){   // som só se o círculo realmente aparece
