@@ -2,31 +2,19 @@
 
 ## Roteiro com marcações
 
-1. **Gancho**
-   > O Vini fez o gol mais bonito da temporada e comemorou como se estivesse jogando dinheiro pra torcida. Só que o recado não era sobre dinheiro.
-   `[abertura: golaço do Vini até a bola entrar → corte seco pra comemoração "chuva de dinheiro"]`
-2. > Pra entender, tem que lembrar como estava a temporada dele. Sem gol, jogo atrás de jogo. Vaiado no Bernabéu. Reserva na Champions.
-   `[Vini cabisbaixo / banco · título "Sem gol" · "Vaiado"]`
-3. > Tava tão ruim que, se ele jogasse contra você na pelada, você ia achar que desperdiçou a carreira.
-   `[meme engraçado · vine boom]`
-4. > Mas no domingo, contra o Osasuna, ele voltou a ser titular. E poucos minutos antes do gol, perdeu um gol praticamente sem goleiro.
-   `[lance perdido · título "Perdeu sem goleiro"]`
-5. > Aí, em vez de se esconder, pegou a bola fora da área e mandou um golaço. Daqueles de compilado do Cristiano no auge.
-   `[golaço de outro ângulo até a rede · card "5 x 0"]`
-6. > E veio a comemoração: o gesto de jogar dinheiro pra cima. Na Espanha, teve gente que leu como arrogância, como se ele estivesse dizendo "eu tô bem demais".
-   `[comemoração · título "Arrogância?"]`
-7. > Só que o próprio Vini deu outra pista. Depois do jogo, postou: "depois de nós, seremos nós de novo".
-   `[foto do Vini sério · círculo no rosto · título "Seremos nós de novo"]`
-8. > A leitura que pegou em Madri: não era ostentação. Era um pedido pra torcida virar a página. Esquecer o que passou e começar um capítulo novo.
-   `[torcida do Bernabéu / Vini aplaudindo · título "Página virada"]`
-9. > E o Mourinho já tinha pedido: parem de vaiar o Vini.
-   `[Mourinho · título "Parem de vaiar"]`
-10. > E aí: o Vini voltou, ou foi só um gol? Comenta.
-   `[Vini comemorando · título "Voltou?"]`
+1. **Gancho:** "O que significa a comemoração do Vini depois do gol mais bonito da carreira dele? Porque ele não tava jogando dinheiro pra cima. E o recado pra torcida do Real era muito mais profundo."
+   `[abertura: close do Vini esfregando os dedos → golaço → título "O que significa?"]`
+2. "Nessa temporada, o Vini tava tão mal…" / "…ainda dá tempo de virar jogador." `[fotos cabisbaixo · meme · vine boom]`
+3. "Mas o Vini tá voltando, aos poucos." `[foto correndo · escudo do Real]`
+4. "Contra o Osasuna… compilados do Cristiano no auge." `[golaço do outro ângulo até a rede · card 5 x 0]`
+5. "E aí veio essa comemoração. Muita gente achou que era ostentação…" `[comemoração · título "Arrogância?"]`
+6. "Mas, na Espanha, a leitura é outra… capítulo novo." `[círculo no rosto · "Passar a borracha" · foto puxando a camisa · "Capítulo novo"]`
+7. "Depois do jogo, ele mesmo postou…" `[título "Seremos nós de novo"]`
+8. "E aí: você apaga tudo e dá outra chance pro Vini?" `[foto gritando · "Outra chance?"]`
 
 ## Texto corrido (ElevenLabs)
 
-O Vini fez o gol mais bonito da temporada e comemorou como se estivesse jogando dinheiro pra torcida. Só que o recado não era sobre dinheiro. Pra entender, tem que lembrar como estava a temporada dele. Sem gol, jogo atrás de jogo. Vaiado no Bernabéu. Reserva na Champions. Tava tão ruim que, se ele jogasse contra você na pelada, você ia achar que desperdiçou a carreira. Mas no domingo, contra o Osasuna, ele voltou a ser titular. E poucos minutos antes do gol, perdeu um gol praticamente sem goleiro. Aí, em vez de se esconder, pegou a bola fora da área e mandou um golaço. Daqueles de compilado do Cristiano no auge. E veio a comemoração: o gesto de jogar dinheiro pra cima. Na Espanha, teve gente que leu como arrogância, como se ele estivesse dizendo: eu tô bem demais. Só que o próprio Vini deu outra pista. Depois do jogo, postou: depois de nós, seremos nós de novo. A leitura que pegou em Madri: não era ostentação. Era um pedido pra torcida virar a página. Esquecer o que passou e começar um capítulo novo. E o Mourinho já tinha pedido: parem de vaiar o Vini. E aí: o Vini voltou, ou foi só um gol? Comenta.
+O que significa a comemoração do Vini depois do gol mais bonito da carreira dele? Porque ele não tava jogando dinheiro pra cima. E o recado pra torcida do Real era muito mais profundo. Nessa temporada, o Vini tava tão mal que, se ele jogasse contra você, você ia achar que desperdiçou seu potencial no futebol. Dava pra mostrar os lances dele pra qualquer um e convencer que ainda dá tempo de virar jogador. Mas o Vini tá voltando, aos poucos. Contra o Osasuna, ele fez um gol que você só via nos compilados do Cristiano no auge. E aí veio essa comemoração. Muita gente achou que era ostentação, arrogância, dinheiro. Mas, na Espanha, a leitura é outra: não tinha nada a ver com dinheiro. O Vini tava pedindo pra torcida passar a borracha. Esquecer tudo o que aconteceu e começar um capítulo novo. Tanto que, depois do jogo, ele mesmo postou: depois de nós, seremos nós de novo. E aí: você apaga tudo e dá outra chance pro Vini? Comenta.
 
 ## Mídias
 **Vídeos**
@@ -48,7 +36,7 @@ O Vini fez o gol mais bonito da temporada e comemorou como se estivesse jogando 
 - **Gesto de "make it rain" (jogar notas):** confirmado. No El Chiringuito leram como excesso de confiança (Tribuna).
 - **Post "Después de nosotros, ¡seremos nosotros de nuevo!":** confirmado (OkDiario, Madrid Universal).
 - **Mourinho pedindo pra parar de vaiar:** confirmado (Yahoo Sports).
-- **"Segundo a Marca, era pra virar a página":** não achei essa matéria da Marca. A Marca falou do jogo dele ("todavía incomoda"), não do significado do gesto. Por isso o roteiro diz "a leitura que pegou em Madri", e não "segundo a Marca".
+- **"Segundo a Marca, era pra passar a borracha":** não achei essa matéria da Marca. A COPE falou em "ponto de virada na relação com o Bernabéu", e o post do Vini vai na mesma linha. Por isso o roteiro diz "na Espanha, a leitura é outra", e não "segundo a Marca".
 - **Fora do roteiro:** a piada do morador de rua, troquei pela da pelada.
 
 ## Fontes
