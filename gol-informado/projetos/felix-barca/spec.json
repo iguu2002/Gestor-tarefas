@@ -1,0 +1,320 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "awkward",
+ "scenes": [
+  {
+   "dur": 6.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/f_grito.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Plano perfeito",
+     "t": 2.4,
+     "y": 250,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Alguém estragou",
+     "t": 4.9,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 0.0,
+    "fit": 1.3
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Feliz no Barça",
+     "t": 1.0,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/f_aponta.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_chelsea.png",
+     "t": 0.7,
+     "hold": 0.8,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_milan.png",
+     "t": 1.6,
+     "hold": 0.8,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/f_cr7.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Do lado do Cristiano",
+     "t": 0.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/bike.mp4",
+    "start": 3.8
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Voltou a jogar bola",
+     "t": 0.2,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/bike.mp4",
+    "start": 14.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "26",
+       "l": "gols"
+      },
+      {
+       "v": "18",
+       "l": "assistências",
+       "hi": true
+      }
+     ],
+     "t": 0.1,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/f_nassr.jpg",
+    "kb": "in",
+    "box": [
+     490,
+     340,
+     470,
+     460
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.2,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Quer voltar",
+     "t": 1.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 11.0,
+    "fit": 1.3
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2027",
+       "l": "de graça"
+      }
+     ],
+     "t": 3.0,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/f_treino.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_nassr.png",
+     "t": 1.4,
+     "hold": 1.6,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Mais rápido",
+     "t": 3.4,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 16.0,
+    "fit": 1.05
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2029",
+       "l": "renovação automática",
+       "hi": true
+      }
+     ],
+     "t": 1.4,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/romano.mp4",
+    "start": 2.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sem conversa",
+     "t": 2.0,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 56.0,
+    "fit": 1.05
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€€€",
+       "l": "vai ter que pagar"
+      }
+     ],
+     "t": 0.6,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/bike.mp4",
+    "start": 17.5
+   },
+   "fx": [
+    {
+     "type": "meme",
+     "src": "media/meme_pablo.jpg",
+     "t": 0.3,
+     "hold": 1.9,
+     "w": 820,
+     "y": 950
+    }
+   ]
+  },
+  {
+   "dur": 3.01,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 8.2,
+    "fit": 1.3
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Volta?",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  }
+ ]
+}
