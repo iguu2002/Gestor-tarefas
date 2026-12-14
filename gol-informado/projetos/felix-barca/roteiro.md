@@ -2,20 +2,20 @@
 
 ## Roteiro com marcações
 
-1. **Gancho:** "O João Félix quer voltar pro Barça. Só que o Al-Nassr acabou de trancar a porta."
-   `[abertura: Félix comemorando pelo Barça → corte seco pro Félix no Al-Nassr · escudo do Al-Nassr]`
-2. "No Barça, ele foi feliz. Emprestado em 2023, fez gol, deu show e nunca escondeu: queria ficar." `[lances do Félix no Barça · escudo do Barça]`
-3. "Não deu. Rodou por Chelsea, Milan, e foi parar na Arábia, do lado do Cristiano." `[foto com o Cristiano · título "Arábia"]`
-4. "E lá ele voltou a jogar bola: 26 gols e 18 assistências na temporada passada, e campeão saudita." `[lances no Al-Nassr · card 26 gols / 18 assist.]`
-5. "Aí o Jorge Mendes avisou o Barça: o Félix quer voltar. E o plano era chegar de graça, no fim do contrato, em 2027." `[foto séria · círculo no rosto · card "2027 · de graça"]`
-6. "Só que o Al-Nassr viu o plano e foi mais rápido: ativou a renovação automática até 2029, com aumento de salário." `[foto no Al-Nassr · card "2029" · título "Porta trancada"]`
-7. "E o Fabrizio Romano confirmou: hoje não existe nenhuma conversa entre o Félix e o Barça." `[Romano · título "Sem conversa"]`
-8. "Ou seja: se o Barça quiser, agora vai ter que pagar. E o Barça não tem dinheiro nem pra contratar o roupeiro." `[meme · vine boom]`
-9. "E aí: o Barça devia trazer o Félix de volta? Comenta." `[Félix no Barça · título "Volta?"]`
+1. **Gancho:** "O João Félix quer voltar pro Barça. E o plano era perfeito: chegar de graça. Só que alguém estragou tudo."
+   `[abertura: Félix gritando com a camisa do Barça · título "Plano perfeito?"]`
+2. "No Barça, ele foi feliz…" `[gols pelo Barça até a rede · foto apontando]`
+3. "…foi parar na Arábia, do lado do Cristiano." `[foto abraçado com o Cristiano]`
+4. "E lá ele voltou a jogar bola…" `[gol de bicicleta até a rede · comemoração sem camisa · card 26 gols / 18 assist.]`
+5. "Aí o Jorge Mendes avisou o Barça…" `[círculo no rosto · card "2027 · de graça"]`
+6. "Só que quem estragou tudo foi o próprio Al-Nassr…" `[foto treino · escudo do Al-Nassr · card "2029" · título "Porta trancada"]`
+7. "E o Fabrizio Romano confirmou…" `[Romano]`
+8. "Ou seja… roupeiro." `[meme · vine boom]`
+9. "E aí: o Barça devia trazer o Félix de volta?" `[comemoração no Barça · "Volta?"]`
 
 ## Texto corrido (ElevenLabs)
 
-O João Félix quer voltar pro Barça. Só que o Al-Nassr acabou de trancar a porta. No Barça, ele foi feliz. Emprestado em 2023, fez gol, deu show e nunca escondeu que queria ficar. Não deu. Rodou por Chelsea, Milan, e foi parar na Arábia, do lado do Cristiano. E lá ele voltou a jogar bola: 26 gols e 18 assistências na temporada passada, e ainda foi campeão saudita. Aí o Jorge Mendes avisou o Barça: o Félix quer voltar. E o plano era chegar de graça, no fim do contrato, em 2027. Só que o Al-Nassr viu o plano e foi mais rápido: ativou a renovação automática até 2029, com aumento de salário. E o Fabrizio Romano confirmou: hoje não existe nenhuma conversa entre o Félix e o Barça. Ou seja: se o Barça quiser, agora vai ter que pagar. E o Barça não tem dinheiro nem pra contratar o roupeiro. E aí: o Barça devia trazer o Félix de volta? Comenta.
+O João Félix quer voltar pro Barça. E o plano era perfeito: chegar de graça. Só que alguém estragou tudo. No Barça, ele foi feliz. Emprestado em 2023, fez gol, deu show e nunca escondeu que queria ficar. Não deu. Rodou por Chelsea, Milan, e foi parar na Arábia, do lado do Cristiano. E lá ele voltou a jogar bola: 26 gols e 18 assistências na temporada passada, e ainda foi campeão saudita. Aí o Jorge Mendes avisou o Barça: o Félix quer voltar. E o caminho era simples: esperar o contrato acabar, em 2027, e chegar de graça. Só que quem estragou tudo foi o próprio Al-Nassr. Viu o plano e foi mais rápido: ativou a renovação automática até 2029, com aumento de salário. E o Fabrizio Romano confirmou: hoje não existe nenhuma conversa entre o Félix e o Barça. Ou seja: se o Barça quiser, agora vai ter que pagar. E o Barça não tem dinheiro nem pra contratar o roupeiro. E aí: o Barça devia trazer o Félix de volta? Comenta.
 
 ## Mídias
 **Vídeos**
