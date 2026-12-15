@@ -178,8 +178,9 @@
    "dur": 9.5,
    "bg": {
     "type": "clip",
-    "src": "media/c2.mp4",
-    "start": 0.0
+    "src": "media/recusa_c.mp4",
+    "start": 5.0,
+    "cropX": 0.55
    },
    "fx": [
     {
@@ -192,7 +193,7 @@
     {
      "type": "title",
      "text": "Não saiu de campo",
-     "t": 6.4,
+     "t": 8.0,
      "y": 1500,
      "color": "amarelo"
     }
