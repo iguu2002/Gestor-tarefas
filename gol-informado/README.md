@@ -138,3 +138,5 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - **Meme (fx `meme`):** imagem solta, sem preencher a tela, com zoom out rápido no começo e desacelerando, mais o "vine boom". Ex.: `{type:"meme",src:"media/x.jpg",t:3.0,hold:0.85,w:760,y:900}`.
 
 - **Lances com zoom (padrão):** o usuário prefere o vídeo preenchendo a tela, com zoom. O modo `bg.fit` (vídeo menor sobre fundo desfocado) ficou feio: não usar. Pra não cortar o jogador, usar `cropX`.
+
+- **Duração:** narração de 65 a 75s depois do corte de silêncios. Abaixo de 1 minuto não monetiza no TikTok.

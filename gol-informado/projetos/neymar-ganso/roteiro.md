@@ -14,7 +14,7 @@
 
 ## Texto corrido (ElevenLabs)
 
-O Neymar tá montando o Santos de 2011 de novo. E o primeiro da lista acabou de ficar livre. Na semana passada, o Fluminense anunciou: o Ganso tá fora. Depois de oito temporadas, 341 jogos e uma Libertadores. E o motivo pesou: o Flu ofereceu renovar cortando mais da metade do salário, e o Ganso não aceitou. Aí entra o Neymar. Depois de um amistoso na Vila Belmiro, ele postou uma foto com o Ganso e escreveu: mais um vingador. E quando perguntaram se o Ganso podia voltar, respondeu: é só falar com o nosso CEO. Detalhe: o CEO do Santos é o pai dele. Juntos, os dois ganharam tudo: três Paulistões, a Copa do Brasil e a Libertadores de 2011. Agora, quase 15 anos depois, o Ganso tem 37 anos, o Neymar 34, e o Santos ainda não anunciou nada. E aí: Neymar e Ganso juntos de novo dá jogo, ou é só saudade? Comenta.
+O Neymar tá montando o Santos de 2011 de novo. E o primeiro da lista acabou de ficar livre. Na semana passada, o Fluminense anunciou: o Ganso tá fora. Depois de oito temporadas, 341 jogos, uma Libertadores e uma Recopa. E o motivo pesou: o Flu ofereceu renovar cortando mais da metade do salário, e o Ganso não aceitou. Aí entra o Neymar. Depois de um amistoso na Vila Belmiro, ele postou uma foto com o Ganso e escreveu: mais um vingador. E quando perguntaram se o Ganso podia voltar, respondeu: é só falar com o nosso CEO. Detalhe: o CEO do Santos é o pai dele. Pra quem não lembra, essa dupla era outra coisa. Em 2010, o Ganso era tão dono do time que, na final do Paulistão, se recusou a sair de campo quando o técnico pediu a substituição. E o Neymar era o moleque que fazia tudo que o Ganso imaginava. Juntos, os dois ganharam tudo: três Paulistões, a Copa do Brasil e a Libertadores de 2011. Depois, cada um seguiu um caminho. O Neymar foi pro Barça, pro PSG, pra Arábia. O Ganso, pro São Paulo, pra Espanha e pro Fluminense. E agora, quase 15 anos depois, os dois podem se encontrar de novo no mesmo lugar onde tudo começou. Só que o tempo passou: o Ganso tem 37 anos, o Neymar 34, e o Santos ainda não anunciou nada. E aí: Neymar e Ganso juntos de novo dá jogo, ou é só saudade? Comenta.
 
 ## Mídias
 **Vídeos**
@@ -40,6 +40,8 @@ O Neymar tá montando o Santos de 2011 de novo. E o primeiro da lista acabou de 
 - **Títulos juntos (Paulistão 2010-11-12, Copa do Brasil 2010, Libertadores 2011):** histórico, confirmado.
 - **Santos sem anúncio oficial; o clube consultou o Ganso:** confirmado (Jornal da Orla). Por isso o roteiro não diz que está fechado.
 - **Idades:** Ganso nasceu em out/1989 (37), Neymar em fev/1992 (34).
+- **Final do Paulistão 2010, Ganso se recusa a sair na substituição pedida pelo Dorival:** episódio histórico, confirmado.
+- **Caminhos depois: Neymar (Barça, PSG, Al-Hilal); Ganso (São Paulo, Sevilla, Amiens, Fluminense):** confirmado.
 - **"Maestro / gênio" do post:** não achei a fala exata, ficou de fora.
 
 ## Fontes
