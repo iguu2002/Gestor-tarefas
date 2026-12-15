@@ -1,7 +1,7 @@
 # Cancelo: três assistências e um vermelho que ninguém entendeu
 
 ## Roteiro com marcações
-1. Gancho: 3 assistências em 42 minutos, depois vermelho. `[Cancelo comemorando → juiz com o cartão]`
+1. Gancho: "Ninguém entendeu o que aconteceu no jogo do Barça de hoje", 3 assistências e vermelho. `[Cancelo comemorando → juiz com o cartão]`
 2. Os três gols de cabeça (Jesus, Adeyemi, Jesus). `[cada gol até a rede + card 3 assistências]`
 3. Ironia: Barça de cabeça, Cancelo de lateral virou ponta. `[Cancelo cruzando]`
 4. O vermelho aos 66: protesto, o gesto dos óculos. `[círculo no rosto do Cancelo + juiz]`
@@ -11,7 +11,7 @@
 
 ## Texto corrido (ElevenLabs)
 
-O Cancelo deu três assistências em 42 minutos. E, no segundo tempo, saiu expulso num lance que ninguém entendeu. O juiz mostrou o vermelho e apontou pros próprios olhos, como se fosse um par de óculos. Foi hoje, na Copa do Rei, contra o Zaragoza. E o Barça ganhou de 3 a 0, de um jeito que você não vê todo dia: os três gols de cabeça. Aos 7, cruzamento do Cancelo, gol do Gabriel Jesus. Aos 12, cruzamento do Cancelo, gol do Adeyemi. Aos 42, falta do Cancelo, Gabriel Jesus de novo. O Barça do tiki-taka virou o Barça do cruzamento na área. E o detalhe: o Cancelo nem tava de lateral. O Flick botou ele de ponta esquerda. Até aí, noite perfeita. Só que, aos 66, veio o vermelho direto. Segundo a imprensa espanhola, foi por reclamação. E a teoria mais forte é que o Cancelo fez o gesto de óculos pro juiz, insinuando que ele não tava enxergando. E o juiz devolveu o gesto, com o cartão na mão. E o jogo virou bronca: neblina no estádio, gol do Barça anulado por impedimento, e até garrafa jogada no Joan García. Pro Zaragoza, que hoje tá na terceira divisão e vinha de 17 jogos sem perder, foi a noite de enfrentar o Barça. Pro Cancelo, foi a noite de fazer tudo: o bom e o ruim. E aí: vermelho justo, ou o juiz precisava mesmo de óculos? Comenta.
+Ninguém entendeu o que aconteceu no jogo do Barça de hoje. O Cancelo deu três assistências em 42 minutos, foi o melhor em campo, e terminou expulso. E o juiz, na hora de mostrar o vermelho, apontou pros próprios olhos, como se fosse um par de óculos. Foi na Copa do Rei, contra o Zaragoza. E o Barça ganhou de 3 a 0, de um jeito que você não vê todo dia: os três gols de cabeça. Aos 7, cruzamento do Cancelo, gol do Gabriel Jesus. Aos 12, cruzamento do Cancelo, gol do Adeyemi. Aos 42, falta do Cancelo, Gabriel Jesus de novo. O Barça do tiki-taka virou o Barça do cruzamento na área. E o detalhe: o Cancelo nem tava de lateral. O Flick botou ele de ponta esquerda. Até aí, noite perfeita. Só que, aos 66, veio o vermelho direto. Segundo a imprensa espanhola, foi por reclamação. E a teoria mais forte é que o Cancelo fez o gesto de óculos pro juiz, insinuando que ele não tava enxergando. E o juiz devolveu o gesto, com o cartão na mão. E o jogo virou bronca: neblina no estádio, gol do Barça anulado por impedimento, e até garrafa jogada no Joan García. Pro Zaragoza, que hoje tá na terceira divisão e vinha de 17 jogos sem perder, foi a noite de enfrentar o Barça. Pro Cancelo, foi a noite de fazer tudo: o bom e o ruim. E aí: vermelho justo, ou o juiz precisava mesmo de óculos? Comenta.
 
 ## Mídias
 1. **Vídeo:** os três gols de cabeça, até a bola entrar (compilado ou separados).
