@@ -11,7 +11,7 @@
 
 ## Texto corrido (ElevenLabs)
 
-O Vini tem uma casa em Londres. E, nessa semana, a família dele vai até lá. Coincidência? Segundo a talkSPORT, o Arsenal tá preparando uma oferta entre 100 e 108 milhões de libras pelo Vini Jr. Quase 800 milhões de reais. E o mais pesado: o Vini e o Real estariam caminhando pra uma saída amigável. Ou seja, se a proposta chegar, o Real não vai segurar. E olha a ironia: é o mesmo Arsenal que, na semana passada, viu o Vini começar no banco, dentro de Londres, enquanto o Real goleava sem ele. Faz sentido? Faz. Porque o ano do Vini foi uma montanha-russa. A Arábia voltou com o bilhão. A imprensa espanhola apontou ele como o sacrifício pra trazer o Olise. O Bernabéu vaiou. E, quando ele finalmente fez o gol mais bonito da carreira, a comemoração foi um pedido pra torcida passar a borracha. Agora, calma: o contrato dele vai até 2032, e o Fabrizio Romano garante que o Vini não sai em janeiro. Na Espanha, a leitura é outra: o ciclo pode acabar no meio do ano. E aí o Arsenal tá na frente. Imagina o Vini no Emirates, do lado do Saka, jogando a Premier League toda semana. E aí: o Vini devia trocar o Real pelo Arsenal? Comenta.
+O Vini tem uma casa em Londres. E, nessa semana, a família dele vai até lá. Coincidência? Segundo a talkSPORT, o Arsenal tá preparando uma oferta entre 100 e 108 milhões de libras pelo Vini Jr. Quase 800 milhões de reais. Se sair, vira a contratação mais cara da história do Arsenal, acima dos 105 milhões que eles pagaram no Declan Rice. E o mais pesado: o Vini e o Real estariam caminhando pra uma saída amigável. Ou seja, se a proposta chegar, o Real não vai segurar. E olha a ironia: é o mesmo Arsenal que, na semana passada, viu o Vini começar no banco, dentro de Londres, enquanto o Real goleava sem ele. Faz sentido? Faz. Porque o ano do Vini foi uma montanha-russa. A Arábia voltou com o bilhão. A imprensa espanhola apontou ele como o sacrifício pra trazer o Olise. O Bernabéu vaiou. E, quando ele finalmente fez o gol mais bonito da carreira, a comemoração foi um pedido pra torcida passar a borracha. Agora, calma: o contrato dele vai até 2032, e o Fabrizio Romano garante que o Vini não sai em janeiro. Na Espanha, a leitura é outra: o ciclo pode acabar no meio do ano. E aí o Arsenal tá na frente. Imagina o Vini no Emirates, do lado do Saka, jogando a Premier League toda semana. Um time que briga por tudo, mas que ainda precisa de alguém pra decidir os jogos grandes. E aí: o Vini devia trocar o Real pelo Arsenal? Comenta.
 
 ## Mídias
 1. **Vídeo:** o Vini sério ou cabisbaixo em close (abertura).
@@ -26,6 +26,7 @@ Os escudos do Arsenal e do Real, o vídeo do Romano, a montagem do Al Hilal, a f
 - Saída amigável: talkSPORT, repercutido pela CNN Brasil. Sem confirmação oficial.
 - Casa em Londres e visita da família: apuração da Placar.
 - Contrato até 30/06/2032: confirmado.
+- Declan Rice: £100 mi + £5 mi em bônus (2023), recorde do Arsenal.
 - Janeiro: Romano diz que o Vini não sai em janeiro; o Marca fala em fim de ciclo no meio do ano.
 - Vini no banco contra o Arsenal e golaço contra o Osasuna: vídeos anteriores do canal.
 
