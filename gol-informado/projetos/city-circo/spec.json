@@ -1,1 +1,545 @@
-{"audio":"media/narracao.wav","scenes":[]}
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "awkward",
+ "scenes": [
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/h2.mp4",
+    "start": 0.3
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "O que tá acontecendo?",
+     "t": 0.5,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/guardiola.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_city.png",
+     "t": 0.2,
+     "hold": 1.2,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Ganhou tudo",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 1.9
+    },
+    {
+     "type": "title",
+     "text": "Pular fora",
+     "t": 2.3,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 4.2
+    },
+    {
+     "type": "title",
+     "text": "Guardiola saiu",
+     "t": 4.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/maresca.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Guardiola da Shopee",
+     "t": 1.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/h1.mp4",
+    "start": 0.3
+   },
+   "fx": [
+    {
+     "type": "meme",
+     "src": "media/meme_clown.jpg",
+     "t": 0.1,
+     "hold": 1.7,
+     "w": 820,
+     "y": 820
+    },
+    {
+     "type": "title",
+     "text": "Circo FC",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/c2.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2 x 2",
+       "l": "Arsenal",
+       "hi": true
+      }
+     ],
+     "t": 0.3,
+     "y": 330
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/c2.mp4",
+    "start": 6.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "3 x 3",
+       "l": "Chelsea, em casa",
+       "hi": true
+      }
+     ],
+     "t": 0.3,
+     "y": 330
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1.mp4",
+    "start": 10.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Qualquer um faz gol",
+     "t": 0.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3.mp4",
+    "start": 12.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2º",
+       "l": "na tabela",
+       "hi": true
+      }
+     ],
+     "t": 1.6,
+     "y": 330
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/h2.mp4",
+    "start": 6.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "114",
+       "l": "acusações financeiras",
+       "hi": true
+      }
+     ],
+     "t": 1.8,
+     "y": 1420
+    },
+    {
+     "type": "title",
+     "text": "114!",
+     "t": 4.6,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1.mp4",
+    "start": 6.5,
+    "speed": 0.76
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Multa",
+     "t": 1.3,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.5
+    },
+    {
+     "type": "title",
+     "text": "Perder pontos",
+     "t": 2.6,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 3.7
+    },
+    {
+     "type": "title",
+     "text": "Rebaixamento?",
+     "t": 3.8,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1.mp4",
+    "start": 4.2
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Todo mundo de olho",
+     "t": 0.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 9.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/h1.mp4",
+    "start": 3.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2034",
+       "l": "contrato do Haaland",
+       "hi": true
+      }
+     ],
+     "t": 1.0,
+     "y": 330
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_psg.png",
+     "t": 5.4,
+     "hold": 1.0,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 6.8,
+     "hold": 1.0,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Só esperando",
+     "t": 8.0,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/c2.mp4",
+    "start": 11.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Cherki",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1.mp4",
+    "start": 1.2
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Destaque",
+     "t": 1.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/enzo.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Enzo Fernández",
+     "t": 1.0,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/ch_corre.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Banco",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/enzo_gol_c.mp4",
+    "start": 1.2
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "Leeds",
+       "l": "Enzo titular e gol",
+       "hi": true
+      }
+     ],
+     "t": 0.3,
+     "y": 330
+    }
+   ]
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/c2.mp4",
+    "start": 18.4
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Arsenal: nem relacionado",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/ch_serio.jpg",
+    "kb": "in",
+    "box": [
+     585,
+     200,
+     300,
+     380
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.4,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Não treinou bem",
+     "t": 1.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_psg.png",
+     "t": 1.4,
+     "hold": 0.8,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 2.4,
+     "hold": 0.8,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_chelsea.png",
+     "t": 3.3,
+     "hold": 0.8,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_bayern.png",
+     "t": 4.2,
+     "hold": 0.8,
+     "y": 1150
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3.mp4",
+    "start": 19.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Primeiro a sair?",
+     "t": 1.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.04,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3.mp4",
+    "start": 21.6,
+    "speed": 0.55
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sair do City?",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.9
+    },
+    {
+     "type": "title",
+     "text": "Pra onde?",
+     "t": 3.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  }
+ ]
+}
