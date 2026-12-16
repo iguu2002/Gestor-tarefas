@@ -140,3 +140,5 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - **Lances com zoom (padrão):** o usuário prefere o vídeo preenchendo a tela, com zoom. O modo `bg.fit` (vídeo menor sobre fundo desfocado) ficou feio: não usar. Pra não cortar o jogador, usar `cropX`.
 
 - **Duração:** narração de 65 a 75s depois do corte de silêncios. Abaixo de 1 minuto não monetiza no TikTok.
+
+- **Roteiro pra voz própria (padrão desde dez/2026):** o usuário grava com a própria voz, então o texto tem que soar falado, não lido. Frases curtas, uma ideia por frase. Vocabulário de conversa ("cara", "olha só", "pô", "pois é", "né", "tá?"), contrações ("tá", "pra", "tô"), perguntas pro público ("sabe qual foi a explicação?"), repetição pra ênfase ("Cento e catorze!"), reações ("Pois é."). Nada de construção de jornal ("e o pior: os craques já estão olhando pra porta de saída", "segundo apuração"). Fonte vira "lá na Alemanha já tão falando". Quebrar em parágrafos curtos pra ele respirar. Seção chama "Texto corrido (sua voz)".

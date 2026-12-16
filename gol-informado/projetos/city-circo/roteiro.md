@@ -10,9 +10,21 @@
 7. PSG de olho, Real, Chelsea, Bayern também. `[escudos]`
 8. Fecho: pergunta. `[Cherki comemorando]`
 
-## Texto corrido (ElevenLabs)
+## Texto corrido (sua voz)
 
-O que tá acontecendo com o Manchester City? O time que dominou a Europa tá virando um circo. E o pior: os craques já tão olhando pra porta de saída. O Guardiola foi embora, chegou o Maresca, a versão Shopee do Guardiola, e o City virou o Circo FC. Empate em 2 a 2 com o Arsenal. Empate em 3 a 3 com o Chelsea, em casa. A defesa que era um muro agora toma gol de todo mundo. E olha que na tabela ainda tá em segundo. O problema é fora de campo. O City foi condenado em 114 acusações financeiras da Premier League. Tá recorrendo, mas a punição pode ser multa, perda de pontos e até rebaixamento. E aí começa a debandada. O Haaland tem contrato até 2034, mas na Alemanha já falam que, se o City cair, o PSG tá pronto pra atacar. E o Barça, que já tentou o Haaland antes, segue de olho no elenco do City. Mas quem mais chama atenção é o Cherki. Foi um dos destaques da temporada passada. Só que o Maresca trouxe o Enzo Fernández e começou a deixar o Cherki no banco. Contra o Leeds, o Enzo jogou na posição dele e ainda fez gol. Contra o Arsenal, o Cherki nem foi relacionado. A explicação do Maresca? Ele não tinha treinado bem. Resultado: o PSG tá de olho. Real Madrid, Chelsea e Bayern também. E o Cherki, com contrato até 2030, pode virar a primeira peça a sair do circo. E aí: o Cherki devia sair do City? E pra onde? Comenta.
+Cara, o que que tá acontecendo com o Manchester City? Sério. O time que ganhou tudo na Europa virou um circo. E agora tem jogador querendo pular fora.
+
+Olha só. O Guardiola saiu, aí chegou o Maresca, que é tipo o Guardiola da Shopee, né. E o City virou o Circo FC. Empatou com o Arsenal, 2 a 2. Empatou com o Chelsea, em casa, 3 a 3! Aquela defesa que ninguém passava, hoje qualquer um faz gol.
+
+E o pior nem é dentro de campo, tá? Na tabela eles tão em segundo ainda. O problema é que o City foi condenado em 114 acusações financeiras. Cento e catorze! Eles tão recorrendo, mas pode vir multa, perder ponto, e até cair de divisão.
+
+Aí já viu, né? Todo mundo de olho nos jogadores. O Haaland tem contrato até 2034, mas lá na Alemanha já tão falando que, se o City cair, o PSG vai pra cima dele. E o Barça, que já tentou o Haaland uma vez, tá só esperando.
+
+Mas o caso mais doido é o do Cherki. O cara foi um dos melhores da temporada passada. Aí o Maresca traz o Enzo Fernández... e bota o Cherki no banco. Contra o Leeds, o Enzo joga na posição dele e ainda faz gol. Contra o Arsenal, o Cherki nem foi relacionado! E sabe qual foi a explicação? Que ele não tava treinando bem. Pois é.
+
+Resultado: PSG tá de olho, Real, Chelsea, Bayern... todo mundo. E o Cherki pode ser o primeiro a sair desse circo.
+
+E aí, fala pra mim: o Cherki tem que sair do City? E se sair, vai pra onde? Comenta aí.
 
 ## Mídias
 1. **Vídeo:** o Haaland bravo, reclamando ou saindo irritado de campo (abertura).
