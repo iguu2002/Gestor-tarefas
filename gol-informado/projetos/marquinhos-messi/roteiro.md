@@ -18,7 +18,7 @@ Agora presta atenção. Ele pode empatar com o Messi ainda nessa temporada. O PS
 
 Ganhou o Francês e a Copa da França? Empata. E se vier a terceira Champions seguida... passa o Messi.
 
-E o Messi lá no Inter Miami, sem muita taça pra disputar até o meio do ano.
+Isso se o Messi não ganhar mais nada com o Inter Miami até lá, né.
 
 Ou seja: o maior campeão da história do futebol pode ser um zagueiro brasileiro. E muita gente nem coloca ele na Seleção.
 
