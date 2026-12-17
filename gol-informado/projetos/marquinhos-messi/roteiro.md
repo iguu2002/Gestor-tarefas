@@ -2,27 +2,23 @@
 
 ## Texto corrido (sua voz)
 
-Cara, tem um brasileiro a dois títulos do Messi. Dois! E quase ninguém fala dele.
+Quem é o jogador com mais títulos na história depois do Messi? Se você pensou no Cristiano Ronaldo, errou. Se pensou no Daniel Alves, também errou. É um zagueiro brasileiro que muita gente nem quer na Seleção.
 
-É o Marquinhos. Isso mesmo, o zagueiro do PSG.
+O Marquinhos.
 
-Olha só. Na quarta, o PSG ganhou a Copa Intercontinental de novo. Dois a zero no Mamelodi Sundowns, lá no Catar. E quem levantou a taça? O capitão. Marquinhos.
+Na quarta, o PSG ganhou de novo a Copa Intercontinental, 2 a 0 em cima do Mamelodi Sundowns, no Catar. Quem levantou a taça foi ele, o capitão. E com essa ele chegou a 44 títulos na carreira.
 
-Com isso, ele chegou a 44 títulos na carreira. Quarenta e quatro! Passou o Daniel Alves, que tem 42. E agora só tem um cara na frente dele: o Messi, com 46.
+Passou o Daniel Alves, que tem 42. Na frente dele, agora, só o Messi, com 46.
 
-E sabe o mais doido? Quase tudo foi num clube só. São 41 títulos pelo PSG. Treze anos lá, mais de 500 jogos.
+Detalhe: quase tudo isso saiu de um lugar só. Foram 41 taças pelo PSG, em treze anos de clube e mais de 500 jogos. O resto foi Copa América e ouro olímpico com a Seleção... e uma Libertadores com o Corinthians em 2012, em que ele não jogou nem um minuto. Mas tá lá no currículo.
 
-Os outros? Copa América e ouro olímpico com a Seleção. E uma Libertadores com o Corinthians, em 2012... onde ele nem entrou em campo. Mas taça é taça, né?
+E a história pode virar ainda nessa temporada. O PSG lidera o Francês, segue vivo na Copa da França e na Champions, que ganhou nos dois últimos anos.
 
-Agora presta atenção. Ele pode empatar com o Messi ainda nessa temporada. O PSG lidera o Francês, tá na Copa da França e tá na Champions. Que, aliás, eles ganharam as duas últimas.
+Fez a dobradinha na França? Iguala o Messi. Veio o tri da Champions? Passa ele. Isso, claro, se o Messi não levantar mais nada pelo Inter Miami até lá.
 
-Ganhou o Francês e a Copa da França? Empata. E se vier a terceira Champions seguida... passa o Messi.
+Agora imagina: o maior campeão da história do futebol sendo um zagueiro brasileiro que nunca ganhou uma Bola de Ouro, nunca foi o cara da Seleção... e quase ninguém trata como craque.
 
-Isso se o Messi não ganhar mais nada com o Inter Miami até lá, né.
-
-Ou seja: o maior campeão da história do futebol pode ser um zagueiro brasileiro. E muita gente nem coloca ele na Seleção.
-
-E aí, fala pra mim: o Marquinhos merece mais respeito? Comenta aí.
+Você colocaria o Marquinhos entre os maiores zagueiros brasileiros da história? Deixa aí nos comentários.
 
 ## Mídias
 1. Marquinhos levantando a taça da Intercontinental (vídeo ou foto) – gancho e "quem levantou a taça".
