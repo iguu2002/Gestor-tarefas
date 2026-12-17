@@ -1,0 +1,382 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "idea",
+ "scenes": [
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/lyon.mp4",
+    "start": 13.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "€80 milhões",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/mourinho.jpg",
+    "kb": "in",
+    "box": [
+     520,
+     110,
+     340,
+     460
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.2,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Travando",
+     "t": 1.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/milan.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_milan.png",
+     "t": 0.2,
+     "hold": 2.3,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Em definitivo",
+     "t": 0.9,
+     "y": 400,
+     "color": "amarelo"
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€70–80 mi",
+       "l": "proposta do Milan",
+       "hi": true
+      }
+     ],
+     "t": 2.9,
+     "y": 1450
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 6.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_bola.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "+ Recompra",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Se der certo, volta",
+     "t": 3.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/palmeiras.mp4",
+    "start": 8.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Detalhe engraçado",
+     "t": 0.2,
+     "y": 400,
+     "color": "amarelo",
+     "until": 2.0
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "≈ €100 mi",
+       "l": "pra trazer de volta",
+       "hi": true
+      }
+     ],
+     "t": 4.3,
+     "y": 1450
+    }
+   ]
+  },
+  {
+   "dur": 5.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/real.mp4",
+    "start": 9.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "Vende €80",
+       "l": ""
+      },
+      {
+       "v": "Compra €100",
+       "l": "",
+       "hi": true
+      }
+     ],
+     "t": 1.2,
+     "y": 1450
+    },
+    {
+     "type": "meme",
+     "src": "media/meme_pikachu.jpg",
+     "t": 3.5,
+     "hold": 1.9,
+     "w": 700,
+     "y": 650
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 6.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_serio.jpg",
+    "kb": "in",
+    "box": [
+     520,
+     90,
+     440,
+     600
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Quer ir",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 3.0
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "160",
+       "l": "minutos com o Mourinho",
+       "hi": true
+      }
+     ],
+     "t": 3.4,
+     "y": 1450
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/banco.mp4",
+    "start": 3.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "20 anos",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/banco.mp4",
+    "start": 10.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Bateu o pé",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 1.5
+    },
+    {
+     "type": "title",
+     "text": "Fica em janeiro",
+     "t": 1.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/lyon.mp4",
+    "start": 23.4
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 0.2,
+     "hold": 2.2,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Diretoria apoia",
+     "t": 0.8,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/milan.mp4",
+    "start": 5.5
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_milan.png",
+     "t": 0.2,
+     "hold": 2.2,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Sem dinheiro",
+     "t": 0.9,
+     "y": 400,
+     "color": "amarelo",
+     "until": 3.0
+    },
+    {
+     "type": "title",
+     "text": "Vender primeiro",
+     "t": 3.1,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/lyon.mp4",
+    "start": 6.3
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Difícil sair",
+     "t": 0.4,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/palmeiras.mp4",
+    "start": 25.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Última tentativa",
+     "t": 0.5,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.98,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_trofeu.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Aceita os 80?",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 3.2
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 3.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  }
+ ]
+}
