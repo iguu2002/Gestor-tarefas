@@ -2,11 +2,9 @@
 
 ## Texto corrido (sua voz)
 
-Quem é o jogador com mais títulos na história depois do Messi? Se você pensou no Cristiano Ronaldo, errou. Se pensou no Daniel Alves, também errou. É um zagueiro brasileiro que muita gente nem quer na Seleção.
+O Marquinhos tá a dois títulos de passar o Messi e virar o maior campeão da história do futebol. Sim, aquele zagueiro que a torcida brasileira vive xingando.
 
-O Marquinhos.
-
-Na quarta, o PSG ganhou de novo a Copa Intercontinental, 2 a 0 em cima do Mamelodi Sundowns, no Catar. Quem levantou a taça foi ele, o capitão. E com essa ele chegou a 44 títulos na carreira.
+E ele chegou nisso na quarta: o PSG ganhou de novo a Copa Intercontinental, 2 a 0 em cima do Mamelodi Sundowns, no Catar. Quem levantou a taça foi ele, o capitão. Com essa, são 44 títulos na carreira.
 
 Passou o Daniel Alves, que tem 42. Na frente dele, agora, só o Messi, com 46.
 
