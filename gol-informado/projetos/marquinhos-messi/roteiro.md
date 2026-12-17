@@ -2,7 +2,7 @@
 
 ## Texto corrido (sua voz)
 
-O Marquinhos tá a dois títulos de passar o Messi e virar o maior campeão da história do futebol. Sim, aquele zagueiro que a torcida brasileira vive xingando.
+O Marquinhos tá a dois títulos de alcançar o Messi como maior campeão da história do futebol. Sim, aquele zagueiro que a torcida brasileira vive xingando.
 
 E ele chegou nisso na quarta: o PSG ganhou de novo a Copa Intercontinental, 2 a 0 em cima do Mamelodi Sundowns, no Catar. Quem levantou a taça foi ele, o capitão. Com essa, são 44 títulos na carreira.
 
