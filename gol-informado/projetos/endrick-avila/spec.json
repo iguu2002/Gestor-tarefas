@@ -1,1 +1,533 @@
-{"audio":"media/narracao.wav","scenes":[]}
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "idea",
+ "flashSfxVol": 1.4,
+ "scenes": [
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/assist.mp4",
+    "start": 20.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Melhor ou pior decisão?",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_aponta.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 0.2,
+     "hold": 1.8,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Dois finais",
+     "t": 2.1,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/endrick_comemorando.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Lado bom",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "20",
+       "l": "anos",
+       "hi": true
+      }
+     ],
+     "t": 1.8,
+     "y": 1250
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/lyon.mp4",
+    "start": 6.6
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Jogar, errar, fazer gol",
+     "t": 0.3,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/banco.mp4",
+    "start": 3.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "No Real, não joga",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.3
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "160",
+       "l": "minutos com o Mourinho",
+       "hi": true
+      }
+     ],
+     "t": 2.5,
+     "y": 1450
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/assist.mp4",
+    "start": 57.6
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Teve chance: assistência",
+     "t": 0.3,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_lyon.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_lyon.png",
+     "t": 0.2,
+     "hold": 1.6,
+     "y": 1150
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "8",
+       "l": "gols"
+      },
+      {
+       "v": "8",
+       "l": "assistências",
+       "hi": true
+      }
+     ],
+     "t": 1.9,
+     "y": 1450
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_aquece.jpg",
+    "kb": "in",
+    "box": [
+     670,
+     180,
+     260,
+     320
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.1,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Não é bola, é minuto",
+     "t": 1.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/theo.mp4",
+    "start": 4.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Saiu e explodiu",
+     "t": 0.3,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/theo_aponta.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_milan.png",
+     "t": 0.2,
+     "hold": 2.4,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/theo_shh.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Campeão italiano",
+     "t": 1.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/hakimi_cruz.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_psg.png",
+     "t": 0.1,
+     "hold": 1.3,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/hakimi_palmas.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Estrela do PSG",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/brahim_bola.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Emprestado ao Milan",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/brahim_grito.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Campeão",
+     "t": 0.3,
+     "y": 1600,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/brahim_palmas.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Voltou valorizado",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/reinier_real.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Lado ruim",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 1.6
+    },
+    {
+     "type": "title",
+     "text": "Reinier",
+     "t": 2.0,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 4.2
+    },
+    {
+     "type": "title",
+     "text": "Promessa",
+     "t": 4.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 6.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/reinier_bvb.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Dortmund • Girona • Frosinone",
+     "t": 0.4,
+     "y": 1650,
+     "color": "amarelo",
+     "until": 3.4
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "0",
+       "l": "jogos oficiais pelo Real",
+       "hi": true
+      }
+     ],
+     "t": 3.6,
+     "y": 1450
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_lado.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sem estar pronto",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/milan.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Meio da temporada",
+     "t": 0.2,
+     "y": 400,
+     "color": "amarelo",
+     "until": 2.6
+    },
+    {
+     "type": "title",
+     "text": "País novo",
+     "t": 2.7,
+     "y": 400,
+     "color": "amarelo",
+     "until": 3.9
+    },
+    {
+     "type": "title",
+     "text": "Técnico novo",
+     "t": 4.0,
+     "y": 400,
+     "color": "amarelo",
+     "until": 4.7
+    },
+    {
+     "type": "title",
+     "text": "Pressão",
+     "t": 4.8,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/endrick_beijo.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Volta pior",
+     "t": 1.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/mourinho.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Brigar por migalha?",
+     "t": 1.0,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.85,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_trofeu.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Apostar em si mesmo?",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.4
+    },
+    {
+     "type": "title",
+     "text": "Fica ou vai?",
+     "t": 2.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  }
+ ]
+}
