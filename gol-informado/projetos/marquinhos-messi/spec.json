@@ -113,8 +113,8 @@
    "dur": 3.2,
    "bg": {
     "type": "clip",
-    "src": "media/g_a.mp4",
-    "start": 27.6
+    "src": "media/ga_lift.mp4",
+    "start": 0.5
    },
    "fx": [
     {
