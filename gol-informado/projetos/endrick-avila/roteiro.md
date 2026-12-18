@@ -1,29 +1,29 @@
-# Endrick: titular, assistência e "quero sair"
+# Endrick: sair do Real é bom ou ruim?
 
 ## Texto corrido (sua voz)
 
-O Mourinho deu bronca no empresário do Endrick, colocou o Endrick de titular... e o Endrick respondeu dizendo que quer ir embora do Real.
+Sair do Real em janeiro pode ser a melhor ou a pior decisão da carreira do Endrick. E o próprio Real já mostrou os dois finais.
 
-Vamos do começo. Essa semana, o empresário dele foi pras redes reclamar: "se ao menos deixassem ele jogar". E o Mourinho não deixou barato. Na coletiva, mandou essa: se o empresário desse um pouco de tranquilidade pro garoto, talvez ele jogasse mais.
+Primeiro, o lado bom. O Endrick tem 20 anos. É a idade em que atacante precisa jogar, errar, fazer gol. E no Real ele não joga: foram uns 160 minutos com o Mourinho na temporada toda. Na quinta, quando ganhou chance, deu assistência. E no Lyon, jogando direto, fez 8 gols e deu 8 assistências. Ou seja: o problema nunca foi bola, foi minuto.
 
-Recado dado, né? Só que aí veio a Copa do Rei, contra o Real Ávila, um time da quarta divisão. E o Mourinho fez o quê? Botou o Endrick de titular, no lugar do Mbappé.
+E tem exemplo de quem saiu e explodiu. O Theo Hernández largou o Real, foi pro Milan e virou um dos melhores laterais do mundo, campeão italiano. O Hakimi saiu e hoje é estrela do PSG. E o Brahim foi emprestado pro Milan, jogou, foi campeão e voltou pro Real valorizado.
 
-O Dumfries abriu o placar logo no começo. E no segundo tempo, o Endrick arrancou pela ponta e deu um cruzamento na medida pro Carlos Espí fazer o segundo. Assistência digna de Arda Güler. Depois o Vini fechou: 3 a 1, Real nas oitavas.
+Agora, o lado ruim. Lembra do Reinier? Outro brasileiro, saiu do Flamengo pro Real como promessa. Rodou por Dortmund, Girona, Frosinone... e nunca jogou uma partida oficial pelo Real. Sair sem estar pronto pode virar uma ladeira.
 
-Tudo resolvido? Que nada. Depois do jogo, o Endrick abriu o jogo: quer sair em janeiro pra ter minutos. E o Mourinho já tinha avisado: ele não vai sair, porque o Real é maior que qualquer técnico, qualquer empresário e qualquer jogador.
+E mudar no meio da temporada é arriscado: país novo, técnico novo, pressão de clube grande. Se não render rápido, ele volta pior do que foi.
 
-O Milan tá esperando do lado de fora com a proposta na mão.
-
-Se você fosse o Endrick, ficava brigando por espaço com o Mourinho ou ia embora em janeiro? E pra onde? Deixa aí.
+Então a conta é essa: ficar e brigar por migalha com o Mourinho, ou sair e apostar em si mesmo. Se fosse você, o Endrick fica ou vai?
 
 ## Mídias
-1. Endrick no jogo contra o Real Ávila (titular): a assistência pro Espí, completa até a bola entrar.
-2. Gol do Dumfries e gol do Vini contra o Real Ávila (opcional).
-3. Mourinho na coletiva (vídeo) ou foto séria dele.
-4. Fotos novas do Endrick: uma séria (pro círculo), uma pensativa/cabisbaixo, uma comemorando a assistência.
-5. Opcional: Carlos Espí comemorando; o empresário (Federico Pena), se achar.
+1. Endrick no jogo contra o Real Ávila: a assistência pro Espí, até a bola entrar.
+2. Endrick no banco do Real (já tenho) e fotos novas dele: séria (pro círculo), pensativa.
+3. Theo Hernández no Milan (foto ou lance), Hakimi no PSG (foto), Brahim no Milan (foto).
+4. Reinier no Real ou no Dortmund (foto).
+5. Opcional: Mourinho sério. Os gols pelo Lyon e os escudos do Real, Milan, PSG e Lyon eu já tenho.
 
 ## Checagem
+- Theo Hernández: saiu do Real pro Milan em 2019, campeão italiano em 2021/22. Hakimi: saiu do Real em 2020 (Inter, depois PSG). Brahim: emprestado ao Milan de 2020 a 2023, campeão italiano em 2021/22, voltou ao Real. Reinier: chegou do Flamengo em 2020, emprestado a Dortmund, Girona e Frosinone, sem jogo oficial pelo time principal do Real.
+- Lyon: 8 gols e 8 assistências em 21 jogos (dado do nosso vídeo anterior). Real: cerca de 160 minutos com o Mourinho.
 - O texto que você mandou tem dois erros: o jogo foi contra o **Real Ávila** (4ª divisão), não o Alavés; e quem abriu o placar foi o **Dumfries** ("French fries"), aos 5'.
 - Jogo: 17/12/2026, Real Ávila 1 x 3 Real Madrid, Copa do Rei. Gols: Dumfries 5', Espí 63' (assistência do Endrick), Vini Jr.; o Ávila descontou de pênalti nos acréscimos. Endrick titular no lugar do Mbappé, que não viajou.
 - Empresário: Federico Pena reclamou nas redes depois do Golden Boy ("se ao menos deixassem ele jogar…").
