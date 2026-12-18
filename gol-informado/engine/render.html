@@ -413,7 +413,7 @@ function trackFx(f,ft,regions,lt){
   const cxp=fc.x+fc.w/2,cyp=fc.y+fc.h/2,R=Math.max(fc.w,fc.h)*0.62;
   const fil=`drop-shadow(0 0 10px ${glow}) drop-shadow(0 0 26px ${glow}99) drop-shadow(0 4px 6px rgba(0,0,0,.45))`;
   if(!isArrow){
-    const d=2*R*(f.scale||1)*(1+0.035*Math.sin(lt*7))*k,rot=4*Math.sin(lt*3.2);
+    const d=2*R*(f.scale||1)*(1+0.02*Math.sin(lt*6))*k,rot=1.2*Math.sin(lt*2.4);
     return `<img class="abs" src="overlays/${name}.png" style="left:${(cxp-d/2).toFixed(1)}px;top:${(cyp-d/2).toFixed(1)}px;width:${d.toFixed(1)}px;height:${d.toFixed(1)}px;opacity:${o.toFixed(3)};transform:rotate(${rot.toFixed(2)}deg);filter:${fil}">`;
   }
   // seta: fica ao lado do rosto apontando pra ele e "cutuca" na direção do rosto
@@ -475,6 +475,7 @@ window.events=()=>{
       if(f.type==='sfx')ev.push({t,k:f.k});
       if(f.type==='sticker')ev.push({t,k:'pop1'});
       if(f.type==='meme')ev.push({t,k:f.sfx||'vineboom'});
+      if(f.type==='track'&&f.sfx!==false)ev.push({t,k:f.sfx||'marker'});
       if(f.type==='title'||f.type==='number'){const money=f.cash??/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS|BILH/i.test((f.text||'')+' '+(f.sub||'')+' '+(f.items||[]).map(i=>(i.v||'')+' '+(i.l||'')).join(' '));ev.push({t,k:money?((ev.filter(e=>e.k.startsWith('cash')).length%2)?'cash2':'cash'):(SPEC.click&&f.type==='number'?'click':'hit')});}
       if(f.type==='post'&&f.heart!=null)ev.push({t:s.t0+f.heart,k:'pop1'});
       if(f.type==='circle'&&s.bg.type!=='clip'){   // som só se o círculo realmente aparece

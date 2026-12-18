@@ -12,9 +12,9 @@
     "src": "media/ex.mp4",
     "start": 23.7,
     "zoom": [
+     1.8,
      1.0,
-     1.7,
-     2.0
+     1.6
     ],
     "track": [
      [
@@ -200,11 +200,39 @@
      "type": "track",
      "src": "circulo_fino",
      "t": 0.0
+    },
+    {
+     "type": "sfx",
+     "k": "whoosh3",
+     "t": 1.45
+    }
+   ],
+   "noIntro": true
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/lw.jpg",
+    "kb": "none",
+    "box": [
+     355,
+     215,
+     140,
+     220
+    ]
+   },
+   "noPunch": true,
+   "fx": [
+    {
+     "type": "track",
+     "src": "circulo_grosso",
+     "t": 0.15
     }
    ]
   },
   {
-   "dur": 2.2,
+   "dur": 2.0,
    "bg": {
     "type": "photo",
     "src": "media/lw.jpg",
@@ -218,20 +246,15 @@
     "zoom": [
      1.0,
      1.6,
-     2.0
+     1.5
     ]
    },
    "noPunch": true,
    "fx": [
     {
-     "type": "track",
-     "src": "circulo_grosso",
-     "t": 0.0
-    },
-    {
-     "type": "track",
-     "src": "seta_3d",
-     "t": 0.25
+     "type": "sfx",
+     "k": "whoosh5",
+     "t": 1.35
     }
    ]
   }
