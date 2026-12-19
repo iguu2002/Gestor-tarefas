@@ -413,7 +413,7 @@ function trackFx(f,ft,regions,lt){
   const cxp=fc.x+fc.w/2,cyp=fc.y+fc.h/2,R=Math.max(fc.w,fc.h)*0.62;
   const fil=`drop-shadow(0 0 10px ${glow}) drop-shadow(0 0 26px ${glow}99) drop-shadow(0 4px 6px rgba(0,0,0,.45))`;
   if(!isArrow){
-    const d=2*R*(f.scale||1)*(1+0.02*Math.sin(lt*6))*k,rot=1.2*Math.sin(lt*2.4);
+    const d=2*R*(f.scale||1)*k,rot=0;   // estático no rosto: só o pop-in
     return `<img class="abs" src="overlays/${name}.png" style="left:${(cxp-d/2).toFixed(1)}px;top:${(cyp-d/2).toFixed(1)}px;width:${d.toFixed(1)}px;height:${d.toFixed(1)}px;opacity:${o.toFixed(3)};transform:rotate(${rot.toFixed(2)}deg);filter:${fil}">`;
   }
   // seta: fica ao lado do rosto apontando pra ele e "cutuca" na direção do rosto

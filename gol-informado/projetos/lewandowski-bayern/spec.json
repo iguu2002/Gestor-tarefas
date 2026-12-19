@@ -61,11 +61,13 @@
      210,
      320,
      380
-    ]
+    ],
+    "kb": "none"
    },
    "fx": [
     {
-     "type": "circle",
+     "type": "track",
+     "src": "circulo_fino",
      "t": 1.3,
      "target": "box"
     },
