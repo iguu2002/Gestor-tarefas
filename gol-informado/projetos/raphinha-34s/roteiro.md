@@ -2,7 +2,7 @@
 
 ## Texto corrido (sua voz)
 
-34 segundos. Foi o que o Raphinha precisou pra fazer o gol mais rápido do Barça em casa pela liga neste século. E o jogo nem tinha esquentado.
+O Raphinha tá num nível que é covardia: a Real Sociedad ainda tava se ajeitando em campo e ele já tinha feito gol. Menos de um minuto de jogo, o gol mais rápido do Barça em casa pela liga neste século.
 
 Barça e Real Sociedad, no Camp Nou. Saiu a bola, o Rodri achou o espaço e o Raphinha só empurrou. Um a zero, com menos de um minuto.
 
