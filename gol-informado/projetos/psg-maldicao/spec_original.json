@@ -1,0 +1,227 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColor": "azul",
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "alias",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 6.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/psg_campeao.mp4",
+    "start": 0.5,
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 5.1,
+     "text": "MALDIÇÃO?",
+     "font": "black",
+     "color": "vermelho",
+     "y": 250
+    },
+    {
+     "type": "sfx",
+     "t": 5.15,
+     "k": "vineboom"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/enrique_taca.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.4
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "panel"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.7,
+     "text": "CAÇA AO TRI",
+     "font": "black",
+     "color": "azul",
+     "y": 700,
+     "size": 170
+    },
+    {
+     "type": "title",
+     "t": 2.7,
+     "text": "DESANDOU",
+     "font": "black",
+     "color": "vermelho",
+     "y": 700,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/kvara_lesao.mp4",
+    "start": 0.5,
+    "zoom": [
+     1.15,
+     1.35
+    ],
+    "zoomAt": [
+     480,
+     560
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.6,
+     "text": "LIGAMENTO",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1250
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/doue_sentado.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.4,
+     "text": "FORA DA TEMPORADA",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1350
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "board",
+    "tag": "CHAMPIONS",
+    "home": {
+     "name": "PSG",
+     "src": "media/escudo_psg.png",
+     "score": 1
+    },
+    "away": {
+     "name": "ROMA",
+     "src": "media/escudo_roma.png",
+     "score": 1
+    }
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/penalti_dembele.mp4",
+    "start": 9.3,
+    "delogo": [
+     410,
+     874,
+     128,
+     36
+    ],
+    "end": 11.9
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/penalti_malen.mp4",
+    "start": 16.8,
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "zoomAt": [
+     150,
+     640
+    ],
+    "end": 19.6
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.6,
+     "text": "2 x 2",
+     "font": "black",
+     "color": "branco",
+     "y": 250
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_psg.png",
+    "imgW": 420,
+    "y": 1050
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.2,
+     "text": "2º LUGAR",
+     "sub": "PERDEU A LIDERANÇA"
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/enrique_serio.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.3,
+     "text": "QUEM CONTRATAR?",
+     "font": "black",
+     "color": "azul",
+     "y": 1400
+    }
+   ],
+   "trans": "amarelo"
+  }
+ ],
+ "faces": {
+  "media/enrique_taca.jpg": [
+   [
+    1953,
+    982,
+    450,
+    662
+   ]
+  ]
+ }
+}

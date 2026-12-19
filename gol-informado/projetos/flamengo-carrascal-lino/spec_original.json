@@ -1,0 +1,171 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColor": "vermelho",
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "alias",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 7.4,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_flamengo.png",
+    "imgW": 480,
+    "y": 760,
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 5.7,
+     "text": "QUEM SAI?",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1180
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/lino_branca.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.5
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 3.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/carrascal_sorrindo.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/jose_boto.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.0
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/lino_lances.mp4",
+    "start": 42.3,
+    "crop": [
+     576,
+     376,
+     0,
+     324
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.6,
+     "text": "A CONTA CHEGOU",
+     "font": "black",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 5.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/carrascal_comemorando.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 5.0,
+     "text": "CARRASCAL",
+     "color": "vermelho"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.1,
+   "bg": {
+    "type": "panel"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.2,
+     "text": "€12–15 MILHÕES",
+     "sub": "VALOR DO CARRASCAL · UOL"
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/lino_maos_olhos.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.2,
+     "text": "EUROPA"
+    }
+   ]
+  },
+  {
+   "dur": 7.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/leonardo_jardim.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 4.4
+    }
+   ]
+  },
+  {
+   "dur": 5.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/lino_telefone.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.0,
+     "text": "LINO OU CARRASCAL?",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1380
+    }
+   ],
+   "trans": "amarelo"
+  }
+ ]
+}

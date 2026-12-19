@@ -1,0 +1,181 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 6.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/fla_comemora.mp4",
+    "start": 15.0,
+    "kb": "out",
+    "delogo": [
+     262,
+     72,
+     236,
+     50
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.9,
+     "text": "EMBORA?",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1300
+    },
+    {
+     "type": "sfx",
+     "t": 4.95,
+     "k": "vineboom"
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/jardim_coletiva_antiga.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.3
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 5.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/fla_comemora.mp4",
+    "start": 30.0,
+    "delogo": [
+     262,
+     72,
+     236,
+     50
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 2.6,
+     "text": "RESCISÃO SEM CUSTO",
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/paqueta_sorriso.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.15
+    }
+   ]
+  },
+  {
+   "dur": 4.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/paqueta_entrevista.mp4",
+    "start": 1.8
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/paqueta_entrevista.mp4",
+    "start": 9.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.6,
+     "text": "DIRETORIA",
+     "font": "black",
+     "color": "vermelho",
+     "y": 250
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 7.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/paqueta_comemora.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 5.1,
+     "text": "SONHO",
+     "font": "black",
+     "color": "dourado",
+     "y": 1350
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_flamengo.png",
+    "imgW": 420,
+    "y": 1050
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.3,
+     "text": "10º BRASILEIRO",
+     "sub": "DECACAMPEÃO"
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/fla_torcida.mp4",
+    "start": 5.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/fla_comemora.mp4",
+    "start": 41.5,
+    "delogo": [
+     262,
+     72,
+     236,
+     50
+    ]
+   },
+   "fx": [],
+   "trans": "amarelo"
+  }
+ ]
+}

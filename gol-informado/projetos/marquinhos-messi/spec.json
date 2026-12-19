@@ -1,0 +1,452 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "flash_cam",
+ "flashSfxVol": 1.6,
+ "scenes": [
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/g_a.mp4",
+    "start": 24.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "A 2 títulos do Messi",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/m_serio.jpg",
+    "kb": "in",
+    "box": [
+     520,
+     230,
+     320,
+     360
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Maior campeão da história?",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.3
+    },
+    {
+     "type": "circle",
+     "t": 2.4,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Vive xingando",
+     "t": 3.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/g_b.mp4",
+    "start": 1.7
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Intercontinental",
+     "t": 0.3,
+     "y": 1550,
+     "color": "amarelo",
+     "until": 3.0
+    },
+    {
+     "type": "title",
+     "text": "2 x 0",
+     "t": 3.1,
+     "y": 1550,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/g_a.mp4",
+    "start": 21.3
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Bicampeão",
+     "t": 0.3,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/ga_lift.mp4",
+    "start": 0.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "O capitão",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/ga_top.mp4",
+    "start": 7.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "44",
+       "l": "títulos na carreira",
+       "hi": true
+      }
+     ],
+     "t": 0.4,
+     "y": 1450
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/dani.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "42",
+       "l": "Daniel Alves"
+      }
+     ],
+     "t": 1.4,
+     "y": 1450
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/messi.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "46",
+       "l": "Messi",
+       "hi": true
+      }
+     ],
+     "t": 2.0,
+     "y": 1450
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/ga_top.mp4",
+    "start": 14.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Um clube só",
+     "t": 0.4,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/m_2013.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "41",
+       "l": "taças pelo PSG",
+       "hi": true
+      },
+      {
+       "v": "13",
+       "l": "anos"
+      },
+      {
+       "v": "500+",
+       "l": "jogos"
+      }
+     ],
+     "t": 0.3,
+     "y": 1450
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/m_selecao.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Copa América + Ouro olímpico",
+     "t": 0.4,
+     "y": 350,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/g_b.mp4",
+    "start": 11.3
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Libertadores 2012",
+     "t": 0.3,
+     "y": 400,
+     "color": "amarelo",
+     "until": 3.0
+    },
+    {
+     "type": "title",
+     "text": "0 minutos jogados",
+     "t": 3.1,
+     "y": 400,
+     "color": "amarelo"
+    },
+    {
+     "type": "meme",
+     "src": "media/meme_rollsafe.jpg",
+     "t": 4.6,
+     "hold": 1.4,
+     "w": 700,
+     "y": 900
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/ga_mid.mp4",
+    "start": 1.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Pode virar",
+     "t": 0.4,
+     "y": 1550,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/g_a.mp4",
+    "start": 0.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "1º",
+       "l": "Francês"
+      },
+      {
+       "v": "Vivo",
+       "l": "Copa da França"
+      },
+      {
+       "v": "Bi",
+       "l": "Champions",
+       "hi": true
+      }
+     ],
+     "t": 0.3,
+     "y": 1450
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/g_b.mp4",
+    "start": 18.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Dobradinha: iguala",
+     "t": 0.3,
+     "y": 400,
+     "color": "amarelo",
+     "until": 2.2
+    },
+    {
+     "type": "title",
+     "text": "Tri da Champions: passa",
+     "t": 2.3,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/g_b.mp4",
+    "start": 7.4
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Se o Messi não ganhar nada",
+     "t": 0.3,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 9.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/ga_top.mp4",
+    "start": 32.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Zagueiro e brasileiro",
+     "t": 0.4,
+     "y": 400,
+     "color": "amarelo",
+     "until": 4.0
+    },
+    {
+     "type": "title",
+     "text": "0 Bolas de Ouro",
+     "t": 4.4,
+     "y": 400,
+     "color": "amarelo",
+     "until": 6.3
+    },
+    {
+     "type": "title",
+     "text": "Nunca foi o cara da Seleção",
+     "t": 6.4,
+     "y": 400,
+     "color": "amarelo",
+     "until": 8.0
+    },
+    {
+     "type": "title",
+     "text": "Ninguém trata como craque",
+     "t": 8.1,
+     "y": 400,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.36,
+   "bg": {
+    "type": "photo",
+    "src": "media/m_punho.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Top zagueiros do Brasil?",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 3.6
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 3.8,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  }
+ ]
+}
