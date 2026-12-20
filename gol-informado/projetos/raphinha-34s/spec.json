@@ -1,1 +1,558 @@
-{"audio":"media/narracao.wav","scenes":[]}
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "flash_cam",
+ "flashSfxVol": 1.6,
+ "scenes": [
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/g2.mp4",
+    "start": 0.0,
+    "crop": [
+     576,
+     524,
+     0,
+     250
+    ],
+    "delogo": [
+     312,
+     418,
+     155,
+     40
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Nível covardia",
+     "t": 0.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_punhos.jpg",
+    "kb": "none",
+    "box": [
+     610,
+     120,
+     230,
+     290
+    ],
+    "focus": [
+     725,
+     700
+    ]
+   },
+   "fx": [
+    {
+     "type": "track",
+     "src": "circulo_fino",
+     "t": 0.4,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Já tinha feito gol",
+     "t": 2.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/g1.mp4",
+    "start": 14.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "34",
+       "l": "segundos"
+      }
+     ],
+     "t": 0.2,
+     "y": 1500
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/g1.mp4",
+    "start": 9.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Mais rápido do século",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/card_rs.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Camp Nou",
+     "t": 0.8,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/g1.mp4",
+    "start": 2.8
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Rodri achou",
+     "t": 1.0,
+     "y": 380,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/g1.mp4",
+    "start": 6.8,
+    "speed": 0.7
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "1 x 0",
+       "l": "menos de 1 minuto"
+      }
+     ],
+     "t": 0.2,
+     "y": 1500
+    }
+   ]
+  },
+  {
+   "dur": 6.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/g2.mp4",
+    "start": 5.0,
+    "speed": 0.8,
+    "cropX": [
+     0.35,
+     0.0
+    ],
+    "crop": [
+     576,
+     524,
+     0,
+     250
+    ],
+    "delogo": [
+     312,
+     418,
+     155,
+     40
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Falta",
+     "t": 0.8,
+     "y": 380,
+     "color": "amarelo",
+     "until": 3.0
+    },
+    {
+     "type": "title",
+     "text": "De canhota",
+     "t": 3.3,
+     "y": 380,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/g2.mp4",
+    "start": 12.0,
+    "crop": [
+     576,
+     524,
+     0,
+     250
+    ],
+    "delogo": [
+     312,
+     418,
+     155,
+     40
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2 x 0",
+       "l": "em 5 minutos"
+      }
+     ],
+     "t": 0.2,
+     "y": 1500
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/g2.mp4",
+    "start": 2.85,
+    "speed": 0.58,
+    "crop": [
+     576,
+     524,
+     0,
+     250
+    ],
+    "delogo": [
+     312,
+     418,
+     155,
+     40
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "3 vitórias seguidas",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.7
+    },
+    {
+     "type": "title",
+     "text": "Nem viu",
+     "t": 2.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/cancelo.mp4",
+    "start": 11.0,
+    "crop": [
+     576,
+     810,
+     0,
+     140
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "O melhor tava por vir",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/cancelo_foto.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Cancelo",
+     "t": 1.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/cancelo.mp4",
+    "start": 4.6,
+    "crop": [
+     576,
+     810,
+     0,
+     140
+    ],
+    "speed": 0.45
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Expulso no meio da semana",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/cancelo.mp4",
+    "start": 0.0,
+    "crop": [
+     576,
+     810,
+     0,
+     140
+    ],
+    "speed": 1.2
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Golaço",
+     "t": 3.0,
+     "y": 380,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/cancelo.mp4",
+    "start": 8.0,
+    "crop": [
+     576,
+     810,
+     0,
+     140
+    ],
+    "speed": 0.8
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Gesto dos óculos",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/cancelo.mp4",
+    "start": 6.3,
+    "crop": [
+     576,
+     810,
+     0,
+     140
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "3 x 0",
+       "l": ""
+      }
+     ],
+     "t": 0.1,
+     "y": 1500
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/g1.mp4",
+    "start": 17.0,
+    "speed": 0.6
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Hat-trick?",
+     "t": 1.5,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 3.5
+    },
+    {
+     "type": "title",
+     "text": "Pra fora",
+     "t": 3.7,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/g1.mp4",
+    "start": 13.3,
+    "speed": 0.6
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Aplaudido",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/cancelo.mp4",
+    "start": 13.2,
+    "crop": [
+     576,
+     810,
+     0,
+     140
+    ],
+    "speed": 0.65
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2",
+       "l": "gols"
+      },
+      {
+       "v": "1",
+       "l": "assistência"
+      }
+     ],
+     "t": 1.9,
+     "y": 1500
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/card_fcb.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Artilheiro da liga",
+     "t": 0.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/g1.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Líder no fim do ano",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.44,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Bola de Ouro?",
+     "t": 2.5,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 5.2
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 5.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  }
+ ]
+}
