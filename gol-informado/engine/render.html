@@ -382,7 +382,7 @@ function numberCard(f,ft,faces,lt,s,capY){
     return `<div class="money" style="top:${top}px;opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})"><div class="pill"><div class="ic">${sym==='R$'?'R$':sym}</div><div><div class="v">${esc(val)}</div>${f.sub?`<div class="s">${esc(f.sub)}</div>`:''}</div></div></div>`;}
   if(f.items){const c=f.color?({verde:'#3DFF8B',dourado:'#FFC845',azul:'#2F7BFF',vermelho:'#E8233F'}[f.color]||f.color):'#3DFF8B';
     const cells=f.items.map((it,i)=>`<div class="cell ${it.hi?'hi':''}"><div class="v">${esc(it.v)}</div><div class="l">${esc(it.l)}</div></div>`).join('');
-    return `<div class="cardv2" style="--c:${c};top:${top}px;opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})"><div class="wrap"><div class="row">${cells}</div>${f.sub?`<div class="foot">${esc(f.sub)}</div>`:''}</div></div>`;}
+    return `<div class="cardv2" style="--c:${c};top:${top}px;opacity:${o.toFixed(3)};transform:scale(${(k*(f.scale||1)).toFixed(3)})"><div class="wrap"><div class="row">${cells}</div>${f.sub?`<div class="foot">${esc(f.sub)}</div>`:''}</div></div>`;}
   {const c='#FFC845';return `<div class="cardv2" style="--c:${c};top:${top}px;opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})"><div class="wrap"><div class="row"><div class="cell hi"><div class="v" style="font-size:${f.size||96}px">${esc(f.text)}</div>${f.sub?`<div class="l">${esc(f.sub)}</div>`:''}</div></div></div></div>`;}
   return `<div class="num" style="top:${spot.y}px;opacity:${o.toFixed(3)};transform:scale(${k.toFixed(3)})"><div class="box"><div class="v" style="${f.size?`font-size:${f.size}px`:''}">${esc(f.text)}</div>${f.sub?`<div class="s">${esc(f.sub)}</div>`:''}</div></div>`;
 }
