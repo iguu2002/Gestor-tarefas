@@ -1,0 +1,164 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "music": "talk",
+ "musicVolume": 0.25,
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "idea",
+ "flashSfxVol": 1.4,
+ "scenes": [
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "SALAH",
+     "t": 0,
+     "y": 430,
+     "size": 330,
+     "fill": "rgba(255,225,77,.22)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_salah_sorri.png",
+     "t": 0.05,
+     "x": 330,
+     "h": 1250,
+     "yb": 1780
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_r_serio.png",
+     "t": 0.45,
+     "x": 770,
+     "h": 1300,
+     "yb": 1800
+    },
+    {
+     "type": "tag",
+     "text": "A UM \"SIM\"",
+     "t": 1.0,
+     "x": 90,
+     "y": 250,
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_trave.jpg",
+    "blurBg": true,
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "news",
+     "t": 0,
+     "y": 330,
+     "tags": [
+      "MERCADO",
+      "TURQUIA"
+     ],
+     "headline": "Trabzonspor se acerta com o Tottenham pela contratação de Richarlison",
+     "hl": [
+      1,
+      2,
+      9
+     ],
+     "hlAt": 0.7,
+     "img": "media/r_corre.jpg",
+     "imgH": 420,
+     "imgPos": "50% 18%",
+     "body": "Clubes já têm acordo; falta só o sim do jogador.",
+     "source": "Segundo Ben Jacobs • dez/2026"
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/cut_r_corre.png",
+     "t": 0,
+     "x": 540,
+     "h": 820,
+     "yb": 1800
+    },
+    {
+     "type": "transfer",
+     "t": 0.2,
+     "y": 1240,
+     "size": 300,
+     "arc": 560,
+     "from": "media/escudo_tottenham.png",
+     "to": "media/escudo_trabzon.png",
+     "value": "€10 mi",
+     "sub": "+ €2 mi em bônus"
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "12 GOLS",
+     "t": 0,
+     "y": 1000,
+     "size": 300,
+     "fill": "rgba(255,225,77,.2)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_r_grito.png",
+     "t": 0,
+     "x": 540,
+     "h": 1150,
+     "yb": 1960
+    },
+    {
+     "type": "stat",
+     "t": 0.15,
+     "y": 200,
+     "name": "Richarlison",
+     "sub": "Tottenham • temporada 2025/26",
+     "img": "media/r_serio.jpg",
+     "imgPos": "50% 12%",
+     "items": [
+      {
+       "v": "42",
+       "l": "jogos"
+      },
+      {
+       "v": "12",
+       "l": "gols",
+       "hi": true
+      },
+      {
+       "v": "5",
+       "l": "assist."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
