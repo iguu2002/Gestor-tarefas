@@ -1,0 +1,550 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "idea",
+ "flashSfxVol": 1.4,
+ "scenes": [
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "SALAH",
+     "t": 0,
+     "y": 430,
+     "size": 330,
+     "fill": "rgba(255,225,77,.24)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_salah_sorri.png",
+     "t": 0.0,
+     "x": 330,
+     "h": 1250,
+     "yb": 1780
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_r_serio.png",
+     "t": 0.35,
+     "x": 770,
+     "h": 1300,
+     "yb": 1800
+    },
+    {
+     "type": "tag",
+     "text": "A UM \"SIM\"",
+     "t": 1.3,
+     "x": 90,
+     "y": 250,
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "VASCO",
+     "t": 0,
+     "y": 420,
+     "size": 340,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_r_trave.png",
+     "t": 0,
+     "x": 560,
+     "h": 1350,
+     "yb": 1880
+    },
+    {
+     "type": "tag",
+     "text": "SÓ NO SONHO",
+     "t": 2.6,
+     "x": 560,
+     "y": 300,
+     "rot": 5,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_corre.jpg",
+    "blurBg": true,
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "news",
+     "t": 0,
+     "y": 330,
+     "tags": [
+      "MERCADO",
+      "TURQUIA"
+     ],
+     "headline": "Trabzonspor se acerta com o Tottenham pela contratação de Richarlison",
+     "hl": [
+      1,
+      2,
+      9
+     ],
+     "hlAt": 0.5,
+     "img": "media/r_corre.jpg",
+     "imgH": 420,
+     "imgPos": "50% 18%",
+     "body": "Clubes já têm acordo; falta só o sim do jogador.",
+     "source": "Segundo Ben Jacobs • dez/2026"
+    }
+   ]
+  },
+  {
+   "dur": 6.4,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/cut_r_corre.png",
+     "t": 0,
+     "x": 540,
+     "h": 820,
+     "yb": 1800
+    },
+    {
+     "type": "transfer",
+     "t": 0.05,
+     "y": 1240,
+     "size": 300,
+     "arc": 560,
+     "value": "€10 mi",
+     "sub": "+ €2 mi em bônus",
+     "from": "media/escudo_tottenham.png",
+     "to": "media/escudo_trabzon.png"
+    },
+    {
+     "type": "tag",
+     "text": "TOTTENHAM FICA COM 20%",
+     "t": 4.45,
+     "x": 110,
+     "y": 180,
+     "rot": -4,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_serio.jpg",
+    "kb": "none",
+    "box": [
+     600,
+     170,
+     320,
+     420
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Só falta o sim",
+     "t": 0.2,
+     "color": "amarelo"
+    },
+    {
+     "type": "track",
+     "src": "circulo_fino",
+     "t": 1.2,
+     "target": "box"
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/salah_aponta.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sinal verde",
+     "t": 0.4,
+     "color": "verde"
+    },
+    {
+     "type": "title",
+     "text": "Setembro",
+     "t": 1.5,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/gols.mp4",
+    "start": 27.6,
+    "speed": 0.9,
+    "crop": [
+     576,
+     600,
+     0,
+     78
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Pombo",
+     "t": 0.3,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_trave.jpg",
+    "focus": [
+     760,
+     560
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Pediu pra sair",
+     "t": 0.3,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Perdeu espaço",
+     "t": 2.2,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "FORA",
+     "t": 0,
+     "y": 380,
+     "size": 380,
+     "fill": "rgba(232,35,63,.28)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_r_grito.png",
+     "t": 0,
+     "x": 540,
+     "h": 1250,
+     "yb": 1960
+    },
+    {
+     "type": "tag",
+     "text": "FORA DA LISTA DA PREMIER",
+     "t": 0.6,
+     "x": 90,
+     "y": 230,
+     "rot": -5,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/cut_r_serio.png",
+     "t": 0,
+     "x": 540,
+     "h": 1150,
+     "yb": 1960
+    },
+    {
+     "type": "stat",
+     "t": 0.1,
+     "y": 200,
+     "name": "Richarlison",
+     "sub": "Tottenham • temporada 2026/27",
+     "img": "media/r_serio.jpg",
+     "imgPos": "50% 12%",
+     "items": [
+      {
+       "v": "2",
+       "l": "jogos",
+       "hi": true
+      },
+      {
+       "v": "22/8",
+       "l": "último jogo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 6.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_corre.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sub-21",
+     "t": 0.3,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "EFL Trophy",
+     "t": 3.0,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/gols.mp4",
+    "start": 0.0,
+    "speed": 0.9,
+    "crop": [
+     576,
+     600,
+     0,
+     78
+    ]
+   },
+   "fx": [
+    {
+     "type": "stat",
+     "t": 0.2,
+     "y": 170,
+     "name": "Richarlison",
+     "sub": "Tottenham • temporada 2025/26",
+     "img": "media/r_serio.jpg",
+     "imgPos": "50% 12%",
+     "items": [
+      {
+       "v": "42",
+       "l": "jogos"
+      },
+      {
+       "v": "12",
+       "l": "gols",
+       "hi": true
+      },
+      {
+       "v": "5",
+       "l": "assist."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "VASCO",
+     "t": 0,
+     "y": 400,
+     "size": 340,
+     "fill": "rgba(255,255,255,.22)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_r_corre.png",
+     "t": 0,
+     "x": 540,
+     "h": 1250,
+     "yb": 1880
+    },
+    {
+     "type": "tag",
+     "text": "TORCEDOR DECLARADO",
+     "t": 1.0,
+     "x": 90,
+     "y": 230,
+     "rot": -5,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/gols.mp4",
+    "start": 25.0,
+    "speed": 0.85,
+    "crop": [
+     576,
+     600,
+     0,
+     78
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Gostava do perfil",
+     "t": 0.4,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/gols.mp4",
+    "start": 29.6,
+    "speed": 0.75,
+    "crop": [
+     576,
+     600,
+     0,
+     78
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sem briga por vaga",
+     "t": 0.4,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_grito.jpg",
+    "focus": [
+     700,
+     1350
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Complicada demais",
+     "t": 0.2,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Não deve sair",
+     "t": 2.6,
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 5.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/gols.mp4",
+    "start": 52.6,
+    "speed": 0.9,
+    "crop": [
+     576,
+     600,
+     0,
+     78
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "1º de janeiro",
+     "t": 1.6,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/cut_salah_aponta.png",
+     "t": 1.2,
+     "x": 780,
+     "h": 1150,
+     "yb": 1900
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_r_trave.png",
+     "t": 0.0,
+     "x": 300,
+     "h": 1250,
+     "yb": 1900
+    },
+    {
+     "type": "title",
+     "text": "Vasco ou Salah?",
+     "t": 0.1,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 3.7,
+     "color": "amarelo"
+    }
+   ]
+  }
+ ]
+}
