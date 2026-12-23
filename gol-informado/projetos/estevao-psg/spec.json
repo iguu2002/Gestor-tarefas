@@ -1,0 +1,540 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "flash_cam",
+ "flashSfxVol": 1.6,
+ "scenes": [
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "PSG?",
+     "t": 0,
+     "y": 300,
+     "size": 420,
+     "fill": "rgba(255,225,77,.25)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_e2.png",
+     "t": 0,
+     "x": 540,
+     "h": 1400,
+     "yb": 1900
+    },
+    {
+     "type": "tag",
+     "text": "E SE...",
+     "t": 0.6,
+     "y": 250,
+     "x": 90,
+     "rot": -5,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "transfer",
+     "t": 0.1,
+     "y": 880,
+     "size": 320,
+     "arc": 330,
+     "value": "€60 mi",
+     "sub": "em janeiro?",
+     "from": "media/escudo_chelsea.png",
+     "to": "media/escudo_psg.png"
+    },
+    {
+     "type": "tag",
+     "text": "O PSG QUER",
+     "t": 0.6,
+     "y": 1330,
+     "x": 260,
+     "rot": -4,
+     "size": 66
+    }
+   ]
+  },
+  {
+   "dur": 7.5,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "PARIS",
+     "t": 0,
+     "y": 300,
+     "size": 380,
+     "fill": "rgba(232,35,63,.28)"
+    },
+    {
+     "type": "tag",
+     "text": "KVARATSKHELIA",
+     "t": 2.6,
+     "y": 620,
+     "x": 90,
+     "rot": -5,
+     "size": 70,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "DOUÉ",
+     "t": 3.5,
+     "y": 760,
+     "x": 620,
+     "rot": 5,
+     "size": 80,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "LIGAMENTO ROMPIDO",
+     "t": 4.2,
+     "y": 960,
+     "x": 130,
+     "rot": -5,
+     "size": 70,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "tag",
+     "text": "OS DOIS OPERADOS",
+     "t": 6.0,
+     "y": 1120,
+     "x": 200,
+     "rot": 4,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/luis_enrique.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sem ponta",
+     "t": 0.1,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/e3.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Aí entra ele",
+     "t": 0.0,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "✓",
+     "t": 0,
+     "y": 150,
+     "size": 900,
+     "fill": "rgba(46,232,122,.22)"
+    },
+    {
+     "type": "tag",
+     "text": "DÁ BOM",
+     "t": 0.0,
+     "y": 520,
+     "x": 90,
+     "rot": -5,
+     "size": 72,
+     "bg": "#2EE87A"
+    },
+    {
+     "type": "tag",
+     "text": "1. NO PSG ELE IA JOGAR",
+     "t": 1.7,
+     "y": 900,
+     "x": 100,
+     "rot": 3,
+     "size": 60,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 8.5,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "BANCO",
+     "t": 0,
+     "y": 330,
+     "size": 360,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_e5.png",
+     "t": 0,
+     "x": 540,
+     "h": 1250,
+     "yb": 1900
+    },
+    {
+     "type": "tag",
+     "text": "COMEÇA NO BANCO",
+     "t": 2.0,
+     "y": 250,
+     "x": 90,
+     "rot": -5,
+     "size": 64
+    },
+    {
+     "type": "tag",
+     "text": "PALMER • NETO • ROGERS",
+     "t": 3.6,
+     "y": 1150,
+     "x": 110,
+     "rot": 4,
+     "size": 56,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "E MESMO ASSIM DECIDE",
+     "t": 6.9,
+     "y": 1270,
+     "x": 130,
+     "rot": -3,
+     "size": 60,
+     "bg": "#2EE87A"
+    }
+   ]
+  },
+  {
+   "dur": 6.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/e1.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "96' no Palace",
+     "t": 0.1,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Gol no Alisson",
+     "t": 2.2,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Com sequência?",
+     "t": 4.5,
+     "color": "verde"
+    }
+   ]
+  },
+  {
+   "dur": 9.1,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "2",
+     "t": 0,
+     "y": 150,
+     "size": 900,
+     "fill": "rgba(46,232,122,.18)"
+    },
+    {
+     "type": "tag",
+     "text": "LUIS ENRIQUE LAPIDA",
+     "t": 0.4,
+     "y": 330,
+     "x": 90,
+     "rot": -5,
+     "size": 72,
+     "bg": "#2EE87A"
+    },
+    {
+     "type": "tag",
+     "text": "DEMBÉLÉ → BOLA DE OURO",
+     "t": 3.3,
+     "y": 700,
+     "x": 80,
+     "rot": 3,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "DOUÉ → DECISIVO EM FINAL",
+     "t": 5.0,
+     "y": 880,
+     "x": 90,
+     "rot": -3,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "PONTA JOVEM É COM ELE",
+     "t": 7.2,
+     "y": 1100,
+     "x": 130,
+     "rot": 3,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_psg.png",
+     "t": 0.1,
+     "x": 540,
+     "h": 560,
+     "yb": 1200
+    },
+    {
+     "type": "tag",
+     "text": "3. CHAMPIONS TODO ANO",
+     "t": 0.2,
+     "y": 250,
+     "x": 90,
+     "rot": -5,
+     "size": 72,
+     "bg": "#2EE87A"
+    },
+    {
+     "type": "tag",
+     "text": "TIME BICAMPEÃO",
+     "t": 3.4,
+     "y": 1320,
+     "x": 230,
+     "rot": -3,
+     "size": 66
+    }
+   ]
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "✕",
+     "t": 0,
+     "y": 150,
+     "size": 900,
+     "fill": "rgba(232,35,63,.22)"
+    },
+    {
+     "type": "tag",
+     "text": "DÁ RUIM",
+     "t": 0.0,
+     "y": 700,
+     "x": 90,
+     "rot": -5,
+     "size": 72,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 5.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/e4.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "1. KVARA E DOUÉ VOLTAM",
+     "t": 0.3,
+     "y": 1050,
+     "x": 90,
+     "rot": -5,
+     "size": 58,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "title",
+     "text": "Reserva de luxo?",
+     "t": 2.8,
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "19",
+     "t": 0,
+     "y": 250,
+     "size": 800,
+     "fill": "rgba(255,255,255,.16)"
+    },
+    {
+     "type": "tag",
+     "text": "2. PAÍS NOVO",
+     "t": 0.5,
+     "y": 330,
+     "x": 90,
+     "rot": -5,
+     "size": 72,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "tag",
+     "text": "NO MEIO DA TEMPORADA",
+     "t": 1.9,
+     "y": 1000,
+     "x": 100,
+     "rot": 3,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "COM 19 ANOS",
+     "t": 2.9,
+     "y": 1150,
+     "x": 300,
+     "rot": -4,
+     "size": 66
+    }
+   ]
+  },
+  {
+   "dur": 7.4,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_chelsea.png",
+     "t": 0.1,
+     "x": 540,
+     "h": 560,
+     "yb": 1150
+    },
+    {
+     "type": "tag",
+     "text": "3. NUNCA ESTEVE À VENDA",
+     "t": 0.9,
+     "y": 250,
+     "x": 90,
+     "rot": -5,
+     "size": 72,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "number",
+     "text": "€60 mi?",
+     "sub": "talvez nem abra conversa",
+     "cash": true,
+     "scale": 1.6,
+     "t": 4.8,
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "DÁ BOM",
+     "t": 0.2,
+     "y": 560,
+     "x": 90,
+     "rot": -5,
+     "size": 72,
+     "bg": "#2EE87A"
+    },
+    {
+     "type": "tag",
+     "text": "DÁ RUIM",
+     "t": 0.9,
+     "y": 780,
+     "x": 90,
+     "rot": -5,
+     "size": 72,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "title",
+     "text": "E aí?",
+     "t": 0.0,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 2.2,
+     "color": "amarelo"
+    }
+   ]
+  }
+ ]
+}
