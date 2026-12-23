@@ -249,34 +249,47 @@
    ]
   },
   {
-   "dur": 6.4,
+   "dur": 2.2,
    "bg": {
-    "type": "photo",
-    "src": "media/e1.jpg"
+    "type": "clip",
+    "src": "media/gols.mp4",
+    "start": 3.6,
+    "speed": 1.25
    },
    "fx": [
     {
      "type": "title",
-     "text": "96' no Palace",
+     "text": "Gol no Palace",
+     "t": 0.0,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_liv.mp4",
+    "start": 37.0,
+    "speed": 1.2
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Gol no Alisson",
      "t": 0.1,
      "color": "amarelo"
     },
     {
      "type": "title",
-     "text": "Gol no Alisson",
-     "t": 2.2,
-     "color": "amarelo"
-    },
-    {
-     "type": "title",
      "text": "Com sequência?",
-     "t": 4.5,
+     "t": 3.2,
      "color": "verde"
     }
    ]
   },
   {
-   "dur": 9.1,
+   "dur": 7.0,
    "bg": {
     "type": "grid"
    },
@@ -284,7 +297,7 @@
     {
      "type": "bigtext",
      "text": "2",
-     "t": 0,
+     "t": 0.0,
      "y": 150,
      "size": 900,
      "fill": "rgba(46,232,122,.18)"
@@ -292,7 +305,7 @@
     {
      "type": "tag",
      "text": "LUIS ENRIQUE LAPIDA",
-     "t": 0.4,
+     "t": 0.0,
      "y": 330,
      "x": 90,
      "rot": -5,
@@ -302,7 +315,7 @@
     {
      "type": "tag",
      "text": "DEMBÉLÉ → BOLA DE OURO",
-     "t": 3.3,
+     "t": 1.2,
      "y": 700,
      "x": 80,
      "rot": 3,
@@ -312,7 +325,7 @@
     {
      "type": "tag",
      "text": "DOUÉ → DECISIVO EM FINAL",
-     "t": 5.0,
+     "t": 2.9,
      "y": 880,
      "x": 90,
      "rot": -3,
@@ -322,7 +335,7 @@
     {
      "type": "tag",
      "text": "PONTA JOVEM É COM ELE",
-     "t": 7.2,
+     "t": 5.1,
      "y": 1100,
      "x": 130,
      "rot": 3,
@@ -499,27 +512,28 @@
   {
    "dur": 3.3,
    "bg": {
-    "type": "grid"
+    "type": "photo",
+    "src": "media/e1.jpg"
    },
    "fx": [
     {
      "type": "tag",
-     "text": "DÁ BOM",
+     "text": "✅ DÁ BOM",
      "t": 0.2,
-     "y": 560,
+     "y": 1050,
      "x": 90,
      "rot": -5,
-     "size": 72,
+     "size": 70,
      "bg": "#2EE87A"
     },
     {
      "type": "tag",
-     "text": "DÁ RUIM",
+     "text": "❌ DÁ RUIM",
      "t": 0.9,
-     "y": 780,
-     "x": 90,
-     "rot": -5,
-     "size": 72,
+     "y": 1180,
+     "x": 300,
+     "rot": 4,
+     "size": 70,
      "bg": "#E8233F"
     },
     {
