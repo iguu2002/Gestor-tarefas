@@ -1,0 +1,642 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "idea",
+ "flashSfxVol": 1.4,
+ "scenes": [
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/o1.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Vai pro Real",
+     "t": 0.2,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.3,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "SKY",
+     "t": 0,
+     "y": 300,
+     "size": 420,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/escudo_bayern.png",
+     "t": 0.2,
+     "x": 540,
+     "h": 520,
+     "yb": 1250
+    },
+    {
+     "type": "tag",
+     "text": "FLORIAN PLETTENBERG",
+     "t": 1.1,
+     "y": 250,
+     "x": 90,
+     "rot": -5,
+     "size": 64
+    },
+    {
+     "type": "tag",
+     "text": "SKY ALEMANHA",
+     "t": 2.4,
+     "y": 1330,
+     "x": 300,
+     "rot": 4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "O QUE MAIS SABE DO BAYERN",
+     "t": 4.0,
+     "y": 1420,
+     "x": 110,
+     "rot": -3,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "dur": 6.5,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "QUANDO?",
+     "t": 0,
+     "y": 360,
+     "size": 250,
+     "fill": "rgba(255,225,77,.25)"
+    },
+    {
+     "type": "tag",
+     "text": "NÃO É SE...",
+     "t": 1.6,
+     "y": 700,
+     "x": 90,
+     "rot": -5,
+     "size": 80,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "É QUANDO",
+     "t": 3.0,
+     "y": 900,
+     "x": 330,
+     "rot": 4,
+     "size": 90
+    },
+    {
+     "type": "tag",
+     "text": "2027 OU 2028",
+     "t": 4.4,
+     "y": 1150,
+     "x": 170,
+     "rot": -3,
+     "size": 80,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "transfer",
+     "t": 0.1,
+     "y": 880,
+     "size": 320,
+     "arc": 330,
+     "value": "€220 mi",
+     "sub": "fala-se em",
+     "from": "media/escudo_bayern.png",
+     "to": "media/escudo_real.png"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/neymar.mp4",
+    "start": 4.8
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Neymar no PSG",
+     "t": 0.0,
+     "color": "amarelo"
+    },
+    {
+     "type": "number",
+     "text": "€222 mi",
+     "sub": "2017 • recorde",
+     "cash": true,
+     "scale": 1.6,
+     "t": 1.0,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/neymar.mp4",
+    "start": 19.4,
+    "speed": 0.85
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Mais cara da história",
+     "t": 0.0,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Por um ponta?",
+     "t": 2.1,
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "CALMA",
+     "t": 0,
+     "y": 420,
+     "size": 330,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "tag",
+     "text": "TEM EXPLICAÇÃO",
+     "t": 0.8,
+     "y": 1000,
+     "x": 170,
+     "rot": -5,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "dur": 6.5,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "stat",
+     "t": 0.2,
+     "y": 520,
+     "name": "Michael Olise",
+     "sub": "2025/26 • todas as competições",
+     "items": [
+      {
+       "v": 21,
+       "l": "gols"
+      },
+      {
+       "v": 26,
+       "l": "assistências",
+       "hi": true
+      }
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "26!",
+     "t": 5.5,
+     "y": 1200,
+     "x": 380,
+     "rot": -6,
+     "size": 110,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 0.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Dribla • cria • finaliza",
+     "t": 0.4,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 9.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Aberto e por dentro",
+     "t": 0.0,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 14.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Decide sozinho",
+     "t": 1.2,
+     "color": "verde"
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "BAYERN",
+     "t": 0,
+     "y": 330,
+     "size": 300,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_o3.png",
+     "t": 0,
+     "x": 540,
+     "h": 1350,
+     "yb": 1900
+    },
+    {
+     "type": "tag",
+     "text": "NÃO VAI FACILITAR",
+     "t": 0.9,
+     "y": 250,
+     "x": 90,
+     "rot": -5,
+     "size": 64,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "2029",
+     "t": 0,
+     "y": 320,
+     "size": 480,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "tag",
+     "text": "CONTRATO ATÉ 2029",
+     "t": 0.3,
+     "y": 800,
+     "x": 90,
+     "rot": -5,
+     "size": 70,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "O BAYERN QUER RENOVAR",
+     "t": 2.9,
+     "y": 1000,
+     "x": 120,
+     "rot": 4,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "dur": 6.3,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "news",
+     "t": 0.1,
+     "y": 420,
+     "tags": [
+      "BAYERN",
+      "PRESIDENTE"
+     ],
+     "headline": "O Real pode economizar o esforço: o Olise não está à venda",
+     "hl": [
+      8,
+      9,
+      10,
+      11
+     ],
+     "hlAt": 4.2,
+     "body": "Herbert Hainer, presidente do Bayern, sobre o interesse do Real Madrid.",
+     "source": "Goal"
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/o2.jpg",
+    "kb": "none",
+    "box": [
+     545,
+     320,
+     330,
+     360
+    ]
+   },
+   "fx": [
+    {
+     "type": "track",
+     "src": "circulo_fino",
+     "t": 0.9,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Não respondeu",
+     "t": 2.8,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 17.0,
+    "speed": 0.6
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Não renova...",
+     "t": 0.3,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Já sabe o final",
+     "t": 2.4,
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Mbappé no meio",
+     "t": 1.3,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Vini na esquerda",
+     "t": 0.2,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 21.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Olise na direita",
+     "t": 0.0,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/arda.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sobra gente",
+     "t": 0.3,
+     "color": "amarelo"
+    },
+    {
+     "type": "tag",
+     "text": "RODRYGO",
+     "t": 1.5,
+     "y": 1000,
+     "x": 90,
+     "rot": -5,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "ARDA GÜLER",
+     "t": 2.1,
+     "y": 1110,
+     "x": 320,
+     "rot": 4,
+     "size": 60
+    },
+    {
+     "type": "tag",
+     "text": "BRAHIM",
+     "t": 3.0,
+     "y": 1220,
+     "x": 140,
+     "rot": -3,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "DIOMANDE",
+     "t": 3.6,
+     "y": 1330,
+     "x": 400,
+     "rot": 3,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "dur": 1.6,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "SAIR",
+     "t": 0,
+     "y": 420,
+     "size": 420,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "tag",
+     "text": "ALGUÉM VAI TER QUE SAIR",
+     "t": 0.1,
+     "y": 1000,
+     "x": 90,
+     "rot": -5,
+     "size": 62,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 6.2,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_real.png",
+     "t": 0.1,
+     "x": 540,
+     "h": 620,
+     "yb": 1250
+    },
+    {
+     "type": "tag",
+     "text": "NA ESPANHA:",
+     "t": 0.3,
+     "y": 250,
+     "x": 90,
+     "rot": -5,
+     "size": 66
+    },
+    {
+     "type": "tag",
+     "text": "ALGUÉM GRANDE SAI ANTES",
+     "t": 3.4,
+     "y": 1380,
+     "x": 100,
+     "rot": -3,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "€220 mi",
+     "sub": "num ponta",
+     "cash": true,
+     "scale": 1.7,
+     "t": 0.2,
+     "y": 600
+    },
+    {
+     "type": "title",
+     "text": "Acerto?",
+     "t": 2.6,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Ou dinheiro fora?",
+     "t": 3.8,
+     "color": "vermelho",
+     "y": 1250
+    }
+   ]
+  }
+ ]
+}
