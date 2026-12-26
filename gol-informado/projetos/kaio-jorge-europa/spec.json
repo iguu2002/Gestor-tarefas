@@ -1,0 +1,936 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColor": "azul",
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 2.689,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_juventus.png",
+    "imgW": 420,
+    "y": 820,
+    "kb": "out"
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.477,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_bayern.png",
+    "imgW": 480,
+    "y": 820
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.809,
+     "text": "RUMORES",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1250
+    },
+    {
+     "type": "sfx",
+     "t": 2.629,
+     "k": "vineboom"
+    }
+   ]
+  },
+  {
+   "dur": 2.254,
+   "bg": {
+    "type": "photo",
+    "src": "media/kj_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.199
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 4.587,
+   "bg": {
+    "type": "photo",
+    "src": "media/kj_juventus.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.624,
+     "text": "QUASE NÃO JOGOU",
+     "font": "black",
+     "color": "branco"
+    }
+   ]
+  },
+  {
+   "dur": 6.108,
+   "bg": {
+    "type": "clip",
+    "src": "media/kj_video.mp4",
+    "start": 9.192,
+    "delogo": [
+     440,
+     25,
+     120,
+     110
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 3.108,
+     "text": "45 GOLS · 95 JOGOS",
+     "sub": "PELO CRUZEIRO"
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 4.904,
+   "bg": {
+    "type": "clip",
+    "src": "media/kj_video.mp4",
+    "start": 15.796,
+    "delogo": [
+     440,
+     25,
+     120,
+     110
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 2.42,
+     "text": "≈ R$ 152 MILHÕES",
+     "sub": "TRANSFERMARKT",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 3.638,
+   "bg": {
+    "type": "photo",
+    "src": "media/kj_celular.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.611,
+     "text": "EUROPA"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.503,
+   "bg": {
+    "type": "photo",
+    "src": "media/pedrinho.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.399
+    },
+    {
+     "type": "title",
+     "t": 1.565,
+     "text": "CONHECE MEU DESEJO",
+     "font": "black",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 5.63,
+   "bg": {
+    "type": "clip",
+    "src": "media/kj_video.mp4",
+    "start": 0.77,
+    "delogo": [
+     440,
+     25,
+     120,
+     110
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 4.229,
+     "text": "CONTRATO ATÉ 2030",
+     "sub": "COM O CRUZEIRO"
+    }
+   ]
+  },
+  {
+   "dur": 4.306,
+   "bg": {
+    "type": "photo",
+    "src": "media/kj_comemorando.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.222,
+     "text": "EUROPA OU CRUZEIRO?",
+     "font": "black",
+     "y": 1400
+    }
+   ],
+   "trans": "amarelo"
+  }
+ ],
+ "captions": [
+  {
+   "t": 0.0,
+   "end": 0.24,
+   "text": "A",
+   "sw": true
+  },
+  {
+   "t": 0.24,
+   "end": 0.78,
+   "text": "Juventus",
+   "sw": true
+  },
+  {
+   "t": 0.78,
+   "end": 1.2,
+   "text": "quase",
+   "sw": true
+  },
+  {
+   "t": 1.2,
+   "end": 1.56,
+   "text": "não",
+   "sw": true
+  },
+  {
+   "t": 1.56,
+   "end": 1.72,
+   "text": "deu",
+   "sw": true
+  },
+  {
+   "t": 1.72,
+   "end": 2.1,
+   "text": "chance",
+   "sw": true
+  },
+  {
+   "t": 2.1,
+   "end": 2.38,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 2.38,
+   "end": 2.809,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 2.809,
+   "end": 3.238,
+   "text": "Agora",
+   "sw": true
+  },
+  {
+   "t": 3.238,
+   "end": 3.318,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 3.318,
+   "end": 3.498,
+   "text": "nome",
+   "sw": true
+  },
+  {
+   "t": 3.498,
+   "end": 3.698,
+   "text": "dele",
+   "sw": true
+  },
+  {
+   "t": 3.698,
+   "end": 4.158,
+   "text": "apareceu",
+   "sw": true
+  },
+  {
+   "t": 4.158,
+   "end": 4.518,
+   "text": "até",
+   "sw": true
+  },
+  {
+   "t": 4.518,
+   "end": 4.698,
+   "text": "nos",
+   "sw": true
+  },
+  {
+   "t": 4.698,
+   "end": 5.058,
+   "text": "rumores",
+   "sw": true
+  },
+  {
+   "t": 5.058,
+   "end": 5.318,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 5.318,
+   "end": 5.598,
+   "text": "Bayern",
+   "sw": true
+  },
+  {
+   "t": 5.598,
+   "end": 5.798,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 5.798,
+   "end": 6.245,
+   "text": "Munique",
+   "sw": true
+  },
+  {
+   "t": 6.245,
+   "end": 6.405,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 6.405,
+   "end": 6.825,
+   "text": "jogador",
+   "sw": true
+  },
+  {
+   "t": 6.825,
+   "end": 7.085,
+   "text": "é",
+   "sw": true
+  },
+  {
+   "t": 7.085,
+   "end": 7.265,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 7.265,
+   "end": 7.565,
+   "text": "Kaio",
+   "sw": true
+  },
+  {
+   "t": 7.565,
+   "end": 8.08,
+   "text": "Jorge",
+   "sw": true
+  },
+  {
+   "t": 8.08,
+   "end": 8.28,
+   "text": "Ele",
+   "sw": true
+  },
+  {
+   "t": 8.28,
+   "end": 8.48,
+   "text": "chegou",
+   "sw": true
+  },
+  {
+   "t": 8.48,
+   "end": 8.7,
+   "text": "na",
+   "sw": true
+  },
+  {
+   "t": 8.7,
+   "end": 9.02,
+   "text": "Juve",
+   "sw": true
+  },
+  {
+   "t": 9.02,
+   "end": 9.26,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 9.26,
+   "end": 10.238,
+   "text": "2021",
+   "sw": true
+  },
+  {
+   "t": 10.238,
+   "end": 10.378,
+   "text": "foi",
+   "sw": true
+  },
+  {
+   "t": 10.378,
+   "end": 10.878,
+   "text": "emprestado",
+   "sw": true
+  },
+  {
+   "t": 10.878,
+   "end": 10.998,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 10.998,
+   "end": 11.118,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 11.118,
+   "end": 11.658,
+   "text": "Frosinone",
+   "sw": true
+  },
+  {
+   "t": 11.658,
+   "end": 11.924,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 11.924,
+   "end": 12.344,
+   "text": "quase",
+   "sw": true
+  },
+  {
+   "t": 12.344,
+   "end": 12.704,
+   "text": "não",
+   "sw": true
+  },
+  {
+   "t": 12.704,
+   "end": 13.13,
+   "text": "jogou",
+   "sw": true
+  },
+  {
+   "t": 13.13,
+   "end": 13.41,
+   "text": "Voltou",
+   "sw": true
+  },
+  {
+   "t": 13.41,
+   "end": 13.53,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 13.53,
+   "end": 13.65,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 13.65,
+   "end": 13.97,
+   "text": "Brasil",
+   "sw": true
+  },
+  {
+   "t": 13.97,
+   "end": 14.158,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 14.158,
+   "end": 14.298,
+   "text": "no",
+   "sw": true
+  },
+  {
+   "t": 14.298,
+   "end": 14.758,
+   "text": "Cruzeiro",
+   "sw": true
+  },
+  {
+   "t": 14.758,
+   "end": 15.198,
+   "text": "virou",
+   "sw": true
+  },
+  {
+   "t": 15.198,
+   "end": 15.518,
+   "text": "outro",
+   "sw": true
+  },
+  {
+   "t": 15.518,
+   "end": 16.095,
+   "text": "jogador",
+   "sw": true
+  },
+  {
+   "t": 16.095,
+   "end": 16.295,
+   "text": "São",
+   "sw": true
+  },
+  {
+   "t": 16.295,
+   "end": 17.075,
+   "text": "45",
+   "sw": true
+  },
+  {
+   "t": 17.075,
+   "end": 17.515,
+   "text": "gols",
+   "sw": true
+  },
+  {
+   "t": 17.515,
+   "end": 17.715,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 17.715,
+   "end": 18.435,
+   "text": "95",
+   "sw": true
+  },
+  {
+   "t": 18.435,
+   "end": 19.225,
+   "text": "jogos",
+   "sw": true
+  },
+  {
+   "t": 19.225,
+   "end": 19.405,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 19.405,
+   "end": 19.605,
+   "text": "segundo",
+   "sw": true
+  },
+  {
+   "t": 19.605,
+   "end": 19.845,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 19.845,
+   "end": 20.025,
+   "text": "Transfer",
+   "sw": true
+  },
+  {
+   "t": 20.025,
+   "end": 20.535,
+   "text": "Market",
+   "sw": true
+  },
+  {
+   "t": 20.535,
+   "end": 20.635,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 20.635,
+   "end": 20.855,
+   "text": "já",
+   "sw": true
+  },
+  {
+   "t": 20.855,
+   "end": 21.015,
+   "text": "vale",
+   "sw": true
+  },
+  {
+   "t": 21.015,
+   "end": 21.375,
+   "text": "cerca",
+   "sw": true
+  },
+  {
+   "t": 21.375,
+   "end": 21.695,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 21.695,
+   "end": 22.895,
+   "text": "$152$",
+   "sw": true
+  },
+  {
+   "t": 22.895,
+   "end": 23.355,
+   "text": "$milhões$",
+   "sw": true
+  },
+  {
+   "t": 23.355,
+   "end": 23.615,
+   "text": "$de$",
+   "sw": true
+  },
+  {
+   "t": 23.615,
+   "end": 23.975,
+   "text": "$reais$",
+   "sw": true
+  },
+  {
+   "t": 23.975,
+   "end": 24.76,
+   "text": "Agora",
+   "sw": true
+  },
+  {
+   "t": 24.76,
+   "end": 24.94,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 24.94,
+   "end": 25.2,
+   "text": "mesmo",
+   "sw": true
+  },
+  {
+   "t": 25.2,
+   "end": 25.75,
+   "text": "admite",
+   "sw": true
+  },
+  {
+   "t": 25.75,
+   "end": 25.85,
+   "text": "É",
+   "sw": true
+  },
+  {
+   "t": 25.85,
+   "end": 26.19,
+   "text": "normal",
+   "sw": true
+  },
+  {
+   "t": 26.19,
+   "end": 26.45,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 26.45,
+   "end": 26.65,
+   "text": "cheguem",
+   "sw": true
+  },
+  {
+   "t": 26.65,
+   "end": 27.13,
+   "text": "propostas",
+   "sw": true
+  },
+  {
+   "t": 27.13,
+   "end": 27.29,
+   "text": "da",
+   "sw": true
+  },
+  {
+   "t": 27.29,
+   "end": 27.776,
+   "text": "Europa",
+   "sw": true
+  },
+  {
+   "t": 27.776,
+   "end": 28.036,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 28.036,
+   "end": 28.462,
+   "text": "completou",
+   "sw": true
+  },
+  {
+   "t": 28.462,
+   "end": 28.642,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 28.642,
+   "end": 29.042,
+   "text": "Pedrinho",
+   "sw": true
+  },
+  {
+   "t": 29.042,
+   "end": 29.522,
+   "text": "conhece",
+   "sw": true
+  },
+  {
+   "t": 29.522,
+   "end": 29.682,
+   "text": "meu",
+   "sw": true
+  },
+  {
+   "t": 29.682,
+   "end": 30.303,
+   "text": "desejo",
+   "sw": true
+  },
+  {
+   "t": 30.303,
+   "end": 30.463,
+   "text": "Só",
+   "sw": true
+  },
+  {
+   "t": 30.463,
+   "end": 30.883,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 30.883,
+   "end": 31.103,
+   "text": "por",
+   "sw": true
+  },
+  {
+   "t": 31.103,
+   "end": 31.803,
+   "text": "enquanto",
+   "sw": true
+  },
+  {
+   "t": 31.803,
+   "end": 32.003,
+   "text": "não",
+   "sw": true
+  },
+  {
+   "t": 32.003,
+   "end": 32.203,
+   "text": "tem",
+   "sw": true
+  },
+  {
+   "t": 32.203,
+   "end": 32.563,
+   "text": "proposta",
+   "sw": true
+  },
+  {
+   "t": 32.563,
+   "end": 33.129,
+   "text": "oficial",
+   "sw": true
+  },
+  {
+   "t": 33.129,
+   "end": 33.269,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 33.269,
+   "end": 33.509,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 33.509,
+   "end": 33.729,
+   "text": "contrato",
+   "sw": true
+  },
+  {
+   "t": 33.729,
+   "end": 33.889,
+   "text": "com",
+   "sw": true
+  },
+  {
+   "t": 33.889,
+   "end": 34.029,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 34.029,
+   "end": 34.369,
+   "text": "Cruzeiro",
+   "sw": true
+  },
+  {
+   "t": 34.369,
+   "end": 34.529,
+   "text": "vai",
+   "sw": true
+  },
+  {
+   "t": 34.529,
+   "end": 34.809,
+   "text": "até",
+   "sw": true
+  },
+  {
+   "t": 34.809,
+   "end": 35.879,
+   "text": "2030",
+   "sw": true
+  },
+  {
+   "t": 35.879,
+   "end": 36.019,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 36.019,
+   "end": 36.312,
+   "text": "aí",
+   "sw": true
+  },
+  {
+   "t": 36.312,
+   "end": 36.472,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 36.472,
+   "end": 36.692,
+   "text": "Kaio",
+   "sw": true
+  },
+  {
+   "t": 36.692,
+   "end": 37.012,
+   "text": "Jorge",
+   "sw": true
+  },
+  {
+   "t": 37.012,
+   "end": 37.452,
+   "text": "deveria",
+   "sw": true
+  },
+  {
+   "t": 37.452,
+   "end": 37.892,
+   "text": "arriscar",
+   "sw": true
+  },
+  {
+   "t": 37.892,
+   "end": 37.992,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 37.992,
+   "end": 38.172,
+   "text": "Europa",
+   "sw": true
+  },
+  {
+   "t": 38.172,
+   "end": 38.472,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 38.472,
+   "end": 38.732,
+   "text": "novo",
+   "sw": true
+  },
+  {
+   "t": 38.732,
+   "end": 39.152,
+   "text": "ou",
+   "sw": true
+  },
+  {
+   "t": 39.152,
+   "end": 39.432,
+   "text": "ficar",
+   "sw": true
+  },
+  {
+   "t": 39.432,
+   "end": 39.592,
+   "text": "no",
+   "sw": true
+  },
+  {
+   "t": 39.592,
+   "end": 40.362,
+   "text": "Cruzeiro?",
+   "sw": true
+  }
+ ],
+ "duration": 40.61,
+ "faces": {
+  "media/kj_serio.jpg": [
+   [
+    1150,
+    190,
+    520,
+    620
+   ]
+  ]
+ }
+}

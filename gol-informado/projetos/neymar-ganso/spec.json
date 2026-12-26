@@ -1,0 +1,370 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "idea",
+ "scenes": [
+  {
+   "dur": 6.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/c4.mp4",
+    "start": 2.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Santos de 2011?",
+     "t": 1.0,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/g_perfil.jpg",
+    "kb": "in",
+    "box": [
+     340,
+     370,
+     370,
+     430
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.2,
+     "target": "box"
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_fluminense.png",
+     "t": 1.6,
+     "hold": 1.6,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Ganso fora",
+     "t": 1.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/g_braco.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "341",
+       "l": "jogos"
+      },
+      {
+       "v": "1",
+       "l": "Libertadores"
+      },
+      {
+       "v": "1",
+       "l": "Recopa",
+       "hi": true
+      }
+     ],
+     "t": 1.6,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 5.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "-50%",
+       "l": "do salário"
+      }
+     ],
+     "t": 1.4,
+     "y": 300
+    },
+    {
+     "type": "title",
+     "text": "Não aceitou",
+     "t": 4.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 6.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/n_braco.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_santos.png",
+     "t": 1.3,
+     "hold": 1.5,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Mais um vingador",
+     "t": 4.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 7.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/n_serio.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "É só falar com o CEO",
+     "t": 2.6,
+     "y": 250,
+     "color": "amarelo"
+    },
+    {
+     "type": "meme",
+     "src": "media/meme_harold.jpg",
+     "t": 5.2,
+     "hold": 1.8,
+     "w": 820,
+     "y": 1000
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 9.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/recusa_c.mp4",
+    "start": 5.0,
+    "cropX": 0.55
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "2010",
+     "t": 0.3,
+     "y": 250,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Não saiu de campo",
+     "t": 8.0,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3.mp4",
+    "start": 14.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "O moleque",
+     "t": 0.2,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3.mp4",
+    "start": 1.6
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "3",
+       "l": "Paulistões"
+      },
+      {
+       "v": "1",
+       "l": "Copa do Brasil"
+      },
+      {
+       "v": "1",
+       "l": "Libertadores 2011",
+       "hi": true
+      }
+     ],
+     "t": 0.3,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/n_olhar.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 1.9,
+     "hold": 0.8,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_psg.png",
+     "t": 2.8,
+     "hold": 0.8,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_hilal.png",
+     "t": 3.7,
+     "hold": 0.7,
+     "y": 1150
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3.mp4",
+    "start": 44.7
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "São Paulo · Espanha · Flu",
+     "t": 0.2,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/c4.mp4",
+    "start": 8.4,
+    "speed": 0.8
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Onde tudo começou",
+     "t": 1.0,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 6.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1.mp4",
+    "start": 5.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "37",
+       "l": "Ganso"
+      },
+      {
+       "v": "34",
+       "l": "Neymar",
+       "hi": true
+      }
+     ],
+     "t": 1.0,
+     "y": 300
+    },
+    {
+     "type": "title",
+     "text": "Nada anunciado",
+     "t": 4.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.49,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3.mp4",
+    "start": 22.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Dá jogo?",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  }
+ ]
+}

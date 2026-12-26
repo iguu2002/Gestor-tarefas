@@ -1,0 +1,1482 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "azul"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "alias",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 4.493,
+   "bg": {
+    "type": "clip",
+    "src": "media/passes_acelerado.mp4",
+    "start": 3.807,
+    "kb": "out",
+    "delogo": [
+     585,
+     225,
+     80,
+     60
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.97,
+     "text": "PERDENDO",
+     "font": "black",
+     "color": "amarelo",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 3.642,
+   "bg": {
+    "type": "clip",
+    "src": "media/torcida_gremio.mp4",
+    "start": 19.458,
+    "delogo": [
+     398,
+     142,
+     86,
+     70
+    ]
+   },
+   "fx": [],
+   "riser": true
+  },
+  {
+   "dur": 4.159,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_gremio.png",
+    "imgW": 420,
+    "y": 800
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.208,
+     "text": "REBAIXAMENTO",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 2.777,
+   "bg": {
+    "type": "photo",
+    "src": "media/gustavo_martins.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 2.92,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_gustavo.mp4",
+    "end": 9.6,
+    "start": 0.48
+   },
+   "fx": []
+  },
+  {
+   "dur": 5.707,
+   "bg": {
+    "type": "board",
+    "tag": "ÚLTIMA RODADA",
+    "home": {
+     "name": "GRÊMIO",
+     "src": "media/escudo_gremio.png",
+     "score": 1
+    },
+    "away": {
+     "name": "MIRASSOL",
+     "src": "media/escudo_mirassol.png",
+     "score": 0
+    }
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.907,
+     "text": "SALVOS",
+     "font": "black",
+     "color": "verde",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 6.501,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_mirassol.png",
+    "imgW": 440,
+    "y": 800
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 5.501,
+     "text": "SEM RISCO",
+     "font": "black",
+     "color": "amarelo",
+     "y": 1250
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 7.957,
+   "bg": {
+    "type": "clip",
+    "src": "media/passes_acelerado.mp4",
+    "start": 12.243,
+    "delogo": [
+     585,
+     225,
+     80,
+     60
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 4.789,
+     "text": "≈ 20 MINUTOS",
+     "sub": "SÓ TOCANDO A BOLA"
+    }
+   ]
+  },
+  {
+   "dur": 4.922,
+   "bg": {
+    "type": "clip",
+    "src": "media/torcida_gremio.mp4",
+    "start": 50.678,
+    "delogo": [
+     398,
+     142,
+     86,
+     70
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.796,
+     "text": "SÉRIE A",
+     "font": "black",
+     "color": "azul",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 5.945,
+   "bg": {
+    "type": "board",
+    "tag": "COPA DE 1982",
+    "home": {
+     "name": "ALEMANHA",
+     "flag": "de",
+     "score": 1
+    },
+    "away": {
+     "name": "ÁUSTRIA",
+     "flag": "at",
+     "score": 0
+    }
+   },
+   "fx": [],
+   "trans": "laranja"
+  },
+  {
+   "dur": 4.557,
+   "bg": {
+    "type": "clip",
+    "src": "media/passes_acelerado.mp4",
+    "start": 21.043,
+    "delogo": [
+     585,
+     225,
+     80,
+     60
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.435,
+   "bg": {
+    "type": "clip",
+    "src": "media/torcida_gremio.mp4",
+    "start": 24.265,
+    "delogo": [
+     398,
+     142,
+     86,
+     70
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.3,
+     "text": "MESMO HORÁRIO",
+     "sub": "REGRA DA FIFA DEPOIS DE 1982"
+    }
+   ]
+  },
+  {
+   "dur": 4.905,
+   "bg": {
+    "type": "clip",
+    "src": "media/passes_acelerado.mp4",
+    "end": 30.9,
+    "delogo": [
+     585,
+     225,
+     80,
+     60
+    ],
+    "start": 0.295
+   },
+   "fx": [],
+   "trans": "amarelo"
+  }
+ ],
+ "captions": [
+  {
+   "t": 0.0,
+   "end": 0.22,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 0.22,
+   "end": 0.765,
+   "text": "Mirassol",
+   "sw": true
+  },
+  {
+   "t": 0.765,
+   "end": 1.19,
+   "text": "estava",
+   "sw": true
+  },
+  {
+   "t": 1.19,
+   "end": 2.03,
+   "text": "perdendo",
+   "sw": true
+  },
+  {
+   "t": 2.03,
+   "end": 2.21,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 2.21,
+   "end": 2.39,
+   "text": "passou",
+   "sw": true
+  },
+  {
+   "t": 2.39,
+   "end": 2.91,
+   "text": "20",
+   "sw": true
+  },
+  {
+   "t": 2.91,
+   "end": 3.45,
+   "text": "minutos",
+   "sw": true
+  },
+  {
+   "t": 3.45,
+   "end": 3.65,
+   "text": "sem",
+   "sw": true
+  },
+  {
+   "t": 3.65,
+   "end": 3.93,
+   "text": "tentar",
+   "sw": true
+  },
+  {
+   "t": 3.93,
+   "end": 4.21,
+   "text": "fazer",
+   "sw": true
+  },
+  {
+   "t": 4.21,
+   "end": 4.593,
+   "text": "gol",
+   "sw": true
+  },
+  {
+   "t": 4.593,
+   "end": 4.713,
+   "text": "Foi",
+   "sw": true
+  },
+  {
+   "t": 4.713,
+   "end": 4.973,
+   "text": "contra",
+   "sw": true
+  },
+  {
+   "t": 4.973,
+   "end": 5.133,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 5.133,
+   "end": 5.533,
+   "text": "Grêmio",
+   "sw": true
+  },
+  {
+   "t": 5.533,
+   "end": 5.713,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 5.713,
+   "end": 6.073,
+   "text": "Porto",
+   "sw": true
+  },
+  {
+   "t": 6.073,
+   "end": 6.573,
+   "text": "Alegre",
+   "sw": true
+  },
+  {
+   "t": 6.573,
+   "end": 6.713,
+   "text": "na",
+   "sw": true
+  },
+  {
+   "t": 6.713,
+   "end": 7.033,
+   "text": "última",
+   "sw": true
+  },
+  {
+   "t": 7.033,
+   "end": 7.413,
+   "text": "rodada",
+   "sw": true
+  },
+  {
+   "t": 7.413,
+   "end": 7.573,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 7.573,
+   "end": 8.224,
+   "text": "Brasileirão",
+   "sw": true
+  },
+  {
+   "t": 8.224,
+   "end": 8.404,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 8.404,
+   "end": 8.544,
+   "text": "os",
+   "sw": true
+  },
+  {
+   "t": 8.544,
+   "end": 8.824,
+   "text": "dois",
+   "sw": true
+  },
+  {
+   "t": 8.824,
+   "end": 9.124,
+   "text": "times",
+   "sw": true
+  },
+  {
+   "t": 9.124,
+   "end": 9.604,
+   "text": "entraram",
+   "sw": true
+  },
+  {
+   "t": 9.604,
+   "end": 9.804,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 9.804,
+   "end": 9.984,
+   "text": "campo",
+   "sw": true
+  },
+  {
+   "t": 9.984,
+   "end": 10.324,
+   "text": "com",
+   "sw": true
+  },
+  {
+   "t": 10.324,
+   "end": 10.464,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 10.464,
+   "end": 10.744,
+   "text": "mesmo",
+   "sw": true
+  },
+  {
+   "t": 10.744,
+   "end": 11.263,
+   "text": "medo",
+   "sw": true
+  },
+  {
+   "t": 11.263,
+   "end": 11.463,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 11.463,
+   "end": 12.394,
+   "text": "rebaixamento",
+   "sw": true
+  },
+  {
+   "t": 12.394,
+   "end": 12.614,
+   "text": "Aos",
+   "sw": true
+  },
+  {
+   "t": 12.614,
+   "end": 13.114,
+   "text": "22",
+   "sw": true
+  },
+  {
+   "t": 13.114,
+   "end": 13.334,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 13.334,
+   "end": 13.714,
+   "text": "segundo",
+   "sw": true
+  },
+  {
+   "t": 13.714,
+   "end": 14.231,
+   "text": "tempo",
+   "sw": true
+  },
+  {
+   "t": 14.231,
+   "end": 14.331,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 14.331,
+   "end": 14.651,
+   "text": "Gustavo",
+   "sw": true
+  },
+  {
+   "t": 14.651,
+   "end": 15.031,
+   "text": "Martins",
+   "sw": true
+  },
+  {
+   "t": 15.031,
+   "end": 15.531,
+   "text": "subiu",
+   "sw": true
+  },
+  {
+   "t": 15.531,
+   "end": 15.691,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 15.691,
+   "end": 15.911,
+   "text": "fez",
+   "sw": true
+  },
+  {
+   "t": 15.911,
+   "end": 16.151,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 16.151,
+   "end": 16.831,
+   "text": "cabeça",
+   "sw": true
+  },
+  {
+   "t": 16.831,
+   "end": 17.011,
+   "text": "depois",
+   "sw": true
+  },
+  {
+   "t": 17.011,
+   "end": 17.271,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 17.271,
+   "end": 17.431,
+   "text": "falta",
+   "sw": true
+  },
+  {
+   "t": 17.431,
+   "end": 17.611,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 17.611,
+   "end": 18.071,
+   "text": "Marlon",
+   "sw": true
+  },
+  {
+   "t": 18.071,
+   "end": 18.291,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 18.291,
+   "end": 18.631,
+   "text": "aí",
+   "sw": true
+  },
+  {
+   "t": 18.631,
+   "end": 18.871,
+   "text": "veio",
+   "sw": true
+  },
+  {
+   "t": 18.871,
+   "end": 19.151,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 19.151,
+   "end": 19.371,
+   "text": "detalhe",
+   "sw": true
+  },
+  {
+   "t": 19.371,
+   "end": 19.551,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 19.551,
+   "end": 19.871,
+   "text": "mudou",
+   "sw": true
+  },
+  {
+   "t": 19.871,
+   "end": 20.338,
+   "text": "tudo",
+   "sw": true
+  },
+  {
+   "t": 20.338,
+   "end": 20.558,
+   "text": "Com",
+   "sw": true
+  },
+  {
+   "t": 20.558,
+   "end": 20.758,
+   "text": "os",
+   "sw": true
+  },
+  {
+   "t": 20.758,
+   "end": 20.958,
+   "text": "outros",
+   "sw": true
+  },
+  {
+   "t": 20.958,
+   "end": 21.868000000000002,
+   "text": "resultados",
+   "sw": true
+  },
+  {
+   "t": 21.878,
+   "end": 22.118,
+   "text": "aquele",
+   "sw": true
+  },
+  {
+   "t": 22.118,
+   "end": 22.378,
+   "text": "1",
+   "sw": true
+  },
+  {
+   "t": 22.378,
+   "end": 22.558,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 22.558,
+   "end": 22.838,
+   "text": "0",
+   "sw": true
+  },
+  {
+   "t": 22.838,
+   "end": 23.378,
+   "text": "salvava",
+   "sw": true
+  },
+  {
+   "t": 23.378,
+   "end": 23.538,
+   "text": "os",
+   "sw": true
+  },
+  {
+   "t": 23.538,
+   "end": 23.778,
+   "text": "dois",
+   "sw": true
+  },
+  {
+   "t": 23.778,
+   "end": 24.135,
+   "text": "Se",
+   "sw": true
+  },
+  {
+   "t": 24.135,
+   "end": 24.255,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 24.255,
+   "end": 24.575,
+   "text": "Mirassol",
+   "sw": true
+  },
+  {
+   "t": 24.575,
+   "end": 25.535,
+   "text": "empatasse",
+   "sw": true
+  },
+  {
+   "t": 25.535,
+   "end": 25.875,
+   "text": "ótimo",
+   "sw": true
+  },
+  {
+   "t": 25.875,
+   "end": 26.135,
+   "text": "pra",
+   "sw": true
+  },
+  {
+   "t": 26.135,
+   "end": 26.43,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 26.43,
+   "end": 26.57,
+   "text": "Mas",
+   "sw": true
+  },
+  {
+   "t": 26.57,
+   "end": 26.79,
+   "text": "se",
+   "sw": true
+  },
+  {
+   "t": 26.79,
+   "end": 26.95,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 26.95,
+   "end": 27.19,
+   "text": "Grêmio",
+   "sw": true
+  },
+  {
+   "t": 27.19,
+   "end": 27.63,
+   "text": "sofresse",
+   "sw": true
+  },
+  {
+   "t": 27.63,
+   "end": 27.81,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 27.81,
+   "end": 28.475,
+   "text": "virada",
+   "sw": true
+  },
+  {
+   "t": 28.475,
+   "end": 28.635,
+   "text": "podia",
+   "sw": true
+  },
+  {
+   "t": 28.635,
+   "end": 29.339,
+   "text": "complicar",
+   "sw": true
+  },
+  {
+   "t": 29.339,
+   "end": 29.639,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 29.639,
+   "end": 29.959,
+   "text": "ninguém",
+   "sw": true
+  },
+  {
+   "t": 29.959,
+   "end": 30.199,
+   "text": "quis",
+   "sw": true
+  },
+  {
+   "t": 30.199,
+   "end": 30.767,
+   "text": "arriscar",
+   "sw": true
+  },
+  {
+   "t": 30.767,
+   "end": 30.867,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 30.867,
+   "end": 31.327,
+   "text": "Mirassol",
+   "sw": true
+  },
+  {
+   "t": 31.327,
+   "end": 31.667,
+   "text": "começou",
+   "sw": true
+  },
+  {
+   "t": 31.667,
+   "end": 31.827,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 31.827,
+   "end": 32.007,
+   "text": "tocar",
+   "sw": true
+  },
+  {
+   "t": 32.007,
+   "end": 32.187,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 32.187,
+   "end": 32.307,
+   "text": "bola",
+   "sw": true
+  },
+  {
+   "t": 32.307,
+   "end": 32.547,
+   "text": "da",
+   "sw": true
+  },
+  {
+   "t": 32.547,
+   "end": 32.947,
+   "text": "defesa",
+   "sw": true
+  },
+  {
+   "t": 32.947,
+   "end": 33.127,
+   "text": "pro",
+   "sw": true
+  },
+  {
+   "t": 33.127,
+   "end": 33.562,
+   "text": "meio",
+   "sw": true
+  },
+  {
+   "t": 33.562,
+   "end": 33.662,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 33.662,
+   "end": 33.802,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 33.802,
+   "end": 34.122,
+   "text": "Grêmio",
+   "sw": true
+  },
+  {
+   "t": 34.122,
+   "end": 34.322,
+   "text": "nem",
+   "sw": true
+  },
+  {
+   "t": 34.322,
+   "end": 34.502,
+   "text": "foi",
+   "sw": true
+  },
+  {
+   "t": 34.502,
+   "end": 35.088,
+   "text": "buscar",
+   "sw": true
+  },
+  {
+   "t": 35.088,
+   "end": 35.328,
+   "text": "Foram",
+   "sw": true
+  },
+  {
+   "t": 35.328,
+   "end": 35.628,
+   "text": "cerca",
+   "sw": true
+  },
+  {
+   "t": 35.628,
+   "end": 35.928,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 35.928,
+   "end": 36.128,
+   "text": "20",
+   "sw": true
+  },
+  {
+   "t": 36.128,
+   "end": 36.568,
+   "text": "minutos",
+   "sw": true
+  },
+  {
+   "t": 36.568,
+   "end": 37.268,
+   "text": "assim",
+   "sw": true
+  },
+  {
+   "t": 37.268,
+   "end": 37.408,
+   "text": "até",
+   "sw": true
+  },
+  {
+   "t": 37.408,
+   "end": 37.568,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 37.568,
+   "end": 37.788,
+   "text": "apito",
+   "sw": true
+  },
+  {
+   "t": 37.788,
+   "end": 38.252,
+   "text": "final",
+   "sw": true
+  },
+  {
+   "t": 38.252,
+   "end": 38.572,
+   "text": "Os",
+   "sw": true
+  },
+  {
+   "t": 38.572,
+   "end": 38.852,
+   "text": "dois",
+   "sw": true
+  },
+  {
+   "t": 38.852,
+   "end": 39.292,
+   "text": "ficaram",
+   "sw": true
+  },
+  {
+   "t": 39.292,
+   "end": 39.432,
+   "text": "na",
+   "sw": true
+  },
+  {
+   "t": 39.432,
+   "end": 39.692,
+   "text": "Série",
+   "sw": true
+  },
+  {
+   "t": 39.692,
+   "end": 39.965,
+   "text": "A",
+   "sw": true
+  },
+  {
+   "t": 39.965,
+   "end": 40.165,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 40.165,
+   "end": 40.345,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 40.345,
+   "end": 40.505,
+   "text": "cena",
+   "sw": true
+  },
+  {
+   "t": 40.505,
+   "end": 40.985,
+   "text": "rodou",
+   "sw": true
+  },
+  {
+   "t": 40.985,
+   "end": 41.165,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 41.165,
+   "end": 41.725,
+   "text": "mundo",
+   "sw": true
+  },
+  {
+   "t": 41.725,
+   "end": 41.925,
+   "text": "até",
+   "sw": true
+  },
+  {
+   "t": 41.925,
+   "end": 42.125,
+   "text": "na",
+   "sw": true
+  },
+  {
+   "t": 42.125,
+   "end": 42.365,
+   "text": "imprensa",
+   "sw": true
+  },
+  {
+   "t": 42.365,
+   "end": 43.212,
+   "text": "internacional",
+   "sw": true
+  },
+  {
+   "t": 43.212,
+   "end": 43.352,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 43.352,
+   "end": 43.532,
+   "text": "isso",
+   "sw": true
+  },
+  {
+   "t": 43.532,
+   "end": 43.832,
+   "text": "lembra",
+   "sw": true
+  },
+  {
+   "t": 43.832,
+   "end": 43.992,
+   "text": "uma",
+   "sw": true
+  },
+  {
+   "t": 43.992,
+   "end": 44.212,
+   "text": "das",
+   "sw": true
+  },
+  {
+   "t": 44.212,
+   "end": 44.652,
+   "text": "partidas",
+   "sw": true
+  },
+  {
+   "t": 44.652,
+   "end": 45.112,
+   "text": "mais",
+   "sw": true
+  },
+  {
+   "t": 45.112,
+   "end": 45.652,
+   "text": "polêmicas",
+   "sw": true
+  },
+  {
+   "t": 45.652,
+   "end": 45.852,
+   "text": "da",
+   "sw": true
+  },
+  {
+   "t": 45.852,
+   "end": 46.511,
+   "text": "história",
+   "sw": true
+  },
+  {
+   "t": 46.511,
+   "end": 47.031,
+   "text": "Alemanha",
+   "sw": true
+  },
+  {
+   "t": 47.031,
+   "end": 47.171,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 47.171,
+   "end": 47.711,
+   "text": "Áustria",
+   "sw": true
+  },
+  {
+   "t": 47.711,
+   "end": 47.831,
+   "text": "na",
+   "sw": true
+  },
+  {
+   "t": 47.831,
+   "end": 48.091,
+   "text": "Copa",
+   "sw": true
+  },
+  {
+   "t": 48.091,
+   "end": 48.211,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 48.211,
+   "end": 49.023,
+   "text": "82",
+   "sw": true
+  },
+  {
+   "t": 49.023,
+   "end": 49.273,
+   "text": "1",
+   "sw": true
+  },
+  {
+   "t": 49.273,
+   "end": 49.473,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 49.473,
+   "end": 49.753,
+   "text": "0",
+   "sw": true
+  },
+  {
+   "t": 49.753,
+   "end": 49.993,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 49.993,
+   "end": 50.533,
+   "text": "classificava",
+   "sw": true
+  },
+  {
+   "t": 50.533,
+   "end": 50.693,
+   "text": "os",
+   "sw": true
+  },
+  {
+   "t": 50.693,
+   "end": 51.245,
+   "text": "dois",
+   "sw": true
+  },
+  {
+   "t": 51.245,
+   "end": 51.365,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 51.365,
+   "end": 51.465,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 51.465,
+   "end": 51.685,
+   "text": "resto",
+   "sw": true
+  },
+  {
+   "t": 51.685,
+   "end": 51.925,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 51.925,
+   "end": 52.165,
+   "text": "jogo",
+   "sw": true
+  },
+  {
+   "t": 52.165,
+   "end": 52.445,
+   "text": "foi",
+   "sw": true
+  },
+  {
+   "t": 52.445,
+   "end": 52.785,
+   "text": "só",
+   "sw": true
+  },
+  {
+   "t": 52.785,
+   "end": 53.065,
+   "text": "toque",
+   "sw": true
+  },
+  {
+   "t": 53.065,
+   "end": 53.305,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 53.305,
+   "end": 53.72,
+   "text": "bola",
+   "sw": true
+  },
+  {
+   "t": 53.72,
+   "end": 53.9,
+   "text": "Depois",
+   "sw": true
+  },
+  {
+   "t": 53.9,
+   "end": 54.62,
+   "text": "daquilo",
+   "sw": true
+  },
+  {
+   "t": 54.62,
+   "end": 54.78,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 54.78,
+   "end": 54.96,
+   "text": "FIFA",
+   "sw": true
+  },
+  {
+   "t": 54.96,
+   "end": 55.26,
+   "text": "passou",
+   "sw": true
+  },
+  {
+   "t": 55.26,
+   "end": 55.36,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 55.36,
+   "end": 55.7,
+   "text": "marcar",
+   "sw": true
+  },
+  {
+   "t": 55.7,
+   "end": 55.9,
+   "text": "os",
+   "sw": true
+  },
+  {
+   "t": 55.9,
+   "end": 56.1,
+   "text": "jogos",
+   "sw": true
+  },
+  {
+   "t": 56.1,
+   "end": 56.3,
+   "text": "da",
+   "sw": true
+  },
+  {
+   "t": 56.3,
+   "end": 56.58,
+   "text": "última",
+   "sw": true
+  },
+  {
+   "t": 56.58,
+   "end": 57.04,
+   "text": "rodada",
+   "sw": true
+  },
+  {
+   "t": 57.04,
+   "end": 57.3,
+   "text": "no",
+   "sw": true
+  },
+  {
+   "t": 57.3,
+   "end": 57.62,
+   "text": "mesmo",
+   "sw": true
+  },
+  {
+   "t": 57.62,
+   "end": 58.109,
+   "text": "horário",
+   "sw": true
+  },
+  {
+   "t": 58.109,
+   "end": 58.269,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 58.269,
+   "end": 58.611,
+   "text": "aí",
+   "sw": true
+  },
+  {
+   "t": 58.611,
+   "end": 58.711,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 58.711,
+   "end": 58.811,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 58.811,
+   "end": 59.231,
+   "text": "aconteceu",
+   "sw": true
+  },
+  {
+   "t": 59.231,
+   "end": 59.391,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 59.391,
+   "end": 59.771,
+   "text": "Porto",
+   "sw": true
+  },
+  {
+   "t": 59.771,
+   "end": 60.031,
+   "text": "Alegre",
+   "sw": true
+  },
+  {
+   "t": 60.031,
+   "end": 60.231,
+   "text": "foi",
+   "sw": true
+  },
+  {
+   "t": 60.231,
+   "end": 61.111,
+   "text": "inteligência",
+   "sw": true
+  },
+  {
+   "t": 61.111,
+   "end": 61.431,
+   "text": "ou",
+   "sw": true
+  },
+  {
+   "t": 61.431,
+   "end": 61.711,
+   "text": "uma",
+   "sw": true
+  },
+  {
+   "t": 61.711,
+   "end": 62.191,
+   "text": "vergonha",
+   "sw": true
+  },
+  {
+   "t": 62.191,
+   "end": 62.311,
+   "text": "pro",
+   "sw": true
+  },
+  {
+   "t": 62.311,
+   "end": 63.101,
+   "text": "futebol?",
+   "sw": true
+  }
+ ],
+ "duration": 63.35,
+ "faces": {
+  "media/gustavo_martins.jpg": [
+   [
+    1220,
+    920,
+    560,
+    640
+   ]
+  ]
+ }
+}

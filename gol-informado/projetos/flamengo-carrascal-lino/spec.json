@@ -1,0 +1,954 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColor": "vermelho",
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "alias",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 6.55,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_flamengo.png",
+    "imgW": 480,
+    "y": 760,
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 5.337,
+     "text": "QUEM SAI?",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1180
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/lino_branca.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.5
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 3.009,
+   "bg": {
+    "type": "photo",
+    "src": "media/carrascal_sorrindo.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "dur": 4.101,
+   "bg": {
+    "type": "photo",
+    "src": "media/jose_boto.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.73
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 1.337,
+   "bg": {
+    "type": "clip",
+    "src": "media/lino_lances.mp4",
+    "start": 42.763,
+    "crop": [
+     576,
+     376,
+     0,
+     324
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.505,
+     "text": "A CONTA CHEGOU",
+     "font": "black",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 5.333,
+   "bg": {
+    "type": "photo",
+    "src": "media/carrascal_comemorando.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.721,
+     "text": "CARRASCAL",
+     "color": "vermelho"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.577,
+   "bg": {
+    "type": "panel"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.037,
+     "text": "€12–15 MILHÕES",
+     "sub": "VALOR DO CARRASCAL · UOL"
+    }
+   ]
+  },
+  {
+   "dur": 2.686,
+   "bg": {
+    "type": "photo",
+    "src": "media/lino_maos_olhos.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.2,
+     "text": "EUROPA"
+    }
+   ]
+  },
+  {
+   "dur": 6.606,
+   "bg": {
+    "type": "photo",
+    "src": "media/leonardo_jardim.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 3.983
+    }
+   ]
+  },
+  {
+   "dur": 4.309,
+   "bg": {
+    "type": "photo",
+    "src": "media/lino_telefone.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.948,
+     "text": "LINO OU CARRASCAL?",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1380
+    }
+   ],
+   "trans": "amarelo"
+  }
+ ],
+ "captions": [
+  {
+   "t": 0.0,
+   "end": 0.26,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 0.26,
+   "end": 0.62,
+   "text": "Flamengo",
+   "sw": true
+  },
+  {
+   "t": 0.62,
+   "end": 0.84,
+   "text": "vai",
+   "sw": true
+  },
+  {
+   "t": 0.84,
+   "end": 1.54,
+   "text": "precisar",
+   "sw": true
+  },
+  {
+   "t": 1.54,
+   "end": 1.76,
+   "text": "vender",
+   "sw": true
+  },
+  {
+   "t": 1.76,
+   "end": 2.08,
+   "text": "alguém",
+   "sw": true
+  },
+  {
+   "t": 2.08,
+   "end": 2.34,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 2.34,
+   "end": 3.477,
+   "text": "2027",
+   "sw": true
+  },
+  {
+   "t": 3.477,
+   "end": 3.577,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 3.577,
+   "end": 3.757,
+   "text": "pra",
+   "sw": true
+  },
+  {
+   "t": 3.757,
+   "end": 4.097,
+   "text": "salvar",
+   "sw": true
+  },
+  {
+   "t": 4.097,
+   "end": 4.317,
+   "text": "um",
+   "sw": true
+  },
+  {
+   "t": 4.317,
+   "end": 4.437,
+   "text": "dos",
+   "sw": true
+  },
+  {
+   "t": 4.437,
+   "end": 4.657,
+   "text": "seus",
+   "sw": true
+  },
+  {
+   "t": 4.657,
+   "end": 5.317,
+   "text": "craques",
+   "sw": true
+  },
+  {
+   "t": 5.317,
+   "end": 5.457,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 5.457,
+   "end": 5.797,
+   "text": "escolhido",
+   "sw": true
+  },
+  {
+   "t": 5.797,
+   "end": 5.997,
+   "text": "pode",
+   "sw": true
+  },
+  {
+   "t": 5.997,
+   "end": 6.217,
+   "text": "ser",
+   "sw": true
+  },
+  {
+   "t": 6.217,
+   "end": 6.61,
+   "text": "outro",
+   "sw": true
+  },
+  {
+   "t": 6.61,
+   "end": 6.75,
+   "text": "Na",
+   "sw": true
+  },
+  {
+   "t": 6.75,
+   "end": 7.05,
+   "text": "última",
+   "sw": true
+  },
+  {
+   "t": 7.05,
+   "end": 7.79,
+   "text": "janela",
+   "sw": true
+  },
+  {
+   "t": 7.79,
+   "end": 8.05,
+   "text": "chegaram",
+   "sw": true
+  },
+  {
+   "t": 8.05,
+   "end": 8.59,
+   "text": "propostas",
+   "sw": true
+  },
+  {
+   "t": 8.59,
+   "end": 8.83,
+   "text": "pelo",
+   "sw": true
+  },
+  {
+   "t": 8.83,
+   "end": 9.33,
+   "text": "Samuel",
+   "sw": true
+  },
+  {
+   "t": 9.33,
+   "end": 9.61,
+   "text": "Lino",
+   "sw": true
+  },
+  {
+   "t": 9.61,
+   "end": 9.83,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 9.83,
+   "end": 10.05,
+   "text": "pelo",
+   "sw": true
+  },
+  {
+   "t": 10.05,
+   "end": 10.621,
+   "text": "Carrascal",
+   "sw": true
+  },
+  {
+   "t": 10.621,
+   "end": 10.761,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 10.761,
+   "end": 10.921,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 10.921,
+   "end": 11.321,
+   "text": "Flamengo",
+   "sw": true
+  },
+  {
+   "t": 11.321,
+   "end": 11.901,
+   "text": "recusou",
+   "sw": true
+  },
+  {
+   "t": 11.901,
+   "end": 12.161,
+   "text": "as",
+   "sw": true
+  },
+  {
+   "t": 12.161,
+   "end": 12.709,
+   "text": "duas",
+   "sw": true
+  },
+  {
+   "t": 12.709,
+   "end": 13.029,
+   "text": "Segundo",
+   "sw": true
+  },
+  {
+   "t": 13.029,
+   "end": 13.189,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 13.189,
+   "end": 13.509,
+   "text": "diretor",
+   "sw": true
+  },
+  {
+   "t": 13.509,
+   "end": 13.849,
+   "text": "José",
+   "sw": true
+  },
+  {
+   "t": 13.849,
+   "end": 14.441,
+   "text": "Boto",
+   "sw": true
+  },
+  {
+   "t": 14.441,
+   "end": 14.581,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 14.581,
+   "end": 15.241,
+   "text": "prioridade",
+   "sw": true
+  },
+  {
+   "t": 15.241,
+   "end": 15.401,
+   "text": "era",
+   "sw": true
+  },
+  {
+   "t": 15.401,
+   "end": 15.841,
+   "text": "brigar",
+   "sw": true
+  },
+  {
+   "t": 15.841,
+   "end": 16.101,
+   "text": "por",
+   "sw": true
+  },
+  {
+   "t": 16.101,
+   "end": 16.705,
+   "text": "títulos",
+   "sw": true
+  },
+  {
+   "t": 16.705,
+   "end": 16.905,
+   "text": "mas",
+   "sw": true
+  },
+  {
+   "t": 16.905,
+   "end": 17.305,
+   "text": "agora",
+   "sw": true
+  },
+  {
+   "t": 17.305,
+   "end": 17.445,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 17.445,
+   "end": 17.605,
+   "text": "conta",
+   "sw": true
+  },
+  {
+   "t": 17.605,
+   "end": 18.016,
+   "text": "chegou",
+   "sw": true
+  },
+  {
+   "t": 18.016,
+   "end": 18.196,
+   "text": "Pra",
+   "sw": true
+  },
+  {
+   "t": 18.196,
+   "end": 18.556,
+   "text": "fechar",
+   "sw": true
+  },
+  {
+   "t": 18.556,
+   "end": 18.776,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 18.776,
+   "end": 18.976,
+   "text": "caixa",
+   "sw": true
+  },
+  {
+   "t": 18.976,
+   "end": 19.216,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 19.216,
+   "end": 20.196,
+   "text": "2027",
+   "sw": true
+  },
+  {
+   "t": 20.196,
+   "end": 20.556,
+   "text": "sem",
+   "sw": true
+  },
+  {
+   "t": 20.556,
+   "end": 20.876,
+   "text": "vender",
+   "sw": true
+  },
+  {
+   "t": 20.876,
+   "end": 21.056,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 21.056,
+   "end": 21.458,
+   "text": "Lino",
+   "sw": true
+  },
+  {
+   "t": 21.458,
+   "end": 21.598,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 21.598,
+   "end": 21.758,
+   "text": "nome",
+   "sw": true
+  },
+  {
+   "t": 21.758,
+   "end": 21.978,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 21.978,
+   "end": 22.398,
+   "text": "aparece",
+   "sw": true
+  },
+  {
+   "t": 22.398,
+   "end": 22.618,
+   "text": "é",
+   "sw": true
+  },
+  {
+   "t": 22.618,
+   "end": 22.818,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 22.818,
+   "end": 23.33,
+   "text": "Carrascal",
+   "sw": true
+  },
+  {
+   "t": 23.33,
+   "end": 23.867,
+   "text": "Segundo",
+   "sw": true
+  },
+  {
+   "t": 23.867,
+   "end": 24.067,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 24.067,
+   "end": 24.507,
+   "text": "UOL",
+   "sw": true
+  },
+  {
+   "t": 24.507,
+   "end": 24.687,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 24.687,
+   "end": 25.087,
+   "text": "colombiano",
+   "sw": true
+  },
+  {
+   "t": 25.087,
+   "end": 25.347,
+   "text": "vale",
+   "sw": true
+  },
+  {
+   "t": 25.347,
+   "end": 25.727,
+   "text": "entre",
+   "sw": true
+  },
+  {
+   "t": 25.727,
+   "end": 26.207,
+   "text": "12",
+   "sw": true
+  },
+  {
+   "t": 26.207,
+   "end": 26.407,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 26.407,
+   "end": 26.787,
+   "text": "$15$",
+   "sw": true
+  },
+  {
+   "t": 26.787,
+   "end": 27.227,
+   "text": "$milhões$",
+   "sw": true
+  },
+  {
+   "t": 27.227,
+   "end": 27.527,
+   "text": "$de$",
+   "sw": true
+  },
+  {
+   "t": 27.527,
+   "end": 28.027,
+   "text": "$euros$",
+   "sw": true
+  },
+  {
+   "t": 28.027,
+   "end": 28.187,
+   "text": "Já",
+   "sw": true
+  },
+  {
+   "t": 28.187,
+   "end": 28.407,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 28.407,
+   "end": 28.607,
+   "text": "Lino",
+   "sw": true
+  },
+  {
+   "t": 28.607,
+   "end": 28.767,
+   "text": "é",
+   "sw": true
+  },
+  {
+   "t": 28.767,
+   "end": 28.887,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 28.887,
+   "end": 29.087,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 29.087,
+   "end": 29.367,
+   "text": "mais",
+   "sw": true
+  },
+  {
+   "t": 29.367,
+   "end": 29.587,
+   "text": "chama",
+   "sw": true
+  },
+  {
+   "t": 29.587,
+   "end": 29.667,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 29.667,
+   "end": 29.987,
+   "text": "atenção",
+   "sw": true
+  },
+  {
+   "t": 29.987,
+   "end": 30.187,
+   "text": "na",
+   "sw": true
+  },
+  {
+   "t": 30.187,
+   "end": 30.673,
+   "text": "Europa",
+   "sw": true
+  },
+  {
+   "t": 30.673,
+   "end": 30.793,
+   "text": "só",
+   "sw": true
+  },
+  {
+   "t": 30.793,
+   "end": 31.053,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 31.053,
+   "end": 31.253,
+   "text": "nada",
+   "sw": true
+  },
+  {
+   "t": 31.253,
+   "end": 31.473,
+   "text": "tá",
+   "sw": true
+  },
+  {
+   "t": 31.473,
+   "end": 32.276,
+   "text": "decidido",
+   "sw": true
+  },
+  {
+   "t": 32.276,
+   "end": 32.716,
+   "text": "Antes",
+   "sw": true
+  },
+  {
+   "t": 32.716,
+   "end": 32.836,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 32.836,
+   "end": 33.136,
+   "text": "Flamengo",
+   "sw": true
+  },
+  {
+   "t": 33.136,
+   "end": 33.456,
+   "text": "ainda",
+   "sw": true
+  },
+  {
+   "t": 33.456,
+   "end": 33.776,
+   "text": "precisa",
+   "sw": true
+  },
+  {
+   "t": 33.776,
+   "end": 34.376,
+   "text": "definir",
+   "sw": true
+  },
+  {
+   "t": 34.376,
+   "end": 34.496,
+   "text": "se",
+   "sw": true
+  },
+  {
+   "t": 34.496,
+   "end": 34.696,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 34.696,
+   "end": 34.976,
+   "text": "Leonardo",
+   "sw": true
+  },
+  {
+   "t": 34.976,
+   "end": 35.516,
+   "text": "Jardim",
+   "sw": true
+  },
+  {
+   "t": 35.516,
+   "end": 35.816,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 35.816,
+   "end": 35.936,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 35.936,
+   "end": 36.216,
+   "text": "próprio",
+   "sw": true
+  },
+  {
+   "t": 36.216,
+   "end": 36.616,
+   "text": "Boto",
+   "sw": true
+  },
+  {
+   "t": 36.616,
+   "end": 37.279,
+   "text": "continuam",
+   "sw": true
+  },
+  {
+   "t": 37.279,
+   "end": 37.439,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 37.439,
+   "end": 37.698,
+   "text": "aí",
+   "sw": true
+  },
+  {
+   "t": 37.698,
+   "end": 37.838,
+   "text": "se",
+   "sw": true
+  },
+  {
+   "t": 37.838,
+   "end": 37.978,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 37.978,
+   "end": 38.238,
+   "text": "Flamengo",
+   "sw": true
+  },
+  {
+   "t": 38.238,
+   "end": 38.458,
+   "text": "tiver",
+   "sw": true
+  },
+  {
+   "t": 38.458,
+   "end": 38.638,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 38.638,
+   "end": 38.878,
+   "text": "vender",
+   "sw": true
+  },
+  {
+   "t": 38.878,
+   "end": 39.21,
+   "text": "um",
+   "sw": true
+  },
+  {
+   "t": 39.21,
+   "end": 39.39,
+   "text": "quem",
+   "sw": true
+  },
+  {
+   "t": 39.39,
+   "end": 39.83,
+   "text": "deveria",
+   "sw": true
+  },
+  {
+   "t": 39.83,
+   "end": 40.287,
+   "text": "sair?",
+   "sw": true
+  },
+  {
+   "t": 40.287,
+   "end": 40.687,
+   "text": "Lino",
+   "sw": true
+  },
+  {
+   "t": 40.687,
+   "end": 40.927,
+   "text": "ou",
+   "sw": true
+  },
+  {
+   "t": 40.927,
+   "end": 41.858000000000004,
+   "text": "Carrascal?",
+   "sw": true
+  }
+ ],
+ "duration": 42.11
+}

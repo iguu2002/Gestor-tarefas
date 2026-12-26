@@ -1,0 +1,332 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "azul"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "where_the_trap_is",
+ "noCaptions": true,
+ "duration": 67.2,
+ "scenes": [
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/mbappe_clips.mp4",
+    "start": 0.0,
+    "kb": "out"
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/arteta.mp4",
+    "start": 20.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe_bracos.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/mbappe_clips.mp4",
+    "start": 19.0
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "t": 0.0,
+     "src": "media/escudo_arsenal.png",
+     "hold": 0.8
+    },
+    {
+     "type": "sticker",
+     "t": 0.5,
+     "src": "media/escudo_real.png",
+     "hold": 1.2
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/mbappe_clips.mp4",
+    "start": 22.5
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe_banco.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.9,
+     "text": "Perna esquerda",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/mourinho.mp4",
+    "start": 12.0,
+    "delogo": [
+     600,
+     165,
+     72,
+     90
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/tchouameni_expulso.mp4",
+    "start": 4.8
+   },
+   "fx": [],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 1.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/mbappe_clips.mp4",
+    "start": 12.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/mbappe_clips.mp4",
+    "start": 5.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.3,
+     "items": [
+      {
+       "v": "20",
+       "l": "Minutos em campo",
+       "hi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/mbappe_clips.mp4",
+    "start": 2.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "board",
+    "tag": "LALIGA · 16ª RODADA",
+    "home": {
+     "name": "ATHLETIC",
+     "src": "media/escudo_athletic.png",
+     "score": 1
+    },
+    "away": {
+     "name": "REAL MADRID",
+     "src": "media/escudo_real.png",
+     "score": 1
+    }
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/mbappe_clips.mp4",
+    "start": 7.6
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.3,
+     "items": [
+      {
+       "v": "8",
+       "l": "Pontos atrás do Barça",
+       "hi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/mourinho.mp4",
+    "start": 15.0,
+    "delogo": [
+     600,
+     165,
+     72,
+     90
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.0,
+     "text": "Água fria",
+     "color": "azul"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe_sentado.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.5,
+     "text": "Sem garantia",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/mbappe_clips.mp4",
+    "start": 17.4,
+    "speed": 0.8
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/mbappe_clips.mp4",
+    "start": 10.0,
+    "speed": 0.87
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/arteta.mp4",
+    "start": 0.0
+   },
+   "fx": [],
+   "trans": "laranja"
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe_gesto.jpg",
+    "kb": "out"
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/vinicius.jpg",
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/arteta.mp4",
+    "start": 11.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.0,
+     "items": [
+      {
+       "v": "5",
+       "l": "Vitórias"
+      },
+      {
+       "v": "15",
+       "l": "Pontos",
+       "hi": true
+      }
+     ],
+     "sub": "Real na Champions"
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe_maos_rosto.jpg",
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/mbappe_clips.mp4",
+    "start": 13.7
+   },
+   "fx": [],
+   "trans": "azul"
+  }
+ ]
+}

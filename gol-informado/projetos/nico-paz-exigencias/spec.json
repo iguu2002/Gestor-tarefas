@@ -1,0 +1,583 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "scenes": [
+  {
+   "dur": 5.402,
+   "bg": {
+    "type": "photo",
+    "src": "media/nico_paz_como_frente.jpg"
+   },
+   "fx": [
+    {
+     "type": "pixelate",
+     "until": 1.38
+    },
+    {
+     "type": "circle",
+     "t": 1.4
+    },
+    {
+     "type": "title",
+     "t": 3.962,
+     "text": "2 EXIGÊNCIAS"
+    }
+   ]
+  },
+  {
+   "dur": 1.949,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_real.png",
+    "imgW": 520,
+    "y": 720
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.833,
+   "bg": {
+    "type": "photo",
+    "src": "media/nico_paz_real_ajoelhado.jpg",
+    "box": [
+     1051,
+     866,
+     93,
+     93
+    ],
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.45,
+     "target": "box",
+     "hold": 1.2
+    }
+   ]
+  },
+  {
+   "dur": 9.41,
+   "bg": {
+    "type": "clip",
+    "src": "media/nico_paz_lances.mp4",
+    "start": 49.99
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 5.694,
+     "text": "€80 MILHÕES",
+     "sub": "RECOMPRA DO REAL"
+    }
+   ]
+  },
+  {
+   "dur": 8.018,
+   "bg": {
+    "type": "split",
+    "left": {
+     "src": "media/nico_paz_como_frente.jpg"
+    },
+    "right": {
+     "src": "media/yamal_barcelona.jpg",
+     "t": 6.914,
+     "placeholder": "?"
+    }
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 6.927,
+     "target": "right"
+    }
+   ]
+  },
+  {
+   "dur": 2.881,
+   "bg": {
+    "type": "panel"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0,
+     "text": "2 CONDIÇÕES",
+     "y": 640
+    },
+    {
+     "type": "title",
+     "t": 1.769,
+     "text": "CONDIÇÃO 1",
+     "y": 640
+    }
+   ]
+  },
+  {
+   "dur": 4.347,
+   "bg": {
+    "type": "clip",
+    "src": "media/nico_paz_lances.mp4",
+    "start": 29.653
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.524,
+   "bg": {
+    "type": "photo",
+    "src": "media/nico_paz_como_maos.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.88,
+     "text": "CONDIÇÃO 2"
+    },
+    {
+     "type": "title",
+     "t": 3.264,
+     "text": "TITULAR"
+    }
+   ]
+  },
+  {
+   "dur": 2.546,
+   "bg": {
+    "type": "split",
+    "left": {
+     "src": "media/bellingham_real.jpg"
+    },
+    "right": {
+     "src": "media/arda_guler_real.jpg",
+     "t": 1.985
+    }
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.185,
+     "target": "left",
+     "hold": 1.2
+    },
+    {
+     "type": "circle",
+     "t": 2.045,
+     "target": "right",
+     "hold": 0.9
+    }
+   ]
+  },
+  {
+   "dur": 4.381,
+   "bg": {
+    "type": "photo",
+    "src": "media/nico_paz_real_ajoelhado.jpg",
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "t": 1.379,
+     "src": "media/escudo_real.png",
+     "hold": 3.0
+    }
+   ]
+  },
+  {
+   "dur": 3.978,
+   "bg": {
+    "type": "clip",
+    "src": "media/nico_paz_lances.mp4",
+    "start": 24.38,
+    "speed": 0.7
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.256,
+   "bg": {
+    "type": "photo",
+    "src": "media/nico_paz_como_frente.jpg",
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.118,
+     "text": "TITULAR?"
+    }
+   ]
+  }
+ ],
+ "faces": {
+  "media/nico_paz_como_maos.jpg": [
+   [
+    320,
+    280,
+    380,
+    420
+   ]
+  ]
+ },
+ "captions": [
+  {
+   "t": 0.0,
+   "end": 0.86,
+   "text": "O Real Madrid"
+  },
+  {
+   "t": 0.86,
+   "end": 1.86,
+   "text": "quer o *Nico Paz*"
+  },
+  {
+   "t": 1.86,
+   "end": 2.44,
+   "text": "de volta"
+  },
+  {
+   "t": 2.562,
+   "end": 3.382,
+   "text": "mas o argentino"
+  },
+  {
+   "t": 3.382,
+   "end": 4.442,
+   "text": "teria feito duas"
+  },
+  {
+   "t": 4.442,
+   "end": 5.182,
+   "text": "*exigências*"
+  },
+  {
+   "t": 5.442,
+   "end": 6.162,
+   "text": "e uma delas"
+  },
+  {
+   "t": 6.162,
+   "end": 6.942,
+   "text": "pode *atrapalhar*"
+  },
+  {
+   "t": 6.942,
+   "end": 7.351,
+   "text": "tudo"
+  },
+  {
+   "t": 7.426,
+   "end": 8.186,
+   "text": "Ele foi formado"
+  },
+  {
+   "t": 8.186,
+   "end": 8.866,
+   "text": "na base do"
+  },
+  {
+   "t": 8.866,
+   "end": 9.066,
+   "text": "Real"
+  },
+  {
+   "t": 9.204,
+   "end": 9.844,
+   "text": "e hoje é"
+  },
+  {
+   "t": 9.844,
+   "end": 10.484,
+   "text": "um dos meias"
+  },
+  {
+   "t": 10.484,
+   "end": 11.604,
+   "text": "mais decisivos da"
+  },
+  {
+   "t": 11.604,
+   "end": 12.084,
+   "text": "temporada"
+  },
+  {
+   "t": 12.284,
+   "end": 13.064,
+   "text": "jogando pelo Como"
+  },
+  {
+   "t": 13.178,
+   "end": 13.798,
+   "text": "Tanto que o"
+  },
+  {
+   "t": 13.798,
+   "end": 14.318,
+   "text": "Real tem uma"
+  },
+  {
+   "t": 14.318,
+   "end": 14.878,
+   "text": "recompra de"
+  },
+  {
+   "t": 14.878,
+   "end": 16.118,
+   "text": "*80 milhões* de"
+  },
+  {
+   "t": 16.118,
+   "end": 16.418,
+   "text": "euros"
+  },
+  {
+   "t": 16.618,
+   "end": 17.138,
+   "text": "e a imprensa"
+  },
+  {
+   "t": 17.138,
+   "end": 18.078,
+   "text": "espanhola diz que"
+  },
+  {
+   "t": 18.078,
+   "end": 18.558,
+   "text": "vai usar"
+  },
+  {
+   "t": 18.656,
+   "end": 19.216,
+   "text": "Antes das"
+  },
+  {
+   "t": 19.216,
+   "end": 19.856,
+   "text": "*exigências*"
+  },
+  {
+   "t": 20.116,
+   "end": 20.816,
+   "text": "perguntaram com"
+  },
+  {
+   "t": 20.816,
+   "end": 21.516,
+   "text": "quem ele sonha"
+  },
+  {
+   "t": 21.516,
+   "end": 22.176,
+   "text": "jogar junto"
+  },
+  {
+   "t": 22.345,
+   "end": 23.065,
+   "text": "Dava para esperar"
+  },
+  {
+   "t": 23.065,
+   "end": 23.545,
+   "text": "um nome do"
+  },
+  {
+   "t": 23.545,
+   "end": 23.785,
+   "text": "Real"
+  },
+  {
+   "t": 23.908,
+   "end": 24.708,
+   "text": "mas a resposta"
+  },
+  {
+   "t": 24.708,
+   "end": 25.508,
+   "text": "teria sido"
+  },
+  {
+   "t": 25.508,
+   "end": 26.559,
+   "text": "*Lamine Yamal*"
+  },
+  {
+   "t": 26.612,
+   "end": 27.072,
+   "text": "Agora"
+  },
+  {
+   "t": 27.352,
+   "end": 28.112,
+   "text": "as condições"
+  },
+  {
+   "t": 28.381,
+   "end": 28.921,
+   "text": "A primeira é"
+  },
+  {
+   "t": 28.921,
+   "end": 29.281,
+   "text": "simples"
+  },
+  {
+   "t": 29.563,
+   "end": 30.423,
+   "text": "o próximo clube"
+  },
+  {
+   "t": 30.423,
+   "end": 31.463,
+   "text": "precisa jogar a"
+  },
+  {
+   "t": 31.463,
+   "end": 31.883,
+   "text": "*Champions*"
+  },
+  {
+   "t": 32.159,
+   "end": 32.879,
+   "text": "Essa o Real"
+  },
+  {
+   "t": 32.879,
+   "end": 33.782,
+   "text": "tira de letra"
+  },
+  {
+   "t": 33.9,
+   "end": 34.58,
+   "text": "O problema é"
+  },
+  {
+   "t": 34.58,
+   "end": 35.04,
+   "text": "a segunda"
+  },
+  {
+   "t": 35.184,
+   "end": 35.944,
+   "text": "ele só iria"
+  },
+  {
+   "t": 35.944,
+   "end": 36.524,
+   "text": "para um time"
+  },
+  {
+   "t": 36.524,
+   "end": 37.104,
+   "text": "onde fosse"
+  },
+  {
+   "t": 37.104,
+   "end": 38.364,
+   "text": "*titular garantido*"
+  },
+  {
+   "t": 38.449,
+   "end": 38.929,
+   "text": "E no meio"
+  },
+  {
+   "t": 38.929,
+   "end": 39.549,
+   "text": "do Real tem"
+  },
+  {
+   "t": 39.549,
+   "end": 40.349,
+   "text": "*Bellingham* e"
+  },
+  {
+   "t": 40.349,
+   "end": 40.869,
+   "text": "*Arda Güler*"
+  },
+  {
+   "t": 41.01,
+   "end": 41.478,
+   "text": "Ou seja"
+  },
+  {
+   "t": 41.549,
+   "end": 42.289,
+   "text": "para voltar para"
+  },
+  {
+   "t": 42.289,
+   "end": 42.709,
+   "text": "casa"
+  },
+  {
+   "t": 42.909,
+   "end": 43.569,
+   "text": "o *Nico Paz* teria"
+  },
+  {
+   "t": 43.569,
+   "end": 44.369,
+   "text": "que tirar um"
+  },
+  {
+   "t": 44.369,
+   "end": 45.009,
+   "text": "dos dois do"
+  },
+  {
+   "t": 45.009,
+   "end": 45.229,
+   "text": "time"
+  },
+  {
+   "t": 45.309,
+   "end": 45.929,
+   "text": "Por enquanto"
+  },
+  {
+   "t": 46.309,
+   "end": 46.629,
+   "text": "segundo o"
+  },
+  {
+   "t": 46.629,
+   "end": 47.409,
+   "text": "*Fabrizio Romano*"
+  },
+  {
+   "t": 47.669,
+   "end": 48.369,
+   "text": "ele termina a"
+  },
+  {
+   "t": 48.369,
+   "end": 49.249,
+   "text": "temporada no Como"
+  },
+  {
+   "t": 49.333,
+   "end": 49.813,
+   "text": "E fica a"
+  },
+  {
+   "t": 49.813,
+   "end": 50.153,
+   "text": "pergunta"
+  },
+  {
+   "t": 50.331,
+   "end": 50.851,
+   "text": "no Real"
+  },
+  {
+   "t": 50.967,
+   "end": 51.787,
+   "text": "ele seria *titular?*"
+  }
+ ],
+ "duration": 52.39
+}

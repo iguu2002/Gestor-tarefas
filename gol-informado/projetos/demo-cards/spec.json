@@ -1,0 +1,85 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "watermark": "GOL INFORMADO",
+ "noCaptions": true,
+ "noOutro": true,
+ "scenes": [
+  {
+   "dur": 2.0,
+   "noIntro": true,
+   "noPunch": true,
+   "bg": {
+    "type": "photo",
+    "src": "media/guler_joinha.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.1,
+     "items": [
+      {
+       "v": "5",
+       "l": "Gols"
+      },
+      {
+       "v": "10",
+       "l": "Assistências",
+       "hi": true
+      }
+     ],
+     "sub": "em 18 jogos",
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "t": 0.1,
+     "text": "Do nada",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "noPunch": true,
+   "bg": {
+    "type": "photo",
+    "src": "media/bellingham_comemorando.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.1,
+     "text": "€80 milhões",
+     "sub": "recompra do Real",
+     "y": 1200
+    },
+    {
+     "type": "title",
+     "t": 0.1,
+     "text": "Estratégia",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "noPunch": true,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_grito.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.1,
+     "text": "Ganhou",
+     "color": "verde"
+    }
+   ]
+  }
+ ]
+}

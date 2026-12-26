@@ -1,0 +1,634 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "awkward",
+ "flashSfxVol": 1.0,
+ "scenes": [
+  {
+   "dur": 8.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/jandrei.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "9 JOGADORES FORA",
+     "t": 0.3,
+     "y": 1050,
+     "x": 90,
+     "rot": -5,
+     "size": 70,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "tag",
+     "text": "NÃO FICAM PRA 2027",
+     "t": 1.2,
+     "y": 1150,
+     "x": 170,
+     "rot": 4,
+     "size": 62
+    },
+    {
+     "type": "tag",
+     "text": "TEM ATÉ CAMPEÃO DA COPA DO BRASIL",
+     "t": 4.8,
+     "y": 1250,
+     "x": 60,
+     "rot": -3,
+     "size": 50,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 11.6,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_spfc.png",
+     "t": 0,
+     "x": 540,
+     "h": 600,
+     "yb": 1350,
+     "until": 2.0
+    },
+    {
+     "type": "bigtext",
+     "text": "DINHEIRO",
+     "t": 2.2,
+     "y": 300,
+     "size": 260,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "number",
+     "text": "R$ 1 bi",
+     "sub": "de dívida",
+     "cash": true,
+     "scale": 1.7,
+     "t": 4.4,
+     "y": 700,
+     "until": 6.6
+    },
+    {
+     "type": "number",
+     "text": "R$ 18 mi",
+     "sub": "por mês em salário",
+     "cash": true,
+     "scale": 1.7,
+     "t": 6.7,
+     "y": 700,
+     "until": 11.6
+    },
+    {
+     "type": "tag",
+     "text": "ORDEM: CORTAR",
+     "t": 9.3,
+     "y": 1150,
+     "x": 210,
+     "rot": -5,
+     "size": 80,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "A LISTA",
+     "t": 0,
+     "y": 500,
+     "size": 300,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "tag",
+     "text": "NO GOL: 3 DE UMA VEZ",
+     "t": 1.2,
+     "y": 1000,
+     "x": 110,
+     "rot": -5,
+     "size": 66
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "1/9",
+     "t": 0,
+     "y": 330,
+     "size": 420,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "tag",
+     "text": "JANDREI • GOLEIRO",
+     "t": 0.1,
+     "y": 560,
+     "x": 90,
+     "rot": -5,
+     "size": 70
+    },
+    {
+     "type": "tag",
+     "text": "CAMPEÃO DA COPA DO BRASIL 2023",
+     "t": 0.8,
+     "y": 800,
+     "x": 70,
+     "rot": 3,
+     "size": 54,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "FICA DE VEZ NO JUVENTUDE",
+     "t": 3.0,
+     "y": 1050,
+     "x": 120,
+     "rot": -4,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "2/9",
+     "t": 0,
+     "y": 330,
+     "size": 420,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_young.png",
+     "t": 0,
+     "x": 540,
+     "h": 1300,
+     "yb": 1900
+    },
+    {
+     "type": "tag",
+     "text": "YOUNG • GOLEIRO",
+     "t": 0.2,
+     "y": 250,
+     "x": 90,
+     "rot": -5,
+     "size": 62
+    },
+    {
+     "type": "tag",
+     "text": "TREINAVA SEPARADO",
+     "t": 2.4,
+     "y": 1150,
+     "x": 160,
+     "rot": 4,
+     "size": 58,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/preis.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Felipe Preis",
+     "t": 0.0,
+     "color": "amarelo"
+    },
+    {
+     "type": "tag",
+     "text": "3/9",
+     "t": 0.0,
+     "y": 1290,
+     "x": 780,
+     "rot": 6,
+     "size": 80,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "4/9",
+     "t": 0,
+     "y": 330,
+     "size": 420,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_toloi.png",
+     "t": 0,
+     "x": 540,
+     "h": 1300,
+     "yb": 1900
+    },
+    {
+     "type": "tag",
+     "text": "RAFAEL TOLÓI • ZAGUEIRO",
+     "t": 0.3,
+     "y": 250,
+     "x": 90,
+     "rot": -5,
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "36 ANOS",
+     "t": 1.4,
+     "y": 1150,
+     "x": 320,
+     "rot": 4,
+     "size": 72,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/belem.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Matheus Belém",
+     "t": 0.1,
+     "color": "amarelo"
+    },
+    {
+     "type": "tag",
+     "text": "5/9",
+     "t": 0.1,
+     "y": 1290,
+     "x": 780,
+     "rot": 6,
+     "size": 80,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "tag",
+     "text": "ACERTOU COM O NORTH-MG",
+     "t": 2.0,
+     "y": 1150,
+     "x": 90,
+     "rot": -5,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "6/9",
+     "t": 0,
+     "y": 330,
+     "size": 420,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_lanza.png",
+     "t": 0,
+     "x": 540,
+     "h": 1300,
+     "yb": 1900
+    },
+    {
+     "type": "tag",
+     "text": "PATRYCK LANZA • LATERAL",
+     "t": 0.3,
+     "y": 250,
+     "x": 90,
+     "rot": -5,
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "VOLTA DO JUVENTUDE",
+     "t": 1.9,
+     "y": 1150,
+     "x": 160,
+     "rot": 4,
+     "size": 58,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/iago.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Iago",
+     "t": 0.0,
+     "color": "amarelo"
+    },
+    {
+     "type": "tag",
+     "text": "7/9",
+     "t": 0.0,
+     "y": 1290,
+     "x": 780,
+     "rot": 6,
+     "size": 80,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "tag",
+     "text": "VOLTA PRO BAHIA",
+     "t": 0.5,
+     "y": 1150,
+     "x": 200,
+     "rot": -5,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/caua.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Cauã Lucca",
+     "t": 0.0,
+     "color": "amarelo"
+    },
+    {
+     "type": "tag",
+     "text": "8/9",
+     "t": 0.0,
+     "y": 1290,
+     "x": 780,
+     "rot": 6,
+     "size": 80,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "tag",
+     "text": "NÃO RENOVA",
+     "t": 1.0,
+     "y": 1150,
+     "x": 260,
+     "rot": -5,
+     "size": 66,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 6.5,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "9/9",
+     "t": 0,
+     "y": 330,
+     "size": 420,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_cauly.png",
+     "t": 0,
+     "x": 540,
+     "h": 1350,
+     "yb": 1900
+    },
+    {
+     "type": "tag",
+     "text": "CAULY • MEIA",
+     "t": 0.2,
+     "y": 250,
+     "x": 90,
+     "rot": -5,
+     "size": 64
+    },
+    {
+     "type": "tag",
+     "text": "METAS NÃO BATIDAS",
+     "t": 3.9,
+     "y": 1080,
+     "x": 140,
+     "rot": 4,
+     "size": 60,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "tag",
+     "text": "VOLTA PRO BAHIA",
+     "t": 4.9,
+     "y": 1180,
+     "x": 220,
+     "rot": -3,
+     "size": 60,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 1.7,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "+?",
+     "t": 0,
+     "y": 420,
+     "size": 600,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "tag",
+     "text": "A LISTA PODE CRESCER",
+     "t": 0.2,
+     "y": 1150,
+     "x": 110,
+     "rot": -5,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/arboleda.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Arboleda",
+     "t": 0.0,
+     "color": "amarelo"
+    },
+    {
+     "type": "tag",
+     "text": "QUER VOLTAR PRO EQUADOR",
+     "t": 0.5,
+     "y": 1150,
+     "x": 90,
+     "rot": -5,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/andre.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "André Silva",
+     "t": 0.0,
+     "color": "amarelo"
+    },
+    {
+     "type": "tag",
+     "text": "WENDELL TAMBÉM INDEFINIDO",
+     "t": 0.6,
+     "y": 1150,
+     "x": 90,
+     "rot": -5,
+     "size": 54,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "LUCAS",
+     "t": 0,
+     "y": 380,
+     "size": 330,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "cutout",
+     "src": "media/cut_lucas.png",
+     "t": 0,
+     "x": 540,
+     "h": 1150,
+     "yb": 1900
+    },
+    {
+     "type": "tag",
+     "text": "SÓ FICA SE GANHAR MENOS",
+     "t": 1.6,
+     "y": 1150,
+     "x": 110,
+     "rot": -5,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "bigtext",
+     "text": "?",
+     "t": 0,
+     "y": 200,
+     "size": 900,
+     "fill": "rgba(255,255,255,.2)"
+    },
+    {
+     "type": "title",
+     "text": "Errou em quem?",
+     "t": 0.5,
+     "color": "amarelo"
+    },
+    {
+     "type": "title",
+     "text": "Quem mais sai?",
+     "t": 3.1,
+     "color": "vermelho"
+    },
+    {
+     "type": "cutout",
+     "src": "media/escudo_spfc.png",
+     "t": 0.2,
+     "x": 540,
+     "h": 520,
+     "yb": 1450
+    }
+   ]
+  }
+ ]
+}

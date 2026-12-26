@@ -1,0 +1,976 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 5.588,
+   "bg": {
+    "type": "clip",
+    "src": "media/fla_comemora.mp4",
+    "start": 15.812,
+    "kb": "out",
+    "delogo": [
+     262,
+     72,
+     236,
+     50
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.584,
+     "text": "EMBORA?",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1300
+    },
+    {
+     "type": "sfx",
+     "t": 4.634,
+     "k": "vineboom"
+    }
+   ]
+  },
+  {
+   "dur": 3.896,
+   "bg": {
+    "type": "photo",
+    "src": "media/jardim_coletiva_antiga.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.22
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 4.807,
+   "bg": {
+    "type": "clip",
+    "src": "media/fla_comemora.mp4",
+    "start": 30.693,
+    "delogo": [
+     262,
+     72,
+     236,
+     50
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 2.304,
+     "text": "RESCISÃO SEM CUSTO",
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 2.76,
+   "bg": {
+    "type": "photo",
+    "src": "media/paqueta_sorriso.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.075
+    }
+   ]
+  },
+  {
+   "dur": 3.941,
+   "bg": {
+    "type": "clip",
+    "src": "media/paqueta_entrevista.mp4",
+    "start": 2.759
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.479,
+   "bg": {
+    "type": "clip",
+    "src": "media/paqueta_entrevista.mp4",
+    "start": 9.821
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.17,
+     "text": "DIRETORIA",
+     "font": "black",
+     "color": "vermelho",
+     "y": 250
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 6.452,
+   "bg": {
+    "type": "photo",
+    "src": "media/paqueta_comemora.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.413,
+     "text": "SONHO",
+     "font": "black",
+     "color": "dourado",
+     "y": 1350
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.426,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_flamengo.png",
+    "imgW": 420,
+    "y": 1050
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.224,
+     "text": "10º BRASILEIRO",
+     "sub": "DECACAMPEÃO"
+    }
+   ]
+  },
+  {
+   "dur": 3.937,
+   "bg": {
+    "type": "clip",
+    "src": "media/fla_torcida.mp4",
+    "start": 5.363
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.943,
+   "bg": {
+    "type": "clip",
+    "src": "media/fla_comemora.mp4",
+    "start": 42.057,
+    "delogo": [
+     262,
+     72,
+     236,
+     50
+    ]
+   },
+   "fx": [],
+   "trans": "amarelo"
+  }
+ ],
+ "captions": [
+  {
+   "t": 0.0,
+   "end": 0.26,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 0.26,
+   "end": 0.72,
+   "text": "Flamengo",
+   "sw": true
+  },
+  {
+   "t": 0.72,
+   "end": 1.24,
+   "text": "acabou",
+   "sw": true
+  },
+  {
+   "t": 1.24,
+   "end": 1.52,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 1.52,
+   "end": 1.66,
+   "text": "ser",
+   "sw": true
+  },
+  {
+   "t": 1.66,
+   "end": 2.04,
+   "text": "campeão",
+   "sw": true
+  },
+  {
+   "t": 2.04,
+   "end": 2.724,
+   "text": "brasileiro",
+   "sw": true
+  },
+  {
+   "t": 2.724,
+   "end": 2.804,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 2.804,
+   "end": 3.004,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 3.004,
+   "end": 3.404,
+   "text": "técnico",
+   "sw": true
+  },
+  {
+   "t": 3.404,
+   "end": 3.584,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 3.584,
+   "end": 3.804,
+   "text": "levou",
+   "sw": true
+  },
+  {
+   "t": 3.804,
+   "end": 3.844,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 3.844,
+   "end": 4.044,
+   "text": "time",
+   "sw": true
+  },
+  {
+   "t": 4.044,
+   "end": 4.244,
+   "text": "ao",
+   "sw": true
+  },
+  {
+   "t": 4.244,
+   "end": 4.664,
+   "text": "título",
+   "sw": true
+  },
+  {
+   "t": 4.664,
+   "end": 4.964,
+   "text": "pode",
+   "sw": true
+  },
+  {
+   "t": 4.964,
+   "end": 5.144,
+   "text": "ir",
+   "sw": true
+  },
+  {
+   "t": 5.144,
+   "end": 5.728,
+   "text": "embora",
+   "sw": true
+  },
+  {
+   "t": 5.728,
+   "end": 6.068,
+   "text": "Segundo",
+   "sw": true
+  },
+  {
+   "t": 6.068,
+   "end": 6.668,
+   "text": "Lance",
+   "sw": true
+  },
+  {
+   "t": 6.668,
+   "end": 6.828,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 6.828,
+   "end": 7.168,
+   "text": "Leonardo",
+   "sw": true
+  },
+  {
+   "t": 7.168,
+   "end": 7.708,
+   "text": "Jardim",
+   "sw": true
+  },
+  {
+   "t": 7.708,
+   "end": 8.048,
+   "text": "não",
+   "sw": true
+  },
+  {
+   "t": 8.048,
+   "end": 8.468,
+   "text": "continua",
+   "sw": true
+  },
+  {
+   "t": 8.468,
+   "end": 8.608,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 8.608,
+   "end": 9.565,
+   "text": "2027",
+   "sw": true
+  },
+  {
+   "t": 9.565,
+   "end": 9.705,
+   "text": "Ele",
+   "sw": true
+  },
+  {
+   "t": 9.705,
+   "end": 9.865,
+   "text": "tem",
+   "sw": true
+  },
+  {
+   "t": 9.865,
+   "end": 10.325,
+   "text": "contrato",
+   "sw": true
+  },
+  {
+   "t": 10.325,
+   "end": 10.545,
+   "text": "até",
+   "sw": true
+  },
+  {
+   "t": 10.545,
+   "end": 11.085,
+   "text": "dezembro",
+   "sw": true
+  },
+  {
+   "t": 11.085,
+   "end": 11.185,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 11.185,
+   "end": 11.285,
+   "text": "ano",
+   "sw": true
+  },
+  {
+   "t": 11.285,
+   "end": 11.545,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 11.545,
+   "end": 11.788,
+   "text": "vem",
+   "sw": true
+  },
+  {
+   "t": 11.788,
+   "end": 12.108,
+   "text": "mas",
+   "sw": true
+  },
+  {
+   "t": 12.108,
+   "end": 12.308,
+   "text": "com",
+   "sw": true
+  },
+  {
+   "t": 12.308,
+   "end": 12.568,
+   "text": "uma",
+   "sw": true
+  },
+  {
+   "t": 12.568,
+   "end": 12.928,
+   "text": "cláusula",
+   "sw": true
+  },
+  {
+   "t": 12.928,
+   "end": 13.048,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 13.048,
+   "end": 13.268,
+   "text": "deixa",
+   "sw": true
+  },
+  {
+   "t": 13.268,
+   "end": 13.588,
+   "text": "sair",
+   "sw": true
+  },
+  {
+   "t": 13.588,
+   "end": 13.928,
+   "text": "sem",
+   "sw": true
+  },
+  {
+   "t": 13.928,
+   "end": 14.356,
+   "text": "custo",
+   "sw": true
+  },
+  {
+   "t": 14.356,
+   "end": 14.456,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 14.456,
+   "end": 14.596,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 14.596,
+   "end": 14.956,
+   "text": "Paquetá",
+   "sw": true
+  },
+  {
+   "t": 14.956,
+   "end": 15.176,
+   "text": "foi",
+   "sw": true
+  },
+  {
+   "t": 15.176,
+   "end": 15.716,
+   "text": "perguntado",
+   "sw": true
+  },
+  {
+   "t": 15.716,
+   "end": 15.976,
+   "text": "sobre",
+   "sw": true
+  },
+  {
+   "t": 15.976,
+   "end": 16.371,
+   "text": "isso",
+   "sw": true
+  },
+  {
+   "t": 16.371,
+   "end": 16.551,
+   "text": "Ele",
+   "sw": true
+  },
+  {
+   "t": 16.551,
+   "end": 17.031,
+   "text": "elogiou",
+   "sw": true
+  },
+  {
+   "t": 17.031,
+   "end": 17.271,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 17.271,
+   "end": 17.64,
+   "text": "técnico",
+   "sw": true
+  },
+  {
+   "t": 17.64,
+   "end": 18.08,
+   "text": "Trabalhou",
+   "sw": true
+  },
+  {
+   "t": 18.08,
+   "end": 18.58,
+   "text": "muito",
+   "sw": true
+  },
+  {
+   "t": 18.58,
+   "end": 18.92,
+   "text": "sério",
+   "sw": true
+  },
+  {
+   "t": 18.92,
+   "end": 19.16,
+   "text": "aqui",
+   "sw": true
+  },
+  {
+   "t": 19.16,
+   "end": 19.574,
+   "text": "dentro",
+   "sw": true
+  },
+  {
+   "t": 19.574,
+   "end": 19.654,
+   "text": "A",
+   "sw": true
+  },
+  {
+   "t": 19.654,
+   "end": 19.854,
+   "text": "gente",
+   "sw": true
+  },
+  {
+   "t": 19.854,
+   "end": 20.234,
+   "text": "comprou",
+   "sw": true
+  },
+  {
+   "t": 20.234,
+   "end": 20.414,
+   "text": "as",
+   "sw": true
+  },
+  {
+   "t": 20.414,
+   "end": 20.674,
+   "text": "ideias",
+   "sw": true
+  },
+  {
+   "t": 20.674,
+   "end": 21.047,
+   "text": "dele",
+   "sw": true
+  },
+  {
+   "t": 21.047,
+   "end": 21.247,
+   "text": "Mas",
+   "sw": true
+  },
+  {
+   "t": 21.247,
+   "end": 21.607,
+   "text": "deixou",
+   "sw": true
+  },
+  {
+   "t": 21.607,
+   "end": 21.942,
+   "text": "claro",
+   "sw": true
+  },
+  {
+   "t": 21.942,
+   "end": 22.102,
+   "text": "É",
+   "sw": true
+  },
+  {
+   "t": 22.102,
+   "end": 22.302,
+   "text": "um",
+   "sw": true
+  },
+  {
+   "t": 22.302,
+   "end": 22.482,
+   "text": "assunto",
+   "sw": true
+  },
+  {
+   "t": 22.482,
+   "end": 22.642,
+   "text": "com",
+   "sw": true
+  },
+  {
+   "t": 22.642,
+   "end": 22.782,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 22.782,
+   "end": 23.469,
+   "text": "diretoria",
+   "sw": true
+  },
+  {
+   "t": 23.469,
+   "end": 23.649,
+   "text": "Não",
+   "sw": true
+  },
+  {
+   "t": 23.649,
+   "end": 23.849,
+   "text": "cabe",
+   "sw": true
+  },
+  {
+   "t": 23.849,
+   "end": 23.989,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 23.989,
+   "end": 24.129,
+   "text": "mim",
+   "sw": true
+  },
+  {
+   "t": 24.129,
+   "end": 24.471,
+   "text": "falar",
+   "sw": true
+  },
+  {
+   "t": 24.471,
+   "end": 24.617,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 24.617,
+   "end": 24.797,
+   "text": "pro",
+   "sw": true
+  },
+  {
+   "t": 24.797,
+   "end": 25.717,
+   "text": "Paquetá",
+   "sw": true
+  },
+  {
+   "t": 25.717,
+   "end": 25.757,
+   "text": "esse",
+   "sw": true
+  },
+  {
+   "t": 25.757,
+   "end": 26.057,
+   "text": "título",
+   "sw": true
+  },
+  {
+   "t": 26.057,
+   "end": 26.377,
+   "text": "é",
+   "sw": true
+  },
+  {
+   "t": 26.377,
+   "end": 27.084,
+   "text": "especial",
+   "sw": true
+  },
+  {
+   "t": 27.084,
+   "end": 27.244,
+   "text": "Cria",
+   "sw": true
+  },
+  {
+   "t": 27.244,
+   "end": 27.464,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 27.464,
+   "end": 27.924,
+   "text": "Ninho",
+   "sw": true
+  },
+  {
+   "t": 27.924,
+   "end": 28.124,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 28.124,
+   "end": 28.304,
+   "text": "disse",
+   "sw": true
+  },
+  {
+   "t": 28.304,
+   "end": 28.444,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 28.444,
+   "end": 28.564,
+   "text": "era",
+   "sw": true
+  },
+  {
+   "t": 28.564,
+   "end": 28.944,
+   "text": "um",
+   "sw": true
+  },
+  {
+   "t": 28.944,
+   "end": 29.204,
+   "text": "sonho",
+   "sw": true
+  },
+  {
+   "t": 29.204,
+   "end": 29.484,
+   "text": "ganhar",
+   "sw": true
+  },
+  {
+   "t": 29.484,
+   "end": 29.744,
+   "text": "algo",
+   "sw": true
+  },
+  {
+   "t": 29.744,
+   "end": 30.144,
+   "text": "grande",
+   "sw": true
+  },
+  {
+   "t": 30.144,
+   "end": 30.364,
+   "text": "com",
+   "sw": true
+  },
+  {
+   "t": 30.364,
+   "end": 30.524,
+   "text": "essa",
+   "sw": true
+  },
+  {
+   "t": 30.524,
+   "end": 31.147,
+   "text": "camisa",
+   "sw": true
+  },
+  {
+   "t": 31.147,
+   "end": 31.247,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 31.247,
+   "end": 31.707,
+   "text": "décimo",
+   "sw": true
+  },
+  {
+   "t": 31.707,
+   "end": 32.207,
+   "text": "brasileiro",
+   "sw": true
+  },
+  {
+   "t": 32.207,
+   "end": 32.447,
+   "text": "da",
+   "sw": true
+  },
+  {
+   "t": 32.447,
+   "end": 32.747,
+   "text": "história",
+   "sw": true
+  },
+  {
+   "t": 32.747,
+   "end": 32.967,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 32.967,
+   "end": 33.474,
+   "text": "Flamengo",
+   "sw": true
+  },
+  {
+   "t": 33.474,
+   "end": 33.714,
+   "text": "A",
+   "sw": true
+  },
+  {
+   "t": 33.714,
+   "end": 33.914,
+   "text": "taça",
+   "sw": true
+  },
+  {
+   "t": 33.914,
+   "end": 34.074,
+   "text": "vai",
+   "sw": true
+  },
+  {
+   "t": 34.074,
+   "end": 34.354,
+   "text": "ser",
+   "sw": true
+  },
+  {
+   "t": 34.354,
+   "end": 34.674,
+   "text": "entregue",
+   "sw": true
+  },
+  {
+   "t": 34.674,
+   "end": 35.034,
+   "text": "nesta",
+   "sw": true
+  },
+  {
+   "t": 35.034,
+   "end": 35.674,
+   "text": "quarta",
+   "sw": true
+  },
+  {
+   "t": 35.674,
+   "end": 35.814,
+   "text": "contra",
+   "sw": true
+  },
+  {
+   "t": 35.814,
+   "end": 35.994,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 35.994,
+   "end": 36.674,
+   "text": "Chapecoense",
+   "sw": true
+  },
+  {
+   "t": 36.674,
+   "end": 36.794,
+   "text": "no",
+   "sw": true
+  },
+  {
+   "t": 36.794,
+   "end": 37.359,
+   "text": "Maracanã",
+   "sw": true
+  },
+  {
+   "t": 37.359,
+   "end": 37.519,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 37.519,
+   "end": 37.81,
+   "text": "aí",
+   "sw": true
+  },
+  {
+   "t": 37.81,
+   "end": 37.93,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 37.93,
+   "end": 38.25,
+   "text": "Flamengo",
+   "sw": true
+  },
+  {
+   "t": 38.25,
+   "end": 38.83,
+   "text": "deveria",
+   "sw": true
+  },
+  {
+   "t": 38.83,
+   "end": 39.27,
+   "text": "segurar",
+   "sw": true
+  },
+  {
+   "t": 39.27,
+   "end": 39.41,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 39.41,
+   "end": 39.65,
+   "text": "Leonardo",
+   "sw": true
+  },
+  {
+   "t": 39.65,
+   "end": 40.480000000000004,
+   "text": "Jardim?",
+   "sw": true
+  }
+ ],
+ "duration": 40.73
+}

@@ -1,0 +1,158 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "where_the_trap_is",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 7.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/rich_v2.mp4",
+    "start": 1.0,
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.3,
+     "text": "METADE",
+     "font": "black",
+     "color": "dourado",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_united.png",
+    "imgW": 460,
+    "y": 800
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.7,
+     "text": "VICE-LANTERNA",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1250,
+     "size": 118
+    },
+    {
+     "type": "sfx",
+     "t": 2.75,
+     "k": "vineboom"
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 5.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/pochettino.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 3.4
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/rich_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 5.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/rich_v3.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 3.8,
+     "text": "€10 MILHÕES",
+     "sub": "≈ R$ 60,8 MI · ESPN"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/rich_premio.jpg"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.5,
+     "text": "JÁ VALEU €20–25 MI",
+     "y": 1250,
+     "size": 104
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_everton.png",
+    "imgW": 480,
+    "y": 820
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/rich_v1.mp4",
+    "start": 10.4,
+    "end": 14.7
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/rich_v2.mp4",
+    "start": 40.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/rich_vibra.jpg",
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "amarelo"
+  }
+ ],
+ "ringColors": [
+  "azul",
+  "vermelho"
+ ]
+}

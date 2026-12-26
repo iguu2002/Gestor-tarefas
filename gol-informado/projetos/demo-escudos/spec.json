@@ -1,0 +1,4 @@
+{"fps":30,"palette":"dourado","watermark":"GOL INFORMADO","audio":"media/narracao.mp3","noCaptions":true,"noOutro":true,"duration":4.5,
+ "scenes":[{"dur":4.5,"bg":{"type":"photo","src":"media/mbappe_gesto.jpg","kb":"in"},"noIntro":true,"fx":[
+  {"type":"sticker","t":0.4,"src":"media/escudo_arsenal.png","hold":3.6},
+  {"type":"sticker","t":0.8,"src":"media/escudo_real.png","hold":3.2}]}]}

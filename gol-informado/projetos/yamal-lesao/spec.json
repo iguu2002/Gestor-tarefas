@@ -1,0 +1,261 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "azul",
+  "vermelho"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "alias",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 6.343,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_dribles.mp4",
+    "start": 25.457,
+    "kb": "out",
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.709,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 83.291,
+    "cropX": 0.2,
+    "hd": true
+   },
+   "fx": [],
+   "riser": true
+  },
+  {
+   "dur": 3.692,
+   "bg": {
+    "type": "clip",
+    "src": "media/kvara_lesao.mp4",
+    "start": 17.108,
+    "cropX": 0.55
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/kvara_lesao.mp4",
+    "end": 32.6,
+    "cropX": 0.45
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.3,
+     "text": "Ligamento",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 1.744,
+   "bg": {
+    "type": "clip",
+    "src": "media/kvara_saindo.mp4",
+    "start": 1.256
+   },
+   "fx": []
+  },
+  {
+   "dur": 5.516,
+   "bg": {
+    "type": "clip",
+    "src": "media/doku.mp4",
+    "start": 1.241,
+    "speed": 0.85,
+    "delogo": [
+     248,
+     540,
+     92,
+     22
+    ]
+   },
+   "fx": [],
+   "trans": "laranja"
+  },
+  {
+   "dur": 2.37,
+   "bg": {
+    "type": "photo",
+    "src": "media/yamal_foto.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "dur": 4.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_dribles.mp4",
+    "start": 18.0,
+    "hd": true
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.5,
+     "text": "Cones",
+     "color": "azul"
+    }
+   ]
+  },
+  {
+   "dur": 3.177,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_gol.mp4",
+    "start": 17.723,
+    "end": 22.0,
+    "cropX": 0.25,
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.079,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 61.321,
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.695,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 25.205,
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.156,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_atletico.mp4",
+    "start": 0.22,
+    "speed": 0.64,
+    "hd": true
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.481,
+     "text": "Lesão",
+     "color": "vermelho"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.445,
+   "bg": {
+    "type": "photo",
+    "src": "media/yamal_maos_cintura.jpg",
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.866,
+     "text": "Só em 2027",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 5.589,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_dribles.mp4",
+    "start": 12.311,
+    "hd": true
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "t": 1.0,
+     "src": "media/escudo_celta.png",
+     "hold": 0.55
+    },
+    {
+     "type": "sticker",
+     "t": 1.6,
+     "src": "media/escudo_malaga.png",
+     "hold": 0.55
+    },
+    {
+     "type": "sticker",
+     "t": 2.2,
+     "src": "media/escudo_rsociedad.png",
+     "hold": 1.6
+    },
+    {
+     "type": "sticker",
+     "t": 4.325,
+     "src": "media/escudo_espanyol.png",
+     "hold": 1.25
+    }
+   ]
+  },
+  {
+   "dur": 5.727,
+   "bg": {
+    "type": "photo",
+    "src": "media/yamal_aponta.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.191,
+     "text": "Pubalgia",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 5.804,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_gol.mp4",
+    "start": 11.341,
+    "speed": 0.86,
+    "hd": true
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.684,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_dribles.mp4",
+    "start": 35.116,
+    "hd": true
+   },
+   "fx": []
+  }
+ ]
+}

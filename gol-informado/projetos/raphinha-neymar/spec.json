@@ -1,0 +1,437 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "flash_cam",
+ "flashSfxVol": 1.6,
+ "scenes": [
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/b.mp4",
+    "start": 4.6,
+    "speed": 0.38
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Mais que o Neymar?",
+     "t": 1.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/b.mp4",
+    "start": 1.3
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Os números",
+     "t": 0.3,
+     "y": 380,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/c.mp4",
+    "start": 0.2
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "43",
+       "l": "gols em 2026"
+      }
+     ],
+     "t": 1.8,
+     "y": 1500,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/b.mp4",
+    "start": 7.9
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Recorde de brasileiro",
+     "t": 0.3,
+     "y": 380,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/a.mp4",
+    "start": 36.0,
+    "speed": 0.45
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "41",
+       "l": "Neymar, 2015"
+      }
+     ],
+     "t": 1.2,
+     "y": 1500,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/b.mp4",
+    "start": 30.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "104",
+       "l": "gols pelo Barça"
+      }
+     ],
+     "t": 1.4,
+     "y": 1500,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/a.mp4",
+    "start": 56.4,
+    "speed": 0.9
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "105",
+       "l": "Neymar"
+      },
+      {
+       "v": "104",
+       "l": "Raphinha"
+      }
+     ],
+     "t": 0.5,
+     "y": 1500,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/b.mp4",
+    "start": 61.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "De onde ele saiu?",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_leeds.jpg",
+    "kb": "none",
+    "box": [
+     590,
+     220,
+     240,
+     290
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Leeds, 2022",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.4
+    },
+    {
+     "type": "track",
+     "src": "circulo_fino",
+     "t": 2.6,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Comparado ao Antony",
+     "t": 2.8,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/b.mp4",
+    "start": 12.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Quase vendido",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_capitao.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Capitão",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 1.5
+    },
+    {
+     "type": "title",
+     "text": "Artilheiro",
+     "t": 1.7,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/b.mp4",
+    "start": 14.5,
+    "speed": 0.55
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Gol não é tudo",
+     "t": 1.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/card_blur.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Haaland > Lamine?",
+     "t": 0.5,
+     "y": 900,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/msn.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Messi, Suárez e Neymar",
+     "t": 1.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/final.mp4",
+    "start": 12.5,
+    "cropX": [
+     0.4,
+     0.8
+    ],
+    "delogo": [
+     830,
+     25,
+     100,
+     75
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Final 2015",
+     "t": 0.2,
+     "y": 380,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/final.mp4",
+    "start": 15.5,
+    "speed": 0.6,
+    "cropX": 0.5,
+    "delogo": [
+     830,
+     25,
+     100,
+     75
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Última Champions",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/a.mp4",
+    "start": 15.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Qualquer jogo",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/a.mp4",
+    "start": 50.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Pedaladas",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 1.6
+    },
+    {
+     "type": "title",
+     "text": "Videogame",
+     "t": 2.1,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/a.mp4",
+    "start": 0.3
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Quem decidiu mais?",
+     "t": 3.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.97,
+   "bg": {
+    "type": "clip",
+    "src": "media/b.mp4",
+    "start": 82.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Raphinha ou Neymar?",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  }
+ ]
+}

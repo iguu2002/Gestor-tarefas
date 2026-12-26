@@ -1,0 +1,568 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "awkward",
+ "flashSfxVol": 1.0,
+ "scenes": [
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 0.0,
+    "speed": 0.9
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Mesmo erro?",
+     "t": 0.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/cherki3.mp4",
+    "start": 6.0,
+    "speed": 0.8,
+    "delogo": [
+     478,
+     115,
+     75,
+     75
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Rayan Cherki",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/palmer_city.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Cria da base",
+     "t": 1.3,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.6
+    },
+    {
+     "type": "title",
+     "text": "Sem espaço",
+     "t": 2.8,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/card_chelsea.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "2023",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.3
+    },
+    {
+     "type": "number",
+     "t": 2.6,
+     "y": 1500,
+     "cash": true,
+     "text": "€47 mi",
+     "sub": "pro Chelsea",
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 5.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 6.0,
+    "speed": 1.25,
+    "delogo": [
+     470,
+     125,
+     80,
+     95
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "22",
+       "l": "gols na Premier"
+      }
+     ],
+     "t": 1.0,
+     "y": 1500,
+     "scale": 1.7
+    },
+    {
+     "type": "title",
+     "text": "Melhor jovem da liga",
+     "t": 3.6,
+     "y": 380,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/cherki2.mp4",
+    "start": 2.8,
+    "crop": [
+     576,
+     809,
+     0,
+     215
+    ],
+    "cropX": [
+     0.5,
+     1.0
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Final do Mundial",
+     "t": 0.3,
+     "y": 380,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/cherki2.mp4",
+    "start": 19.8,
+    "speed": 0.55,
+    "crop": [
+     576,
+     700,
+     0,
+     220
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2",
+       "l": "gols"
+      },
+      {
+       "v": "1",
+       "l": "assistência"
+      }
+     ],
+     "t": 0.3,
+     "y": 1500,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/card_city.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Filme repetido",
+     "t": 0.5,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/card_lyon.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Do Lyon, 2025",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.0
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2030",
+       "l": "contrato até"
+      }
+     ],
+     "t": 2.2,
+     "y": 1500,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/cherki1.mp4",
+    "start": 16.0,
+    "delogo": [
+     478,
+     115,
+     75,
+     75
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Controle absurdo",
+     "t": 0.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/cherki3.mp4",
+    "start": 10.4,
+    "delogo": [
+     478,
+     115,
+     75,
+     75
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Abre qualquer defesa",
+     "t": 0.2,
+     "y": 380,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/maresca.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Maresca",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/enzo.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Enzo Fernández",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 1.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/c_cabisbaixo.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Banco",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/c_serio.jpg",
+    "kb": "none",
+    "box": [
+     610,
+     180,
+     320,
+     370
+    ]
+   },
+   "fx": [
+    {
+     "type": "track",
+     "src": "circulo_fino",
+     "t": 0.4,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Nem relacionado",
+     "t": 0.8,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.4
+    },
+    {
+     "type": "title",
+     "text": "Treino fraco?",
+     "t": 2.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/card_psg.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "PSG",
+     "t": 0.9,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/luis_enrique.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Pediu informações",
+     "t": 1.5,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 3.0
+    },
+    {
+     "type": "title",
+     "text": "Proposta em janeiro?",
+     "t": 3.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/cherki1.mp4",
+    "start": 42.0,
+    "delogo": [
+     478,
+     115,
+     75,
+     75
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Não quer vender",
+     "t": 0.4,
+     "y": 380,
+     "color": "amarelo"
+    },
+    {
+     "type": "number",
+     "t": 3.3,
+     "y": 1500,
+     "cash": true,
+     "text": "€50 mi+",
+     "sub": "pedida do City",
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/cherki1.mp4",
+    "start": 30.0,
+    "delogo": [
+     478,
+     115,
+     75,
+     75
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sem proposta oficial",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/cherki1.mp4",
+    "start": 50.0,
+    "delogo": [
+     478,
+     115,
+     75,
+     75
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Paris",
+     "t": 0.6,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 1.9
+    },
+    {
+     "type": "title",
+     "text": "Vira titular",
+     "t": 2.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/cherki3.mp4",
+    "start": 0.5,
+    "delogo": [
+     478,
+     115,
+     75,
+     75
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Mata-mata",
+     "t": 0.6,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.3
+    },
+    {
+     "type": "title",
+     "text": "Contra o City",
+     "t": 2.5,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.86,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 18.0,
+    "speed": 0.9
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Mesmo erro?",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 2.2
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 2.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  }
+ ]
+}

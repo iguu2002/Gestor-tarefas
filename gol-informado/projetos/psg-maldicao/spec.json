@@ -1,0 +1,884 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColor": "azul",
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "alias",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 6.336,
+   "bg": {
+    "type": "clip",
+    "src": "media/psg_campeao.mp4",
+    "start": 1.064,
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.874,
+     "text": "MALDIÇÃO?",
+     "font": "black",
+     "color": "vermelho",
+     "y": 250
+    },
+    {
+     "type": "sfx",
+     "t": 4.924,
+     "k": "vineboom"
+    }
+   ]
+  },
+  {
+   "dur": 2.784,
+   "bg": {
+    "type": "photo",
+    "src": "media/enrique_taca.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.347
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 3.005,
+   "bg": {
+    "type": "panel"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.65,
+     "text": "CAÇA AO TRI",
+     "font": "black",
+     "color": "azul",
+     "y": 700,
+     "size": 170
+    },
+    {
+     "type": "title",
+     "t": 2.455,
+     "text": "DESANDOU",
+     "font": "black",
+     "color": "vermelho",
+     "y": 700,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "dur": 3.478,
+   "bg": {
+    "type": "clip",
+    "src": "media/kvara_lesao.mp4",
+    "start": 0.822,
+    "zoom": [
+     1.15,
+     1.35
+    ],
+    "zoomAt": [
+     480,
+     560
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.537,
+     "text": "LIGAMENTO",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1250
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 3.25,
+   "bg": {
+    "type": "photo",
+    "src": "media/doue_sentado.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.961,
+     "text": "FORA DA TEMPORADA",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1350
+    }
+   ]
+  },
+  {
+   "dur": 2.045,
+   "bg": {
+    "type": "board",
+    "tag": "CHAMPIONS",
+    "home": {
+     "name": "PSG",
+     "src": "media/escudo_psg.png",
+     "score": 1
+    },
+    "away": {
+     "name": "ROMA",
+     "src": "media/escudo_roma.png",
+     "score": 1
+    }
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.998,
+   "bg": {
+    "type": "clip",
+    "src": "media/penalti_dembele.mp4",
+    "start": 9.3,
+    "delogo": [
+     410,
+     874,
+     128,
+     36
+    ],
+    "end": 11.9
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.865,
+   "bg": {
+    "type": "clip",
+    "src": "media/penalti_malen.mp4",
+    "start": 16.8,
+    "zoom": [
+     1.45,
+     1.6
+    ],
+    "zoomAt": [
+     150,
+     640
+    ],
+    "end": 19.6
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.229,
+     "text": "2 x 2",
+     "font": "black",
+     "color": "branco",
+     "y": 250
+    }
+   ]
+  },
+  {
+   "dur": 3.299,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_psg.png",
+    "imgW": 420,
+    "y": 1050
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.94,
+     "text": "2º LUGAR",
+     "sub": "PERDEU A LIDERANÇA"
+    }
+   ]
+  },
+  {
+   "dur": 3.766,
+   "bg": {
+    "type": "photo",
+    "src": "media/enrique_serio.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.78,
+     "text": "QUEM CONTRATAR?",
+     "font": "black",
+     "color": "azul",
+     "y": 1400
+    }
+   ],
+   "trans": "amarelo"
+  }
+ ],
+ "captions": [
+  {
+   "t": 0.0,
+   "end": 0.3,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 0.3,
+   "end": 1.04,
+   "text": "PSG",
+   "sw": true
+  },
+  {
+   "t": 1.04,
+   "end": 1.44,
+   "text": "ganhou",
+   "sw": true
+  },
+  {
+   "t": 1.44,
+   "end": 1.94,
+   "text": "duas",
+   "sw": true
+  },
+  {
+   "t": 1.94,
+   "end": 2.36,
+   "text": "Champions",
+   "sw": true
+  },
+  {
+   "t": 2.36,
+   "end": 3.234,
+   "text": "seguidas",
+   "sw": true
+  },
+  {
+   "t": 3.234,
+   "end": 3.434,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 3.434,
+   "end": 4.034,
+   "text": "agora",
+   "sw": true
+  },
+  {
+   "t": 4.034,
+   "end": 4.214,
+   "text": "parece",
+   "sw": true
+  },
+  {
+   "t": 4.214,
+   "end": 4.494,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 4.494,
+   "end": 4.714,
+   "text": "caiu",
+   "sw": true
+  },
+  {
+   "t": 4.714,
+   "end": 4.874,
+   "text": "uma",
+   "sw": true
+  },
+  {
+   "t": 4.874,
+   "end": 5.554,
+   "text": "maldição",
+   "sw": true
+  },
+  {
+   "t": 5.554,
+   "end": 5.734,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 5.734,
+   "end": 5.854,
+   "text": "cima",
+   "sw": true
+  },
+  {
+   "t": 5.854,
+   "end": 6.114,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 6.114,
+   "end": 6.383,
+   "text": "time",
+   "sw": true
+  },
+  {
+   "t": 6.383,
+   "end": 6.563,
+   "text": "Com",
+   "sw": true
+  },
+  {
+   "t": 6.563,
+   "end": 6.663,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 6.663,
+   "end": 6.843,
+   "text": "Luis",
+   "sw": true
+  },
+  {
+   "t": 6.843,
+   "end": 7.503,
+   "text": "Enrique",
+   "sw": true
+  },
+  {
+   "t": 7.503,
+   "end": 7.643,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 7.643,
+   "end": 7.823,
+   "text": "time",
+   "sw": true
+  },
+  {
+   "t": 7.823,
+   "end": 8.363,
+   "text": "parecia",
+   "sw": true
+  },
+  {
+   "t": 8.363,
+   "end": 9.21,
+   "text": "imparável",
+   "sw": true
+  },
+  {
+   "t": 9.21,
+   "end": 9.45,
+   "text": "mas",
+   "sw": true
+  },
+  {
+   "t": 9.45,
+   "end": 9.79,
+   "text": "bem",
+   "sw": true
+  },
+  {
+   "t": 9.79,
+   "end": 10.09,
+   "text": "quando",
+   "sw": true
+  },
+  {
+   "t": 10.09,
+   "end": 10.43,
+   "text": "começou",
+   "sw": true
+  },
+  {
+   "t": 10.43,
+   "end": 10.63,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 10.63,
+   "end": 10.83,
+   "text": "caça",
+   "sw": true
+  },
+  {
+   "t": 10.83,
+   "end": 11.07,
+   "text": "ao",
+   "sw": true
+  },
+  {
+   "t": 11.07,
+   "end": 11.555,
+   "text": "tri",
+   "sw": true
+  },
+  {
+   "t": 11.555,
+   "end": 11.635,
+   "text": "tudo",
+   "sw": true
+  },
+  {
+   "t": 11.635,
+   "end": 12.202,
+   "text": "desandou",
+   "sw": true
+  },
+  {
+   "t": 12.202,
+   "end": 12.322,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 12.322,
+   "end": 13.002,
+   "text": "Kvaratskhelia",
+   "sw": true
+  },
+  {
+   "t": 13.002,
+   "end": 13.542,
+   "text": "rompeu",
+   "sw": true
+  },
+  {
+   "t": 13.542,
+   "end": 13.642,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 13.642,
+   "end": 14.002,
+   "text": "ligamento",
+   "sw": true
+  },
+  {
+   "t": 14.002,
+   "end": 14.182,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 14.182,
+   "end": 14.643,
+   "text": "joelho",
+   "sw": true
+  },
+  {
+   "t": 14.643,
+   "end": 14.823,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 14.823,
+   "end": 15.003,
+   "text": "logo",
+   "sw": true
+  },
+  {
+   "t": 15.003,
+   "end": 15.723,
+   "text": "depois",
+   "sw": true
+  },
+  {
+   "t": 15.723,
+   "end": 15.843,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 15.843,
+   "end": 16.043,
+   "text": "Doué",
+   "sw": true
+  },
+  {
+   "t": 16.043,
+   "end": 16.564,
+   "text": "também",
+   "sw": true
+  },
+  {
+   "t": 16.564,
+   "end": 16.804,
+   "text": "Os",
+   "sw": true
+  },
+  {
+   "t": 16.804,
+   "end": 17.064,
+   "text": "dois",
+   "sw": true
+  },
+  {
+   "t": 17.064,
+   "end": 17.304,
+   "text": "podem",
+   "sw": true
+  },
+  {
+   "t": 17.304,
+   "end": 17.644,
+   "text": "perder",
+   "sw": true
+  },
+  {
+   "t": 17.644,
+   "end": 17.864,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 17.864,
+   "end": 18.144,
+   "text": "resto",
+   "sw": true
+  },
+  {
+   "t": 18.144,
+   "end": 18.384,
+   "text": "da",
+   "sw": true
+  },
+  {
+   "t": 18.384,
+   "end": 18.946,
+   "text": "temporada",
+   "sw": true
+  },
+  {
+   "t": 18.946,
+   "end": 19.126,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 19.126,
+   "end": 19.426,
+   "text": "contra",
+   "sw": true
+  },
+  {
+   "t": 19.426,
+   "end": 19.606,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 19.606,
+   "end": 20.136000000000003,
+   "text": "Roma",
+   "sw": true
+  },
+  {
+   "t": 20.166,
+   "end": 20.286,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 20.286,
+   "end": 20.506,
+   "text": "conta",
+   "sw": true
+  },
+  {
+   "t": 20.506,
+   "end": 20.935,
+   "text": "chegou",
+   "sw": true
+  },
+  {
+   "t": 20.935,
+   "end": 21.155,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 21.155,
+   "end": 21.675,
+   "text": "PSG",
+   "sw": true
+  },
+  {
+   "t": 21.675,
+   "end": 21.935,
+   "text": "até",
+   "sw": true
+  },
+  {
+   "t": 21.935,
+   "end": 22.235,
+   "text": "virou",
+   "sw": true
+  },
+  {
+   "t": 22.235,
+   "end": 22.395,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 22.395,
+   "end": 22.715,
+   "text": "jogo",
+   "sw": true
+  },
+  {
+   "t": 22.715,
+   "end": 22.915,
+   "text": "com",
+   "sw": true
+  },
+  {
+   "t": 22.915,
+   "end": 23.035,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 23.035,
+   "end": 23.335,
+   "text": "pênalti",
+   "sw": true
+  },
+  {
+   "t": 23.335,
+   "end": 23.475,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 23.475,
+   "end": 23.896,
+   "text": "Dembélé",
+   "sw": true
+  },
+  {
+   "t": 23.896,
+   "end": 24.077,
+   "text": "Mas",
+   "sw": true
+  },
+  {
+   "t": 24.077,
+   "end": 24.677,
+   "text": "aí",
+   "sw": true
+  },
+  {
+   "t": 24.677,
+   "end": 24.757,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 24.757,
+   "end": 25.157,
+   "text": "Vitinha",
+   "sw": true
+  },
+  {
+   "t": 25.157,
+   "end": 25.637,
+   "text": "colocou",
+   "sw": true
+  },
+  {
+   "t": 25.637,
+   "end": 25.797,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 25.797,
+   "end": 25.917,
+   "text": "mão",
+   "sw": true
+  },
+  {
+   "t": 25.917,
+   "end": 26.177,
+   "text": "na",
+   "sw": true
+  },
+  {
+   "t": 26.177,
+   "end": 26.585,
+   "text": "bola",
+   "sw": true
+  },
+  {
+   "t": 26.585,
+   "end": 26.685,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 26.685,
+   "end": 26.885,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 26.885,
+   "end": 27.145,
+   "text": "Malen",
+   "sw": true
+  },
+  {
+   "t": 27.145,
+   "end": 27.685,
+   "text": "empatou",
+   "sw": true
+  },
+  {
+   "t": 27.685,
+   "end": 28.025,
+   "text": "também",
+   "sw": true
+  },
+  {
+   "t": 28.025,
+   "end": 28.265,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 28.265,
+   "end": 28.901,
+   "text": "pênalti",
+   "sw": true
+  },
+  {
+   "t": 28.901,
+   "end": 29.461,
+   "text": "Resultado?",
+   "sw": true
+  },
+  {
+   "t": 29.461,
+   "end": 29.701,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 29.701,
+   "end": 30.261,
+   "text": "PSG",
+   "sw": true
+  },
+  {
+   "t": 30.261,
+   "end": 30.841,
+   "text": "perdeu",
+   "sw": true
+  },
+  {
+   "t": 30.841,
+   "end": 30.941,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 30.941,
+   "end": 31.341,
+   "text": "liderança",
+   "sw": true
+  },
+  {
+   "t": 31.341,
+   "end": 31.501,
+   "text": "da",
+   "sw": true
+  },
+  {
+   "t": 31.501,
+   "end": 32.132,
+   "text": "Champions",
+   "sw": true
+  },
+  {
+   "t": 32.132,
+   "end": 32.292,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 32.292,
+   "end": 32.64,
+   "text": "aí",
+   "sw": true
+  },
+  {
+   "t": 32.64,
+   "end": 32.76,
+   "text": "quem",
+   "sw": true
+  },
+  {
+   "t": 32.76,
+   "end": 32.96,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 32.96,
+   "end": 33.42,
+   "text": "PSG",
+   "sw": true
+  },
+  {
+   "t": 33.42,
+   "end": 33.86,
+   "text": "deveria",
+   "sw": true
+  },
+  {
+   "t": 33.86,
+   "end": 34.44,
+   "text": "contratar",
+   "sw": true
+  },
+  {
+   "t": 34.44,
+   "end": 34.6,
+   "text": "pra",
+   "sw": true
+  },
+  {
+   "t": 34.6,
+   "end": 34.88,
+   "text": "salvar",
+   "sw": true
+  },
+  {
+   "t": 34.88,
+   "end": 35.12,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 35.12,
+   "end": 35.79,
+   "text": "temporada?",
+   "sw": true
+  }
+ ],
+ "duration": 36.04,
+ "faces": {
+  "media/enrique_taca.jpg": [
+   [
+    1953,
+    982,
+    450,
+    662
+   ]
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "azul"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 5.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/vvd_v3.mp4",
+    "start": 0.0,
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "pixelate",
+     "until": 5.4
+    },
+    {
+     "type": "title",
+     "t": 1.84,
+     "text": "GRÁTIS",
+     "font": "black",
+     "color": "dourado",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/vvd_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.2
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/vvd_ouvido.jpg"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.4,
+     "text": "CONTRATO ATÉ JUNHO",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 4.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/vvd_v1.mp4",
+    "start": 0.0,
+    "crop": [
+     576,
+     768,
+     0,
+     128
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 2.3,
+     "text": "≈ R$ 91 MILHÕES",
+     "sub": "POR TEMPORADA · AS"
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/vvd_aplaude.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.2,
+     "text": "ARÁBIA?",
+     "font": "black",
+     "color": "verde",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/vvd_v2.mp4",
+    "start": 0.5
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_barca.png",
+    "imgW": 480,
+    "y": 820
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.5,
+     "text": "BARÇA",
+     "font": "black",
+     "color": "azul",
+     "y": 1250
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/vvd_v1.mp4",
+    "start": 9.0,
+    "crop": [
+     576,
+     768,
+     0,
+     128
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_liverpool.png",
+    "imgW": 440,
+    "y": 1050
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 2.2,
+     "text": "ATÉ 9 SAÍDAS",
+     "sub": "NO LIVERPOOL"
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/vvd_aponta.jpg",
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "amarelo"
+  }
+ ]
+}
