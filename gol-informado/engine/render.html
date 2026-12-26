@@ -402,9 +402,11 @@ function title(f,ft,faces,s,lt,capY,until){
   // posição travada no 1º quadro: não pula quando o rosto se mexe no vídeo
   const spot=f._spot||(f._spot=freeSpot(bands.filter(b=>b.y+b.h<capY-20),faces)||bands[0]);
   // entrada: pop-in suave no próprio lugar (sem deslizar), saída com fade
-  const e=eOut(ft/.35),k=0.8+0.2*e,dy=0,o=clamp(ft/.2)*fadeOut(lt,until,.2);
+  const an=f.anim||'glitch';
+  const e=eOut(ft/.35),k=an==='glitch'?0.8+0.2*e:1,o=clamp(ft/(an==='soft'?.45:.2))*fadeOut(lt,until,.2);
+  const dy=an==='soft'?30*(1-eOut(ft/.5)):0;
   // tremidinha + RGB discreto: forte na entrada/saída, micro-tremor contínuo (troca a cada ~2 quadros)
-  const gl=SPEC.titleFx!==false,hr=n=>{const x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x)-0.5;};
+  const gl=SPEC.titleFx!==false&&an==='glitch',hr=n=>{const x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x)-0.5;};
   const fr=Math.floor(ft*15),left=until-lt,burst=Math.max(1-ft/.4,left<.25?1-left/.25:0,0);
   const amp=gl?1.6+14*burst:0,jx=hr(fr)*amp,jy=hr(fr+7.3)*amp*.6,jr=gl?hr(fr+3.1)*(0.5+2.5*burst):0;
   const rgb=gl?2.5+7*burst:0,rx=rgb*(1+hr(fr+9.9)*.6);
@@ -416,13 +418,18 @@ function title(f,ft,faces,s,lt,capY,until){
     +`font-family:Barlow;font-weight:800;letter-spacing:0;`;
   // texto longo quebra em 2 linhas equilibradas; tamanho pela linha mais longa
   let lines=[f.text];
-  if(!f.size&&f.text.length>16&&f.text.includes(' ')){const w=f.text.split(' ');let best=null;
+  if(!SPEC.oneLineTitles&&!f.size&&f.text.length>16&&f.text.includes(' ')){const w=f.text.split(' ');let best=null;
     for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),c=w.slice(i).join(' '),m=Math.max(a.length,c.length);if(!best||m<best[0])best=[m,[a,c]];}
     lines=best[1];}
   const longest=Math.max(...lines.map(l=>l.length));
-  const sz=f.size||Math.min(190,Math.round(1650/Math.max(4,longest)));
-  const txt=lines.map(esc).join('<br>');
-  return `<div class="title" style="top:${spot.y+(th-sz*lines.length)/2}px;font-size:${sz}px;line-height:0.9;${st}opacity:${o.toFixed(3)};transform:translate(${jx.toFixed(1)}px,${(dy+jy).toFixed(1)}px) rotate(${jr.toFixed(2)}deg) scale(${k.toFixed(3)})">${txt}</div>`;
+  const sz=f.size||Math.min(190,Math.round((SPEC.oneLineTitles?1750:1650)/Math.max(4,longest)));
+  let txt=lines.map(esc).join('<br>');
+  let extra='';
+  if(an==='type'){const n=Math.min(f.text.length,Math.floor(ft*24));const shown=esc(f.text.slice(0,n)),rest=esc(f.text.slice(n));
+    const cur=(n<f.text.length||Math.floor(ft*2.5)%2===0)?'<span style="opacity:.9">|</span>':'<span style="opacity:0">|</span>';
+    txt=shown+cur+'<span style="opacity:0">'+rest+'</span>';}
+  if(an==='soft'){const b=8*(1-eOut(ft/.45));extra=`filter:blur(${b.toFixed(1)}px);letter-spacing:${(0.12*(1-eOut(ft/.6))).toFixed(3)}em;`;}
+  return `<div class="title" style="top:${spot.y+(th-sz*lines.length)/2}px;font-size:${sz}px;line-height:0.9;${st}${extra}white-space:nowrap;opacity:${o.toFixed(3)};transform:translate(${jx.toFixed(1)}px,${(dy+jy).toFixed(1)}px) rotate(${jr.toFixed(2)}deg) scale(${k.toFixed(3)})">${txt}</div>`;
 }
 function numberCard(f,ft,faces,lt,s,capY){
   const h=300,ys=[300,520,760,980].map(y=>({x:120,y,w:W-240,h}));
@@ -534,7 +541,7 @@ window.events=()=>{
       if(f.type==='transfer')ev.push({t,k:'whoosh4'},{t:t+.7,k:f.value&&/€|mi/i.test(f.value)?'cash':'pop1'});
       if(f.type==='meme')ev.push({t,k:f.sfx||'vineboom'});
       if(f.type==='track'&&f.sfx!==false)ev.push({t,k:f.sfx||'marker'});
-      if(f.type==='title'||f.type==='number'){const money=f.cash??/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS|BILH/i.test((f.text||'')+' '+(f.sub||'')+' '+(f.items||[]).map(i=>(i.v||'')+' '+(i.l||'')).join(' '));ev.push({t,k:money?((ev.filter(e=>e.k.startsWith('cash')).length%2)?'cash2':'cash'):(SPEC.click&&f.type==='number'?'click':'hit')});}
+      if(f.type==='title'||f.type==='number'){const money=f.cash??/€|R\$|US\$|MILH|SAL[AÁ]RIO|EUROS|BILH/i.test((f.text||'')+' '+(f.sub||'')+' '+(f.items||[]).map(i=>(i.v||'')+' '+(i.l||'')).join(' '));ev.push({t,k:money?((ev.filter(e=>e.k.startsWith('cash')).length%2)?'cash2':'cash'):(f.anim==='type'?'click':f.anim==='soft'?'whoosh4':(SPEC.click&&f.type==='number'?'click':'hit'))});}
       if(f.type==='post'&&f.heart!=null)ev.push({t:s.t0+f.heart,k:'pop1'});
       if(f.type==='circle'&&s.bg.type!=='clip'){   // som só se o círculo realmente aparece
         const src=s.bg.src||'';const hasFace=(f.target&&f.target!=='face')||((FACES[src]||[]).length>0);

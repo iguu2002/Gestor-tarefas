@@ -154,3 +154,7 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 
 - **Meio livre (legenda automática):** nada de tag, card ou título entre y≈850 e y≈1300 — o usuário põe legenda automática no meio. Elementos vão no topo (até ~y 700) ou embaixo (1330–1450).
 - **Mistura de estilos:** a base é clipe/foto com gráficos em motion (cards de número, seta de transferência, stat, tags). Estilo "infográfico" (bigtext atrás, recorte, print de notícia) só pontual. Transições **film burn** (`"trans": "azul"|"vermelho"|...`) nas trocas de bloco, alternando cores.
+
+- **Mostrar pessoas, não letras:** o canal não mostra o rosto do narrador, então toda cena com nome de jogador mostra o jogador (foto ou lance). Gancho que cita nomes → pedir 2 fotos de cada desde o início. Grid só com texto apenas em cenas curtas de regra/número.
+- **Palavras em destaque (title):** poucas, UMA palavra ou uma linha (`oneLineTitles: true`). O resto vira tag pequena no topo/embaixo.
+- **Variar animação do título:** `anim: "glitch"` (tremidinha RGB), `"type"` (máquina de escrever, com clique) ou `"soft"` (blur suave subindo, com whoosh). Alternar ao longo do vídeo.
