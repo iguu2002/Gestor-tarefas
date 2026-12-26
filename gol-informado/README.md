@@ -158,3 +158,4 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - **Mostrar pessoas, não letras:** o canal não mostra o rosto do narrador, então toda cena com nome de jogador mostra o jogador (foto ou lance). Gancho que cita nomes → pedir 2 fotos de cada desde o início. Grid só com texto apenas em cenas curtas de regra/número.
 - **Palavras em destaque (title):** poucas, UMA palavra ou uma linha (`oneLineTitles: true`). O resto vira tag pequena no topo/embaixo.
 - **Variar animação do título:** `anim: "glitch"` (tremidinha RGB), `"type"` (máquina de escrever, com clique) ou `"soft"` (blur suave subindo, com whoosh). Alternar ao longo do vídeo.
+- **Nada de faixa com blur em foto:** não usar `lift`/`blurBg` em foto. Se a foto não preencher a tela, dar zoom; se o zoom cortar a cabeça, avisar o usuário e pedir outra foto.

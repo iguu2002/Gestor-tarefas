@@ -24,7 +24,7 @@
      "type": "tag",
      "text": "VAN DIJK",
      "t": 0.0,
-     "y": 300,
+     "y": 1380,
      "x": 300,
      "rot": -5,
      "size": 72,
@@ -43,7 +43,7 @@
      "type": "tag",
      "text": "ALISSON",
      "t": 0.0,
-     "y": 300,
+     "y": 1380,
      "x": 320,
      "rot": 4,
      "size": 72
@@ -61,7 +61,7 @@
      "type": "tag",
      "text": "CRISTIANO",
      "t": 0.0,
-     "y": 300,
+     "y": 1380,
      "x": 280,
      "rot": -5,
      "size": 72,
@@ -80,7 +80,7 @@
      "type": "tag",
      "text": "DE BRUYNE",
      "t": 0.0,
-     "y": 300,
+     "y": 1380,
      "x": 270,
      "rot": 4,
      "size": 72,
@@ -100,7 +100,10 @@
      "text": "1º de janeiro",
      "t": 0.6,
      "anim": "type",
-     "color": "amarelo"
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150,
+     "until": 3.1
     },
     {
      "type": "tag",
@@ -119,8 +122,7 @@
    "dur": 4.7,
    "bg": {
     "type": "photo",
-    "src": "media/rudiger2.jpg",
-    "lift": 420
+    "src": "media/rudiger2.jpg"
    },
    "fx": [
     {
@@ -182,8 +184,7 @@
    "dur": 9.2,
    "bg": {
     "type": "photo",
-    "src": "media/vandijk.jpg",
-    "lift": 300
+    "src": "media/vandijk.jpg"
    },
    "fx": [
     {
@@ -191,7 +192,10 @@
      "text": "Liverpool",
      "t": 1.3,
      "anim": "soft",
-     "color": "vermelho"
+     "color": "branco",
+     "y": 1320,
+     "size": 150,
+     "until": 4.5
     },
     {
      "type": "tag",
@@ -220,8 +224,7 @@
    "dur": 7.0,
    "bg": {
     "type": "photo",
-    "src": "media/alisson.jpg",
-    "lift": 300
+    "src": "media/alisson.jpg"
    },
    "fx": [
     {
@@ -305,8 +308,7 @@
    "dur": 7.7,
    "bg": {
     "type": "photo",
-    "src": "media/cr7_serio.jpg",
-    "lift": 300
+    "src": "media/cr7_serio.jpg"
    },
    "fx": [
     {
@@ -317,7 +319,8 @@
      "x": 330,
      "rot": -5,
      "size": 70,
-     "bg": "#FFFFFF"
+     "bg": "#FFFFFF",
+     "until": 6.4
     },
     {
      "type": "tag",
@@ -326,14 +329,17 @@
      "y": 1440,
      "x": 70,
      "rot": 3,
-     "size": 50
+     "size": 50,
+     "until": 6.4
     },
     {
      "type": "title",
      "text": "Vai parar?",
      "t": 6.6,
      "anim": "soft",
-     "color": "amarelo"
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
     }
    ]
   },
@@ -341,8 +347,7 @@
    "dur": 4.5,
    "bg": {
     "type": "photo",
-    "src": "media/maguire.jpg",
-    "lift": 300
+    "src": "media/maguire.jpg"
    },
    "fx": [
     {
@@ -350,7 +355,10 @@
      "text": "Manchester United",
      "t": 0.2,
      "anim": "type",
-     "color": "vermelho"
+     "color": "branco",
+     "y": 1320,
+     "size": 150,
+     "until": 3.5
     },
     {
      "type": "tag",
