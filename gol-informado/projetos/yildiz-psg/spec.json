@@ -1,0 +1,482 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "oneLineTitles": true,
+ "flashSfx": "flash_cam",
+ "flashSfxVol": 1.6,
+ "scenes": [
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/y_lingua.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Escolhido",
+     "t": 0.3,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "dur": 1.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/kvara_muletas.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "KVARA",
+     "t": 0.0,
+     "y": 1380,
+     "x": 360,
+     "rot": -4,
+     "size": 72,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 1.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/doue_maca.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "DOUÉ",
+     "t": 0.0,
+     "y": 1380,
+     "x": 380,
+     "rot": -4,
+     "size": 72,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances_c.mp4",
+    "start": 27.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "KENAN YILDIZ",
+     "t": 0.2,
+     "y": 1350,
+     "x": 200,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "CAMISA 10 DA JUVE",
+     "t": 2.0,
+     "y": 1440,
+     "x": 160,
+     "rot": 3,
+     "size": 58
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 6.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/kvara_chao.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "JOELHO DIREITO",
+     "t": 0.8,
+     "y": 1380,
+     "x": 180,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "number",
+     "text": "Outubro",
+     "sub": "ligamento cruzado • x Barcelona",
+     "t": 4.8,
+     "y": 300,
+     "scale": 1.6
+    }
+   ]
+  },
+  {
+   "dur": 9.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/doue_amparado.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "NOVEMBRO • X NICE",
+     "t": 0.5,
+     "y": 1350,
+     "x": 150,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF",
+     "until": 7.1
+    },
+    {
+     "type": "tag",
+     "text": "6 GOLS • 4 ASSISTÊNCIAS",
+     "t": 3.8,
+     "y": 1440,
+     "x": 100,
+     "rot": 3,
+     "size": 54,
+     "until": 7.1
+    },
+    {
+     "type": "title",
+     "text": "Fora até junho",
+     "t": 7.3,
+     "anim": "type",
+     "color": "vermelho",
+     "y": 1320,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/luis_enrique.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LUIS ENRIQUE",
+     "t": 0.6,
+     "y": 1350,
+     "x": 230,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "PERDEU AS DUAS PONTAS",
+     "t": 2.3,
+     "y": 1440,
+     "x": 90,
+     "rot": 3,
+     "size": 54,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 8.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances_c.mp4",
+    "start": 7.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "transfer",
+     "t": 0.8,
+     "y": 300,
+     "size": 260,
+     "arc": 260,
+     "value": "€75 mi",
+     "sub": "proposta",
+     "from": "media/escudo_juventus.png",
+     "to": "media/escudo_psg.png"
+    },
+    {
+     "type": "tag",
+     "text": "GAZZETTA DELLO SPORT",
+     "t": 1.0,
+     "y": 1400,
+     "x": 150,
+     "rot": -4,
+     "size": 54,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances_c.mp4",
+    "start": 4.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "€93 mi",
+     "sub": "pedida da Juve",
+     "t": 2.9,
+     "y": 300,
+     "scale": 1.6,
+     "cash": true
+    }
+   ]
+  },
+  {
+   "dur": 10.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances_c.mp4",
+    "start": 38.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "APERTADA DE DINHEIRO",
+     "t": 2.4,
+     "y": 1350,
+     "x": 120,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF",
+     "until": 7.0
+    },
+    {
+     "type": "tag",
+     "text": "ACORDO COM A UEFA",
+     "t": 4.8,
+     "y": 1440,
+     "x": 170,
+     "rot": 3,
+     "size": 58,
+     "until": 7.0
+    },
+    {
+     "type": "title",
+     "text": "Vai ter que ouvir",
+     "t": 7.2,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 130
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 6.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/y_serio.jpg",
+    "kb": "none",
+    "box": [
+     630,
+     190,
+     330,
+     470
+    ]
+   },
+   "fx": [
+    {
+     "type": "track",
+     "src": "circulo_fino",
+     "t": 1.6,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Calma",
+     "t": 0.4,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150,
+     "until": 3.8
+    },
+    {
+     "type": "tag",
+     "text": "AINDA SEM NEGOCIAÇÃO",
+     "t": 4.4,
+     "y": 1400,
+     "x": 110,
+     "rot": -4,
+     "size": 56,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 6.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances_c.mp4",
+    "start": 48.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "QUEBROU O PÉ",
+     "t": 4.0,
+     "y": 1350,
+     "x": 250,
+     "rot": -4,
+     "size": 62,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "tag",
+     "text": "ACABOU DE VOLTAR",
+     "t": 5.7,
+     "y": 1440,
+     "x": 200,
+     "rot": 3,
+     "size": 58,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances_c.mp4",
+    "start": 10.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ANTES DELE: NUSA",
+     "t": 1.3,
+     "y": 1380,
+     "x": 150,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances_c.mp4",
+    "start": 56.8,
+    "speed": 0.7
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "21 anos",
+     "t": 1.6,
+     "anim": "glitch",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150,
+     "until": 3.1
+    },
+    {
+     "type": "tag",
+     "text": "DUAS PONTAS E POR DENTRO",
+     "t": 3.3,
+     "y": 1440,
+     "x": 70,
+     "rot": 3,
+     "size": 52
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 6.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances_c.mp4",
+    "start": 31.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEM KVARA • SEM DOUÉ",
+     "t": 1.8,
+     "y": 1350,
+     "x": 110,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "ESPAÇO DE CARA",
+     "t": 4.6,
+     "y": 1440,
+     "x": 230,
+     "rot": 3,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "dur": 5.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances_c.mp4",
+    "start": 0.0,
+    "speed": 0.62
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "€93 mi?",
+     "sub": "voltando de lesão",
+     "t": 1.0,
+     "y": 300,
+     "scale": 1.6,
+     "cash": true
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 3.8,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1250,
+     "size": 150
+    }
+   ]
+  }
+ ]
+}
