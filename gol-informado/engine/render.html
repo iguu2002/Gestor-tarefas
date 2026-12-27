@@ -209,7 +209,10 @@ window.render=async(T)=>{
       s._zo=[ox,oy];
     }
     cx.filter=blur>0.3?`blur(${blur.toFixed(1)}px)`:'none';
-    cx.setTransform(sc,0,0,sc,ox*(1-sc),oy*(1-sc));
+    // slide horizontal (arrastar pro lado): b.slide=[de,até] em fração da largura; foto ampliada pra não sobrar borda
+    let tx=0;if(b.slide){const sl=b.slide,a=sl[0]+(sl[1]-sl[0])*eInOut(clamp(lt/(sl[2]||s.dur)));const need=1+2*Math.max(Math.abs(sl[0]),Math.abs(sl[1]))+0.02;if(sc<need)sc=need;tx=a*W;}
+    cx.setTransform(sc,0,0,sc,ox*(1-sc)+tx,oy*(1-sc));
+    const camT=r=>r&&({x:r.x*sc+ox*(1-sc)+tx,y:r.y*sc+oy*(1-sc),w:r.w*sc,h:r.h*sc});
     if(b.type==='photo'){
       const im=await img(src(b.src)),fs=FACES[b.src]||[],ih0=im.naturalHeight,iw0=im.naturalWidth;
       const foc=b.pan?[iw0/2,ih0*(b.pan[0]+(b.pan[1]-b.pan[0])*eInOut(lt/s.dur))]:b.focus;const c=fit(im,fs,W,H,foc);
@@ -222,7 +225,7 @@ window.render=async(T)=>{
         cx.save();cx.filter='blur(30px) brightness(.55)';cx.beginPath();cx.rect(0,0,W,b.lift+2);cx.clip();cx.drawImage(im,c.sx,c.sy,c.sw,c.sh,-80,-80,W+160,H+160);cx.restore();
         const gr=cx.createLinearGradient(0,b.lift-40,0,b.lift+120);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,0)');
       }else{if(b.blurBg){cx.filter='blur(26px) brightness(.5) saturate(.8)';cx.drawImage(im,c.sx,c.sy,c.sw,c.sh,-80,-80,W+160,H+160);cx.filter='none';}else cx.drawImage(im,c.sx,c.sy,c.sw,c.sh,0,0,W,H);faces=b.blurBg?[]:fs.map(f=>mapR(f,c,0,0));}
-      if(b.box)regions.box=mapR({x:b.box[0],y:b.box[1],w:b.box[2],h:b.box[3]},c,0,0);
+      if(b.box)regions.box=camT(mapR({x:b.box[0],y:b.box[1],w:b.box[2],h:b.box[3]},c,0,0));
     }else if(b.type==='clip'){
       const fi=Math.min(Math.floor(lt*fps),(s._n||1)-1);
       const im=await img(`${BASE}/.cache/scene${s.i}/${String(fi+1).padStart(4,'0')}.jpg`);
