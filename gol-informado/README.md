@@ -159,3 +159,5 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - **Palavras em destaque (title):** poucas, UMA palavra ou uma linha (`oneLineTitles: true`). O resto vira tag pequena no topo/embaixo.
 - **Variar animação do título:** `anim: "glitch"` (tremidinha RGB), `"type"` (máquina de escrever, com clique) ou `"soft"` (blur suave subindo, com whoosh). Alternar ao longo do vídeo.
 - **Nada de faixa com blur em foto:** não usar `lift`/`blurBg` em foto. Se a foto não preencher a tela, dar zoom; se o zoom cortar a cabeça, avisar o usuário e pedir outra foto.
+- **Círculo no rosto = anel animado tipo relógio** (`{"type":"circle","target":"box","hold":...}`), não o PNG com pop-in. Antes de renderizar, conferir o box com grade sobre a foto (testa ao queixo).
+- **Gráfico de transferência:** y ≥ 520 para não cortar o valor no topo.

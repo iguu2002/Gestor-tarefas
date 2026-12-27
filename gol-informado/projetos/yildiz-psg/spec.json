@@ -211,7 +211,7 @@
     {
      "type": "transfer",
      "t": 0.8,
-     "y": 300,
+     "y": 560,
      "size": 260,
      "arc": 260,
      "value": "€75 mi",
@@ -301,19 +301,13 @@
     "src": "media/y_serio.jpg",
     "kb": "none",
     "box": [
-     630,
-     190,
+     700,
+     210,
      330,
-     470
+     420
     ]
    },
    "fx": [
-    {
-     "type": "track",
-     "src": "circulo_fino",
-     "t": 1.6,
-     "target": "box"
-    },
     {
      "type": "title",
      "text": "Calma",
@@ -333,6 +327,12 @@
      "rot": -4,
      "size": 56,
      "bg": "#FFFFFF"
+    },
+    {
+     "type": "circle",
+     "t": 1.6,
+     "target": "box",
+     "hold": 4.2
     }
    ]
   },
