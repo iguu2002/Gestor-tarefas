@@ -162,3 +162,4 @@ Mídia de terceiros (fotos e lances) não vai para o repositório (`.gitignore`)
 - **Círculo no rosto = anel animado tipo relógio** (`{"type":"circle","target":"box","hold":...}`), não o PNG com pop-in. Antes de renderizar, conferir o box com grade sobre a foto (testa ao queixo).
 - **Gráfico de transferência:** y ≥ 520 para não cortar o valor no topo.
 - **Foto com círculo nunca parada:** usar `zoom:[1.0,1.3,dur]` (o anel acompanha o zoom) ou `slide:[-0.05,0.05]` (arrasta na horizontal). Também dá pra usar `slide` em outras fotos estáticas.
+- **Fotos pelo Pinterest:** `node engine/pinterest.js "<busca>" <pasta> 12` baixa as fotos da busca. Escolher pelo contact sheet, depois upscale. O usuário manda só narração e vídeos.
