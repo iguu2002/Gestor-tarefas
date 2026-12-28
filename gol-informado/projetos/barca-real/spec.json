@@ -1,0 +1,810 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "oneLineTitles": true,
+ "flashSfx": "awkward",
+ "flashSfxVol": 1.0,
+ "scenes": [
+  {
+   "dur": 0.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/asencio_palmas.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.08,
+     0.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LISTA DE DISPENSA",
+     "t": 0.05,
+     "y": 1380,
+     "x": 150,
+     "rot": -4,
+     "size": 64,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 0.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/mendy_camisa.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.08,
+     0.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LISTA DE DISPENSA",
+     "t": 0.0,
+     "y": 1380,
+     "x": 150,
+     "rot": -4,
+     "size": 64,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 0.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/trent_cintura.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.08,
+     0.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LISTA DE DISPENSA",
+     "t": 0.0,
+     "y": 1380,
+     "x": 150,
+     "rot": -4,
+     "size": 64,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 0.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/rodrygo_mao.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.08,
+     0.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LISTA DE DISPENSA",
+     "t": 0.0,
+     "y": 1380,
+     "x": 150,
+     "rot": -4,
+     "size": 64,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/florentino.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.8
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "6",
+     "sub": "jogadores pra mandar embora",
+     "t": 0.3,
+     "y": 1180,
+     "scale": 1.7,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "dur": 2.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_grito.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.1
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Vini Jr.",
+     "t": 0.9,
+     "anim": "glitch",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 160
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 17.5,
+    "speed": 0.9
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "MIGUEL SERRANO",
+     "t": 0.4,
+     "y": 1350,
+     "x": 180,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "JORNALISTA ESPANHOL",
+     "t": 1.4,
+     "y": 1440,
+     "x": 150,
+     "rot": 3,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/florentino_mao.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FLORENTINO",
+     "t": 0.3,
+     "y": 1350,
+     "x": 250,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "JANEIRO: NADA",
+     "t": 1.6,
+     "y": 1440,
+     "x": 230,
+     "rot": 3,
+     "size": 60,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 24.0,
+    "speed": 0.9
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "A PARTIR DE JUNHO",
+     "t": 0.5,
+     "y": 1350,
+     "x": 150,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF",
+     "until": 1.5
+    },
+    {
+     "type": "title",
+     "text": "Portas abertas",
+     "t": 1.6,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 140,
+     "until": 3.9
+    }
+   ]
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/militao_serio.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Defesa",
+     "t": 0.4,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/t3c.mp4",
+    "start": 0.0,
+    "speed": 0.9
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ÉDER MILITÃO",
+     "t": 0.1,
+     "y": 1350,
+     "x": 230,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "DEPARTAMENTO MÉDICO",
+     "t": 1.5,
+     "y": 1440,
+     "x": 110,
+     "rot": 3,
+     "size": 56,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/militao_joelhos.jpg",
+    "kb": "none",
+    "slide": [
+     0.05,
+     -0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "O REAL CANSOU",
+     "t": 0.6,
+     "y": 1380,
+     "x": 220,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/asencio_serio.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.15,
+     4.4
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "RAÚL ASENCIO",
+     "t": 0.9,
+     "y": 1350,
+     "x": 230,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "PERDEU ESPAÇO",
+     "t": 3.1,
+     "y": 1440,
+     "x": 230,
+     "rot": 3,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "dur": 5.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/mendy_serio.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "FERLAND MENDY",
+     "t": 1.3,
+     "y": 1350,
+     "x": 200,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "MAIS MACHUCADO QUE JOGANDO",
+     "t": 2.9,
+     "y": 1440,
+     "x": 50,
+     "rot": 3,
+     "size": 50,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/trent_shh.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.15,
+     3.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "A parte que dói",
+     "t": 0.4,
+     "anim": "glitch",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 140,
+     "until": 1.5
+    },
+    {
+     "type": "tag",
+     "text": "TRENT",
+     "t": 1.7,
+     "y": 1380,
+     "x": 380,
+     "rot": -4,
+     "size": 70,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/t2c.mp4",
+    "start": 7.8,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "CHEGOU COM FESTA",
+     "t": 0.8,
+     "y": 1380,
+     "x": 170,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/t1c.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "NEM 2 ANOS",
+     "t": 0.0,
+     "y": 1350,
+     "x": 270,
+     "rot": -4,
+     "size": 66,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "JÁ NA LISTA",
+     "t": 1.2,
+     "y": 1440,
+     "x": 290,
+     "rot": 3,
+     "size": 62,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/rodrygo_c.mp4",
+    "start": 2.2,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "RODRYGO",
+     "t": 0.5,
+     "y": 1380,
+     "x": 330,
+     "rot": -4,
+     "size": 68,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/rodrygo_serio.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.7
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "QUASE NÃO JOGOU",
+     "t": 0.0,
+     "y": 1350,
+     "x": 170,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "ESPECULAÇÃO",
+     "t": 1.6,
+     "y": 1440,
+     "x": 270,
+     "rot": 3,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "dur": 3.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 2.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "O que mais assusta",
+     "t": 0.2,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 120,
+     "until": 2.6
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/v3c.mp4",
+    "start": 0.3,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ÚLTIMO ANO DE CONTRATO",
+     "t": 0.0,
+     "y": 1350,
+     "x": 80,
+     "rot": -4,
+     "size": 56,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "RENOVAÇÃO TRAVADA",
+     "t": 1.7,
+     "y": 1440,
+     "x": 150,
+     "rot": 3,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "BANCO DO MOURINHO",
+     "t": 0.3,
+     "y": 1380,
+     "x": 140,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_serio.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.7
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "VENDA? PORTA ABERTA",
+     "t": 0.8,
+     "y": 1380,
+     "x": 110,
+     "rot": -4,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_mao.jpg",
+    "kb": "none",
+    "slide": [
+     0.05,
+     -0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Detalhe",
+     "t": 0.5,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150,
+     "until": 1.5
+    },
+    {
+     "type": "tag",
+     "text": "QUEM FICOU DE FORA?",
+     "t": 1.6,
+     "y": 1380,
+     "x": 130,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 7.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/endrick_serio.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     7.9
+    ],
+    "box": [
+     690,
+     480,
+     340,
+     410
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3,
+     "target": "box",
+     "hold": 7.2
+    },
+    {
+     "type": "tag",
+     "text": "PEDIU PRA SAIR",
+     "t": 1.9,
+     "y": 1350,
+     "x": 220,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "MAL ENTRA EM CAMPO",
+     "t": 3.2,
+     "y": 1440,
+     "x": 140,
+     "rot": 3,
+     "size": 58
+    },
+    {
+     "type": "tag",
+     "text": "O ÚNICO QUE NÃO SAI",
+     "t": 5.4,
+     "y": 1260,
+     "x": 150,
+     "rot": -4,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/endrick_capuz.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     4.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "NINGUÉM ESPERAVA",
+     "t": 1.4,
+     "y": 1380,
+     "x": 170,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 5.16,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 28.0,
+    "speed": 0.8
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "VENDER É CERTO?",
+     "t": 0.5,
+     "y": 1350,
+     "x": 200,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF",
+     "until": 4.4
+    },
+    {
+     "type": "tag",
+     "text": "OU O MAIOR ERRO?",
+     "t": 3.0,
+     "y": 1440,
+     "x": 190,
+     "rot": 3,
+     "size": 62,
+     "bg": "#E8233F",
+     "until": 4.4
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 4.6,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
+    }
+   ]
+  }
+ ]
+}
