@@ -1,0 +1,667 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "oneLineTitles": true,
+ "flashSfx": "flash_cam",
+ "flashSfxVol": 1.6,
+ "scenes": [
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3c.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "992",
+     "sub": "cristais no troféu",
+     "t": 2.6,
+     "y": 1180,
+     "scale": 1.6,
+     "size": 140,
+     "cash": false
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3A.mp4",
+    "start": 0.8,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "1 CRISTAL = 1 GOL",
+     "t": 0.9,
+     "y": 1380,
+     "x": 170,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 6.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3c.mp4",
+    "start": 29.2,
+    "speed": 0.65
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Detalhe insano",
+     "t": 0.3,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 140,
+     "until": 2.0
+    },
+    {
+     "type": "number",
+     "text": "+8",
+     "sub": "quando chegar no gol 1.000",
+     "t": 3.6,
+     "y": 1180,
+     "scale": 1.6,
+     "size": 140,
+     "cash": false
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3B.mp4",
+    "start": 0.3,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ONTEM • DUBAI",
+     "t": 0.4,
+     "y": 1350,
+     "x": 230,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "GLOBE SOCCER AWARDS",
+     "t": 1.6,
+     "y": 1440,
+     "x": 110,
+     "rot": 3,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/cr_sorri.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.15,
+     4.1
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "The Greatest",
+     "t": 1.7,
+     "anim": "glitch",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150,
+     "until": 3.0
+    },
+    {
+     "type": "tag",
+     "text": "O MAIOR",
+     "t": 3.1,
+     "y": 1380,
+     "x": 330,
+     "rot": -4,
+     "size": 70,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 1.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/boloni.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "QUEM ENTREGOU?",
+     "t": 0.2,
+     "y": 1380,
+     "x": 190,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3c.mp4",
+    "start": 5.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LÁSZLÓ BÖLÖNI",
+     "t": 0.3,
+     "y": 1380,
+     "x": 200,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/cr_jovem_comemora.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.5
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LANÇOU O CR7 NO SPORTING",
+     "t": 0.2,
+     "y": 1380,
+     "x": 60,
+     "rot": -4,
+     "size": 54,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/boloni_cr_v.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.25,
+     3.6
+    ],
+    "box": [
+     405,
+     40,
+     170,
+     190
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3,
+     "target": "box",
+     "hold": 3.0
+    },
+    {
+     "type": "tag",
+     "text": "17 ANOS",
+     "t": 2.2,
+     "y": 1380,
+     "x": 340,
+     "rot": -4,
+     "size": 70,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/cr_jovem.jpg",
+    "kb": "none",
+    "zoom": [
+     1.25,
+     1.0,
+     5.2
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "20 ANOS DEPOIS",
+     "t": 0.5,
+     "y": 1350,
+     "x": 230,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "O MESMO CARA",
+     "t": 2.5,
+     "y": 1440,
+     "x": 250,
+     "rot": 3,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/c3C.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "INSPIRAR OS JOVENS",
+     "t": 1.9,
+     "y": 1350,
+     "x": 150,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/c2.mp4",
+    "start": 3.5,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "O MAIS IMPORTANTE",
+     "t": 1.0,
+     "y": 1440,
+     "x": 170,
+     "rot": 3,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "dur": 7.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/cr_punho.jpg",
+    "kb": "none",
+    "slide": [
+     0.05,
+     -0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "VAI DAR O QUE FALAR",
+     "t": 0.8,
+     "y": 1350,
+     "x": 140,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF",
+     "until": 2.4
+    },
+    {
+     "type": "title",
+     "text": "Melhor é relativo",
+     "t": 2.9,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "dur": 2.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1c.mp4",
+    "start": 30.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Ironias",
+     "t": 0.6,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "dur": 3.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/felix2.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     3.7
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "MELHOR DO ORIENTE MÉDIO",
+     "t": 0.8,
+     "y": 1380,
+     "x": 70,
+     "rot": -4,
+     "size": 54,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 4.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/felix.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "JOÃO FÉLIX",
+     "t": 0.0,
+     "y": 1350,
+     "x": 270,
+     "rot": -4,
+     "size": 66,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "NA FRENTE DO CR7",
+     "t": 2.9,
+     "y": 1440,
+     "x": 180,
+     "rot": 3,
+     "size": 60,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 1.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe2.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.08,
+     1.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "MELHOR DO ANO",
+     "t": 0.2,
+     "y": 1380,
+     "x": 210,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 1.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.08,
+     1.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "MBAPPÉ",
+     "t": 0.0,
+     "y": 1380,
+     "x": 330,
+     "rot": -4,
+     "size": 70,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/yamal2.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     3.1
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "VIRALIZOU",
+     "t": 0.7,
+     "y": 1380,
+     "x": 300,
+     "rot": -4,
+     "size": 68,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/c2.mp4",
+    "start": 0.0,
+    "speed": 0.75
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LAMINE YAMAL",
+     "t": 0.2,
+     "y": 1350,
+     "x": 230,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "ABRAÇO NO OUVIDO",
+     "t": 1.4,
+     "y": 1440,
+     "x": 160,
+     "rot": 3,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/yamal.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.1,
+     1.8
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "O que ele disse?",
+     "t": 0.3,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1c.mp4",
+    "start": 2.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "41 ANOS",
+     "t": 0.4,
+     "y": 1380,
+     "x": 330,
+     "rot": -4,
+     "size": 68,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1c.mp4",
+    "start": 10.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "8",
+     "sub": "gols pro 1.000",
+     "t": 0.1,
+     "y": 300,
+     "scale": 1.6,
+     "size": 140,
+     "cash": false
+    }
+   ]
+  },
+  {
+   "dur": 6.22,
+   "bg": {
+    "type": "clip",
+    "src": "media/c1c.mp4",
+    "start": 19.0,
+    "speed": 0.9
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "MAIOR DA HISTÓRIA?",
+     "t": 1.1,
+     "y": 1350,
+     "x": 160,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF",
+     "until": 5.7
+    },
+    {
+     "type": "tag",
+     "text": "OU É RELATIVO?",
+     "t": 3.6,
+     "y": 1440,
+     "x": 230,
+     "rot": 3,
+     "size": 60,
+     "bg": "#E8233F",
+     "until": 5.7
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 5.8,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
+    }
+   ]
+  }
+ ]
+}
