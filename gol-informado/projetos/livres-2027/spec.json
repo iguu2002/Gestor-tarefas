@@ -1,0 +1,502 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "awkward",
+ "flashSfxVol": 1.0,
+ "scenes": [
+  {
+   "dur": 1.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/vandijk2.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "VAN DIJK",
+     "t": 0.0,
+     "y": 1380,
+     "x": 300,
+     "rot": -5,
+     "size": 72,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 0.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/alisson2.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ALISSON",
+     "t": 0.0,
+     "y": 1380,
+     "x": 320,
+     "rot": 4,
+     "size": 72
+    }
+   ]
+  },
+  {
+   "dur": 1.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/cr7_sorri.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "CRISTIANO",
+     "t": 0.0,
+     "y": 1380,
+     "x": 280,
+     "rot": -5,
+     "size": 72,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 1.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/debruyne2.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "DE BRUYNE",
+     "t": 0.0,
+     "y": 1380,
+     "x": 270,
+     "rot": 4,
+     "size": 72,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno2.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "1º de janeiro",
+     "t": 0.6,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150,
+     "until": 3.1
+    },
+    {
+     "type": "tag",
+     "text": "PRÉ-CONTRATO LIBERADO",
+     "t": 3.3,
+     "y": 1390,
+     "x": 110,
+     "rot": -3,
+     "size": 56,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/rudiger2.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "CLUBE DE OUTRO PAÍS",
+     "t": 0.5,
+     "y": 1380,
+     "x": 140,
+     "rot": -5,
+     "size": 58
+    },
+    {
+     "type": "number",
+     "text": "€0",
+     "sub": "de transferência",
+     "t": 2.0,
+     "y": 300,
+     "scale": 1.6,
+     "cash": true
+    }
+   ]
+  },
+  {
+   "dur": 7.6,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "Junho de 2027",
+     "sub": "fim do contrato",
+     "t": 0.6,
+     "y": 480,
+     "scale": 2.4
+    },
+    {
+     "type": "tag",
+     "text": "ÚLTIMO SEMESTRE",
+     "t": 3.4,
+     "y": 1350,
+     "x": 200,
+     "rot": -5,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "NEGOCIA À VONTADE",
+     "t": 5.6,
+     "y": 1440,
+     "x": 160,
+     "rot": 3,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "dur": 9.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/vandijk.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Liverpool",
+     "t": 1.3,
+     "anim": "soft",
+     "color": "branco",
+     "y": 1320,
+     "size": 150,
+     "until": 4.5
+    },
+    {
+     "type": "tag",
+     "text": "VAN DIJK • CAPITÃO",
+     "t": 4.7,
+     "y": 1350,
+     "x": 130,
+     "rot": -5,
+     "size": 58,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "NÃO RENOVOU",
+     "t": 7.7,
+     "y": 1440,
+     "x": 330,
+     "rot": 4,
+     "size": 62,
+     "bg": "#E8233F"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 7.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/alisson.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ALISSON • 33",
+     "t": 0.3,
+     "y": 1380,
+     "x": 260,
+     "rot": -5,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "title",
+     "text": "Sem goleiro?",
+     "t": 3.4,
+     "anim": "glitch",
+     "color": "vermelho"
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/rudiger1.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "RÜDIGER • 33",
+     "t": 1.2,
+     "y": 1350,
+     "x": 250,
+     "rot": -5,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "ÚLTIMO ANO",
+     "t": 3.0,
+     "y": 1440,
+     "x": 330,
+     "rot": 4,
+     "size": 62,
+     "bg": "#E8233F"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/debruyne.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "DE BRUYNE • NAPOLI",
+     "t": 0.9,
+     "y": 1350,
+     "x": 110,
+     "rot": -5,
+     "size": 58,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "VENCE EM JUNHO",
+     "t": 2.6,
+     "y": 1440,
+     "x": 250,
+     "rot": 3,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "dur": 7.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/cr7_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "41 ANOS",
+     "t": 1.6,
+     "y": 1350,
+     "x": 330,
+     "rot": -5,
+     "size": 70,
+     "bg": "#FFFFFF",
+     "until": 6.4
+    },
+    {
+     "type": "tag",
+     "text": "AL-NASSR ATÉ O MEIO DE 2027",
+     "t": 3.0,
+     "y": 1440,
+     "x": 70,
+     "rot": 3,
+     "size": 50,
+     "until": 6.4
+    },
+    {
+     "type": "title",
+     "text": "Vai parar?",
+     "t": 6.6,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/maguire.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Manchester United",
+     "t": 0.2,
+     "anim": "type",
+     "color": "branco",
+     "y": 1320,
+     "size": 150,
+     "until": 3.5
+    },
+    {
+     "type": "tag",
+     "text": "MAGUIRE",
+     "t": 3.7,
+     "y": 1380,
+     "x": 330,
+     "rot": -5,
+     "size": 70,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 0.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/shaw.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LUKE SHAW",
+     "t": 0.0,
+     "y": 1380,
+     "x": 300,
+     "rot": -5,
+     "size": 70,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 1.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/lisandro.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LISANDRO",
+     "t": 0.0,
+     "y": 1380,
+     "x": 320,
+     "rot": -5,
+     "size": 70,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 7.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno.jpg"
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "BRUNO FERNANDES",
+     "t": 0.6,
+     "y": 1350,
+     "x": 170,
+     "rot": -5,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "+1 ANO DE OPÇÃO",
+     "t": 3.6,
+     "y": 1440,
+     "x": 200,
+     "rot": 3,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 6.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/video1.mp4",
+    "start": 0.0,
+    "speed": 0.52
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "KANE",
+     "t": 2.4,
+     "y": 1300,
+     "x": 380,
+     "rot": -4,
+     "size": 80,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "RENOVOU ATÉ 2029",
+     "t": 4.8,
+     "y": 1410,
+     "x": 200,
+     "rot": 3,
+     "size": 62,
+     "bg": "#2EE87A"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "De graça",
+     "sub": "qual o seu time busca?",
+     "t": 0.3,
+     "y": 460,
+     "scale": 1.7,
+     "cash": true
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 2.6,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1150
+    }
+   ]
+  }
+ ],
+ "oneLineTitles": true
+}

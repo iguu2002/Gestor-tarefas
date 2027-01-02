@@ -1,0 +1,900 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "azul"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 5.087,
+   "bg": {
+    "type": "clip",
+    "src": "media/vvd_v3.mp4",
+    "start": 0.313,
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "pixelate",
+     "until": 5.087
+    },
+    {
+     "type": "title",
+     "t": 1.84,
+     "text": "GRÁTIS",
+     "font": "black",
+     "color": "dourado",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 2.276,
+   "bg": {
+    "type": "photo",
+    "src": "media/vvd_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.181
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 4.306,
+   "bg": {
+    "type": "photo",
+    "src": "media/vvd_ouvido.jpg"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.4,
+     "text": "CONTRATO ATÉ JUNHO",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 4.842,
+   "bg": {
+    "type": "clip",
+    "src": "media/vvd_v1.mp4",
+    "start": 0.058,
+    "crop": [
+     576,
+     768,
+     0,
+     128
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 2.3,
+     "text": "≈ R$ 91 MILHÕES",
+     "sub": "POR TEMPORADA · AS"
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 2.116,
+   "bg": {
+    "type": "photo",
+    "src": "media/vvd_aplaude.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.16,
+     "text": "ARÁBIA?",
+     "font": "black",
+     "color": "verde",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 2.797,
+   "bg": {
+    "type": "clip",
+    "src": "media/vvd_v2.mp4",
+    "start": 0.703
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.118,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_barca.png",
+    "imgW": 480,
+    "y": 820
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.5,
+     "text": "BARÇA",
+     "font": "black",
+     "color": "azul",
+     "y": 1250
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/vvd_v1.mp4",
+    "start": 9.0,
+    "crop": [
+     576,
+     768,
+     0,
+     128
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.258,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_liverpool.png",
+    "imgW": 440,
+    "y": 1050
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.981,
+     "text": "ATÉ 9 SAÍDAS",
+     "sub": "NO LIVERPOOL"
+    }
+   ]
+  },
+  {
+   "dur": 3.892,
+   "bg": {
+    "type": "photo",
+    "src": "media/vvd_aponta.jpg",
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "amarelo"
+  }
+ ],
+ "captions": [
+  {
+   "t": 0.0,
+   "end": 0.16,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 0.16,
+   "end": 0.58,
+   "text": "capitão",
+   "sw": true
+  },
+  {
+   "t": 0.58,
+   "end": 0.74,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 0.74,
+   "end": 1.08,
+   "text": "Liverpool",
+   "sw": true
+  },
+  {
+   "t": 1.08,
+   "end": 1.52,
+   "text": "pode",
+   "sw": true
+  },
+  {
+   "t": 1.52,
+   "end": 1.84,
+   "text": "sair",
+   "sw": true
+  },
+  {
+   "t": 1.84,
+   "end": 2.18,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 2.18,
+   "end": 2.745,
+   "text": "graça",
+   "sw": true
+  },
+  {
+   "t": 2.745,
+   "end": 2.805,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 2.805,
+   "end": 2.885,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 2.885,
+   "end": 3.085,
+   "text": "nome",
+   "sw": true
+  },
+  {
+   "t": 3.085,
+   "end": 3.385,
+   "text": "dele",
+   "sw": true
+  },
+  {
+   "t": 3.385,
+   "end": 3.665,
+   "text": "já",
+   "sw": true
+  },
+  {
+   "t": 3.665,
+   "end": 3.885,
+   "text": "foi",
+   "sw": true
+  },
+  {
+   "t": 3.885,
+   "end": 4.325,
+   "text": "oferecido",
+   "sw": true
+  },
+  {
+   "t": 4.325,
+   "end": 4.445,
+   "text": "ao",
+   "sw": true
+  },
+  {
+   "t": 4.445,
+   "end": 5.148,
+   "text": "Barcelona",
+   "sw": true
+  },
+  {
+   "t": 5.148,
+   "end": 5.308,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 5.308,
+   "end": 5.728,
+   "text": "jogador",
+   "sw": true
+  },
+  {
+   "t": 5.728,
+   "end": 5.948,
+   "text": "é",
+   "sw": true
+  },
+  {
+   "t": 5.948,
+   "end": 6.128,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 6.128,
+   "end": 6.408,
+   "text": "Virgil",
+   "sw": true
+  },
+  {
+   "t": 6.408,
+   "end": 6.668,
+   "text": "van",
+   "sw": true
+  },
+  {
+   "t": 6.668,
+   "end": 7.083,
+   "text": "Dijk",
+   "sw": true
+  },
+  {
+   "t": 7.083,
+   "end": 7.303,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 7.303,
+   "end": 7.603,
+   "text": "contrato",
+   "sw": true
+  },
+  {
+   "t": 7.603,
+   "end": 7.743,
+   "text": "dele",
+   "sw": true
+  },
+  {
+   "t": 7.743,
+   "end": 7.923,
+   "text": "com",
+   "sw": true
+  },
+  {
+   "t": 7.923,
+   "end": 8.083,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 8.083,
+   "end": 8.383,
+   "text": "Liverpool",
+   "sw": true
+  },
+  {
+   "t": 8.383,
+   "end": 8.703,
+   "text": "acaba",
+   "sw": true
+  },
+  {
+   "t": 8.703,
+   "end": 8.943,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 8.943,
+   "end": 9.423,
+   "text": "junho",
+   "sw": true
+  },
+  {
+   "t": 9.423,
+   "end": 9.523,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 9.523,
+   "end": 9.623,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 9.623,
+   "end": 10.123,
+   "text": "renovação",
+   "sw": true
+  },
+  {
+   "t": 10.123,
+   "end": 10.523,
+   "text": "travou",
+   "sw": true
+  },
+  {
+   "t": 10.523,
+   "end": 10.743,
+   "text": "por",
+   "sw": true
+  },
+  {
+   "t": 10.743,
+   "end": 10.903,
+   "text": "causa",
+   "sw": true
+  },
+  {
+   "t": 10.903,
+   "end": 11.163,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 11.163,
+   "end": 11.769,
+   "text": "salário",
+   "sw": true
+  },
+  {
+   "t": 11.769,
+   "end": 12.029,
+   "text": "Segundo",
+   "sw": true
+  },
+  {
+   "t": 12.029,
+   "end": 12.089,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 12.089,
+   "end": 12.429,
+   "text": "jornal",
+   "sw": true
+  },
+  {
+   "t": 12.429,
+   "end": 13.069,
+   "text": "AS",
+   "sw": true
+  },
+  {
+   "t": 13.069,
+   "end": 13.309,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 13.309,
+   "end": 13.609,
+   "text": "recebe",
+   "sw": true
+  },
+  {
+   "t": 13.609,
+   "end": 13.929,
+   "text": "cerca",
+   "sw": true
+  },
+  {
+   "t": 13.929,
+   "end": 14.089,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 14.089,
+   "end": 14.669,
+   "text": "$91$",
+   "sw": true
+  },
+  {
+   "t": 14.669,
+   "end": 15.209,
+   "text": "$milhões$",
+   "sw": true
+  },
+  {
+   "t": 15.209,
+   "end": 15.449,
+   "text": "$de$",
+   "sw": true
+  },
+  {
+   "t": 15.449,
+   "end": 15.669,
+   "text": "$reais$",
+   "sw": true
+  },
+  {
+   "t": 15.669,
+   "end": 15.949,
+   "text": "por",
+   "sw": true
+  },
+  {
+   "t": 15.949,
+   "end": 16.611,
+   "text": "temporada",
+   "sw": true
+  },
+  {
+   "t": 16.611,
+   "end": 16.971,
+   "text": "Chegaram",
+   "sw": true
+  },
+  {
+   "t": 16.971,
+   "end": 17.051,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 17.051,
+   "end": 17.331,
+   "text": "falar",
+   "sw": true
+  },
+  {
+   "t": 17.331,
+   "end": 17.591,
+   "text": "até",
+   "sw": true
+  },
+  {
+   "t": 17.591,
+   "end": 17.751,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 17.751,
+   "end": 18.011,
+   "text": "Arábia",
+   "sw": true
+  },
+  {
+   "t": 18.011,
+   "end": 18.627,
+   "text": "Saudita",
+   "sw": true
+  },
+  {
+   "t": 18.627,
+   "end": 18.816,
+   "text": "mas",
+   "sw": true
+  },
+  {
+   "t": 18.816,
+   "end": 19.016,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 19.016,
+   "end": 19.156,
+   "text": "quer",
+   "sw": true
+  },
+  {
+   "t": 19.156,
+   "end": 19.556,
+   "text": "continuar",
+   "sw": true
+  },
+  {
+   "t": 19.556,
+   "end": 19.896,
+   "text": "jogando",
+   "sw": true
+  },
+  {
+   "t": 19.896,
+   "end": 20.136,
+   "text": "em",
+   "sw": true
+  },
+  {
+   "t": 20.136,
+   "end": 20.356,
+   "text": "alto",
+   "sw": true
+  },
+  {
+   "t": 20.356,
+   "end": 20.796,
+   "text": "nível",
+   "sw": true
+  },
+  {
+   "t": 20.796,
+   "end": 20.976,
+   "text": "na",
+   "sw": true
+  },
+  {
+   "t": 20.976,
+   "end": 21.504,
+   "text": "Europa",
+   "sw": true
+  },
+  {
+   "t": 21.504,
+   "end": 21.664,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 21.664,
+   "end": 21.784,
+   "text": "entre",
+   "sw": true
+  },
+  {
+   "t": 21.784,
+   "end": 21.964,
+   "text": "os",
+   "sw": true
+  },
+  {
+   "t": 21.964,
+   "end": 22.164,
+   "text": "clubes",
+   "sw": true
+  },
+  {
+   "t": 22.164,
+   "end": 22.404,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 22.404,
+   "end": 22.824,
+   "text": "receberam",
+   "sw": true
+  },
+  {
+   "t": 22.824,
+   "end": 22.904,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 22.904,
+   "end": 23.164,
+   "text": "nome",
+   "sw": true
+  },
+  {
+   "t": 23.164,
+   "end": 23.464,
+   "text": "dele",
+   "sw": true
+  },
+  {
+   "t": 23.464,
+   "end": 23.724,
+   "text": "está",
+   "sw": true
+  },
+  {
+   "t": 23.724,
+   "end": 23.964,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 23.964,
+   "end": 24.622,
+   "text": "Barcelona",
+   "sw": true
+  },
+  {
+   "t": 24.622,
+   "end": 24.782,
+   "text": "só",
+   "sw": true
+  },
+  {
+   "t": 24.782,
+   "end": 24.882,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 24.882,
+   "end": 25.122,
+   "text": "ainda",
+   "sw": true
+  },
+  {
+   "t": 25.122,
+   "end": 25.422,
+   "text": "não",
+   "sw": true
+  },
+  {
+   "t": 25.422,
+   "end": 25.622,
+   "text": "existe",
+   "sw": true
+  },
+  {
+   "t": 25.622,
+   "end": 26.202,
+   "text": "negociação",
+   "sw": true
+  },
+  {
+   "t": 26.202,
+   "end": 26.842,
+   "text": "avançada",
+   "sw": true
+  },
+  {
+   "t": 26.842,
+   "end": 27.003,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 27.003,
+   "end": 27.143,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 27.143,
+   "end": 27.443,
+   "text": "Liverpool",
+   "sw": true
+  },
+  {
+   "t": 27.443,
+   "end": 27.723,
+   "text": "já",
+   "sw": true
+  },
+  {
+   "t": 27.723,
+   "end": 27.983,
+   "text": "se",
+   "sw": true
+  },
+  {
+   "t": 27.983,
+   "end": 28.583,
+   "text": "prepara",
+   "sw": true
+  },
+  {
+   "t": 28.583,
+   "end": 28.803,
+   "text": "Até",
+   "sw": true
+  },
+  {
+   "t": 28.803,
+   "end": 29.143,
+   "text": "9",
+   "sw": true
+  },
+  {
+   "t": 29.143,
+   "end": 29.683,
+   "text": "jogadores",
+   "sw": true
+  },
+  {
+   "t": 29.683,
+   "end": 29.943,
+   "text": "podem",
+   "sw": true
+  },
+  {
+   "t": 29.943,
+   "end": 30.263,
+   "text": "sair",
+   "sw": true
+  },
+  {
+   "t": 30.263,
+   "end": 30.423,
+   "text": "no",
+   "sw": true
+  },
+  {
+   "t": 30.423,
+   "end": 30.583,
+   "text": "meio",
+   "sw": true
+  },
+  {
+   "t": 30.583,
+   "end": 30.783,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 30.783,
+   "end": 31.106,
+   "text": "ano",
+   "sw": true
+  },
+  {
+   "t": 31.106,
+   "end": 31.226,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 31.226,
+   "end": 31.552,
+   "text": "aí",
+   "sw": true
+  },
+  {
+   "t": 31.552,
+   "end": 31.692,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 31.692,
+   "end": 31.832,
+   "text": "van",
+   "sw": true
+  },
+  {
+   "t": 31.832,
+   "end": 32.032,
+   "text": "Dijk",
+   "sw": true
+  },
+  {
+   "t": 32.032,
+   "end": 32.452,
+   "text": "deveria",
+   "sw": true
+  },
+  {
+   "t": 32.452,
+   "end": 32.872,
+   "text": "renovar",
+   "sw": true
+  },
+  {
+   "t": 32.872,
+   "end": 33.032,
+   "text": "com",
+   "sw": true
+  },
+  {
+   "t": 33.032,
+   "end": 33.212,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 33.212,
+   "end": 33.512,
+   "text": "Liverpool",
+   "sw": true
+  },
+  {
+   "t": 33.512,
+   "end": 33.832,
+   "text": "ou",
+   "sw": true
+  },
+  {
+   "t": 33.832,
+   "end": 34.192,
+   "text": "topar",
+   "sw": true
+  },
+  {
+   "t": 34.192,
+   "end": 34.352,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 34.352,
+   "end": 35.102000000000004,
+   "text": "Barcelona?",
+   "sw": true
+  }
+ ],
+ "duration": 35.35
+}

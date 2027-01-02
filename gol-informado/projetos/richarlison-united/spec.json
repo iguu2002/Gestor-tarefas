@@ -1,0 +1,899 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "where_the_trap_is",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 6.669,
+   "bg": {
+    "type": "clip",
+    "src": "media/rich_v2.mp4",
+    "start": 1.831,
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.3,
+     "text": "METADE",
+     "font": "black",
+     "color": "dourado",
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 3.824,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_united.png",
+    "imgW": 460,
+    "y": 800
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 2.345,
+     "text": "VICE-LANTERNA",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1250,
+     "size": 118
+    },
+    {
+     "type": "sfx",
+     "t": 2.395,
+     "k": "vineboom"
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 4.763,
+   "bg": {
+    "type": "photo",
+    "src": "media/pochettino.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 3.122
+    }
+   ]
+  },
+  {
+   "dur": 2.491,
+   "bg": {
+    "type": "photo",
+    "src": "media/rich_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 4.92,
+   "bg": {
+    "type": "clip",
+    "src": "media/rich_v3.mp4",
+    "start": 0.18
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 3.62,
+     "text": "€10 MILHÕES",
+     "sub": "≈ R$ 60,8 MI · ESPN"
+    }
+   ]
+  },
+  {
+   "dur": 2.657,
+   "bg": {
+    "type": "photo",
+    "src": "media/rich_premio.jpg"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.232,
+     "text": "JÁ VALEU €20–25 MI",
+     "y": 1250,
+     "size": 104
+    }
+   ]
+  },
+  {
+   "dur": 1.742,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_everton.png",
+    "imgW": 480,
+    "y": 820
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.92,
+   "bg": {
+    "type": "clip",
+    "src": "media/rich_v1.mp4",
+    "start": 10.78,
+    "end": 14.7
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.87,
+   "bg": {
+    "type": "clip",
+    "src": "media/rich_v2.mp4",
+    "start": 40.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.841,
+   "bg": {
+    "type": "photo",
+    "src": "media/rich_vibra.jpg",
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "amarelo"
+  }
+ ],
+ "captions": [
+  {
+   "t": 0.0,
+   "end": 0.3,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 0.3,
+   "end": 0.76,
+   "text": "Tottenham",
+   "sw": true
+  },
+  {
+   "t": 0.76,
+   "end": 0.94,
+   "text": "quer",
+   "sw": true
+  },
+  {
+   "t": 0.94,
+   "end": 1.26,
+   "text": "vender",
+   "sw": true
+  },
+  {
+   "t": 1.26,
+   "end": 1.5,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 1.5,
+   "end": 1.96,
+   "text": "Richarlison",
+   "sw": true
+  },
+  {
+   "t": 1.96,
+   "end": 2.32,
+   "text": "pela",
+   "sw": true
+  },
+  {
+   "t": 2.32,
+   "end": 2.94,
+   "text": "metade",
+   "sw": true
+  },
+  {
+   "t": 2.94,
+   "end": 3.1,
+   "text": "do",
+   "sw": true
+  },
+  {
+   "t": 3.1,
+   "end": 3.18,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 3.18,
+   "end": 3.3,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 3.3,
+   "end": 3.5,
+   "text": "já",
+   "sw": true
+  },
+  {
+   "t": 3.5,
+   "end": 3.935,
+   "text": "valeu",
+   "sw": true
+  },
+  {
+   "t": 3.935,
+   "end": 3.975,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 3.975,
+   "end": 4.195,
+   "text": "quem",
+   "sw": true
+  },
+  {
+   "t": 4.195,
+   "end": 4.615,
+   "text": "apareceu",
+   "sw": true
+  },
+  {
+   "t": 4.615,
+   "end": 5.295,
+   "text": "interessado",
+   "sw": true
+  },
+  {
+   "t": 5.295,
+   "end": 5.495,
+   "text": "foi",
+   "sw": true
+  },
+  {
+   "t": 5.495,
+   "end": 5.675,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 5.675,
+   "end": 6.175,
+   "text": "Manchester",
+   "sw": true
+  },
+  {
+   "t": 6.175,
+   "end": 6.757,
+   "text": "United",
+   "sw": true
+  },
+  {
+   "t": 6.757,
+   "end": 7.097,
+   "text": "Mas",
+   "sw": true
+  },
+  {
+   "t": 7.097,
+   "end": 7.297,
+   "text": "tem",
+   "sw": true
+  },
+  {
+   "t": 7.297,
+   "end": 7.477,
+   "text": "um",
+   "sw": true
+  },
+  {
+   "t": 7.477,
+   "end": 7.934,
+   "text": "detalhe",
+   "sw": true
+  },
+  {
+   "t": 7.934,
+   "end": 8.094,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 8.094,
+   "end": 8.534,
+   "text": "United",
+   "sw": true
+  },
+  {
+   "t": 8.534,
+   "end": 8.794,
+   "text": "é",
+   "sw": true
+  },
+  {
+   "t": 8.794,
+   "end": 8.994,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 8.994,
+   "end": 9.274,
+   "text": "vice",
+   "sw": true
+  },
+  {
+   "t": 9.274,
+   "end": 9.794,
+   "text": "-lanterna",
+   "sw": true
+  },
+  {
+   "t": 9.794,
+   "end": 9.994,
+   "text": "da",
+   "sw": true
+  },
+  {
+   "t": 9.994,
+   "end": 10.274,
+   "text": "Premier",
+   "sw": true
+  },
+  {
+   "t": 10.274,
+   "end": 10.553,
+   "text": "League",
+   "sw": true
+  },
+  {
+   "t": 10.553,
+   "end": 10.613,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 10.613,
+   "end": 10.833,
+   "text": "por",
+   "sw": true
+  },
+  {
+   "t": 10.833,
+   "end": 11.393,
+   "text": "isso",
+   "sw": true
+  },
+  {
+   "t": 11.393,
+   "end": 11.633,
+   "text": "segundo",
+   "sw": true
+  },
+  {
+   "t": 11.633,
+   "end": 11.853,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 11.853,
+   "end": 12.495,
+   "text": "TalkSport",
+   "sw": true
+  },
+  {
+   "t": 12.495,
+   "end": 12.835,
+   "text": "contratar",
+   "sw": true
+  },
+  {
+   "t": 12.835,
+   "end": 13.035,
+   "text": "um",
+   "sw": true
+  },
+  {
+   "t": 13.035,
+   "end": 13.515,
+   "text": "atacante",
+   "sw": true
+  },
+  {
+   "t": 13.515,
+   "end": 13.855,
+   "text": "virou",
+   "sw": true
+  },
+  {
+   "t": 13.855,
+   "end": 14.515,
+   "text": "prioridade",
+   "sw": true
+  },
+  {
+   "t": 14.515,
+   "end": 14.655,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 14.655,
+   "end": 14.735,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 14.735,
+   "end": 15.296,
+   "text": "Pochettino",
+   "sw": true
+  },
+  {
+   "t": 15.296,
+   "end": 15.416,
+   "text": "No",
+   "sw": true
+  },
+  {
+   "t": 15.416,
+   "end": 16.176,
+   "text": "Tottenham",
+   "sw": true
+  },
+  {
+   "t": 16.176,
+   "end": 16.356,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 16.356,
+   "end": 16.756,
+   "text": "Richarlison",
+   "sw": true
+  },
+  {
+   "t": 16.756,
+   "end": 17.056,
+   "text": "nem",
+   "sw": true
+  },
+  {
+   "t": 17.056,
+   "end": 17.216,
+   "text": "está",
+   "sw": true
+  },
+  {
+   "t": 17.216,
+   "end": 17.787,
+   "text": "jogando",
+   "sw": true
+  },
+  {
+   "t": 17.787,
+   "end": 18.027,
+   "text": "tanto",
+   "sw": true
+  },
+  {
+   "t": 18.027,
+   "end": 18.587,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 18.587,
+   "end": 18.767,
+   "text": "segundo",
+   "sw": true
+  },
+  {
+   "t": 18.767,
+   "end": 18.987,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 18.987,
+   "end": 19.867,
+   "text": "ESPN",
+   "sw": true
+  },
+  {
+   "t": 19.867,
+   "end": 19.907,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 19.907,
+   "end": 20.147,
+   "text": "clube",
+   "sw": true
+  },
+  {
+   "t": 20.147,
+   "end": 20.607,
+   "text": "baixou",
+   "sw": true
+  },
+  {
+   "t": 20.607,
+   "end": 20.787,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 20.787,
+   "end": 21.127,
+   "text": "pedida",
+   "sw": true
+  },
+  {
+   "t": 21.127,
+   "end": 21.387,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 21.387,
+   "end": 21.747,
+   "text": "$10$",
+   "sw": true
+  },
+  {
+   "t": 21.747,
+   "end": 22.127,
+   "text": "$milhões$",
+   "sw": true
+  },
+  {
+   "t": 22.127,
+   "end": 22.407,
+   "text": "$de$",
+   "sw": true
+  },
+  {
+   "t": 22.407,
+   "end": 22.687,
+   "text": "$euros$",
+   "sw": true
+  },
+  {
+   "t": 22.687,
+   "end": 22.939,
+   "text": "Ele",
+   "sw": true
+  },
+  {
+   "t": 22.939,
+   "end": 23.179,
+   "text": "já",
+   "sw": true
+  },
+  {
+   "t": 23.179,
+   "end": 23.379,
+   "text": "chegou",
+   "sw": true
+  },
+  {
+   "t": 23.379,
+   "end": 23.519,
+   "text": "a",
+   "sw": true
+  },
+  {
+   "t": 23.519,
+   "end": 23.759,
+   "text": "valer",
+   "sw": true
+  },
+  {
+   "t": 23.759,
+   "end": 24.039,
+   "text": "entre",
+   "sw": true
+  },
+  {
+   "t": 24.039,
+   "end": 24.479,
+   "text": "20",
+   "sw": true
+  },
+  {
+   "t": 24.479,
+   "end": 24.659,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 24.659,
+   "end": 25.324,
+   "text": "25",
+   "sw": true
+  },
+  {
+   "t": 25.324,
+   "end": 25.51,
+   "text": "e",
+   "sw": true
+  },
+  {
+   "t": 25.51,
+   "end": 25.63,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 25.63,
+   "end": 25.99,
+   "text": "United",
+   "sw": true
+  },
+  {
+   "t": 25.99,
+   "end": 26.21,
+   "text": "não",
+   "sw": true
+  },
+  {
+   "t": 26.21,
+   "end": 26.43,
+   "text": "está",
+   "sw": true
+  },
+  {
+   "t": 26.43,
+   "end": 27.066,
+   "text": "sozinho",
+   "sw": true
+  },
+  {
+   "t": 27.066,
+   "end": 27.186,
+   "text": "O",
+   "sw": true
+  },
+  {
+   "t": 27.186,
+   "end": 27.726,
+   "text": "Everton",
+   "sw": true
+  },
+  {
+   "t": 27.726,
+   "end": 27.886,
+   "text": "onde",
+   "sw": true
+  },
+  {
+   "t": 27.886,
+   "end": 28.106,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 28.106,
+   "end": 28.466,
+   "text": "brilhou",
+   "sw": true
+  },
+  {
+   "t": 28.466,
+   "end": 28.786,
+   "text": "antes",
+   "sw": true
+  },
+  {
+   "t": 28.786,
+   "end": 28.926,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 28.926,
+   "end": 28.986,
+   "text": "ir",
+   "sw": true
+  },
+  {
+   "t": 28.986,
+   "end": 29.086,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 29.086,
+   "end": 29.226,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 29.226,
+   "end": 29.886,
+   "text": "Tottenham",
+   "sw": true
+  },
+  {
+   "t": 29.886,
+   "end": 30.106,
+   "text": "também",
+   "sw": true
+  },
+  {
+   "t": 30.106,
+   "end": 30.286,
+   "text": "quer",
+   "sw": true
+  },
+  {
+   "t": 30.286,
+   "end": 30.446,
+   "text": "ele",
+   "sw": true
+  },
+  {
+   "t": 30.446,
+   "end": 30.666,
+   "text": "de",
+   "sw": true
+  },
+  {
+   "t": 30.666,
+   "end": 31.046,
+   "text": "volta",
+   "sw": true
+  },
+  {
+   "t": 31.046,
+   "end": 31.246,
+   "text": "Só",
+   "sw": true
+  },
+  {
+   "t": 31.246,
+   "end": 31.566,
+   "text": "que",
+   "sw": true
+  },
+  {
+   "t": 31.566,
+   "end": 31.786,
+   "text": "por",
+   "sw": true
+  },
+  {
+   "t": 31.786,
+   "end": 32.506,
+   "text": "enquanto",
+   "sw": true
+  },
+  {
+   "t": 32.506,
+   "end": 32.686,
+   "text": "ninguém",
+   "sw": true
+  },
+  {
+   "t": 32.686,
+   "end": 32.946,
+   "text": "fez",
+   "sw": true
+  },
+  {
+   "t": 32.946,
+   "end": 33.326,
+   "text": "proposta",
+   "sw": true
+  },
+  {
+   "t": 33.326,
+   "end": 33.896,
+   "text": "oficial",
+   "sw": true
+  },
+  {
+   "t": 33.896,
+   "end": 34.056,
+   "text": "E",
+   "sw": true
+  },
+  {
+   "t": 34.056,
+   "end": 34.341,
+   "text": "aí",
+   "sw": true
+  },
+  {
+   "t": 34.341,
+   "end": 34.521,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 34.521,
+   "end": 34.881,
+   "text": "Richarlison",
+   "sw": true
+  },
+  {
+   "t": 34.881,
+   "end": 35.441,
+   "text": "deveria",
+   "sw": true
+  },
+  {
+   "t": 35.441,
+   "end": 35.541,
+   "text": "ir",
+   "sw": true
+  },
+  {
+   "t": 35.541,
+   "end": 35.681,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 35.681,
+   "end": 35.821,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 35.821,
+   "end": 36.201,
+   "text": "United",
+   "sw": true
+  },
+  {
+   "t": 36.201,
+   "end": 36.701,
+   "text": "ou",
+   "sw": true
+  },
+  {
+   "t": 36.701,
+   "end": 37.041,
+   "text": "voltar",
+   "sw": true
+  },
+  {
+   "t": 37.041,
+   "end": 37.241,
+   "text": "para",
+   "sw": true
+  },
+  {
+   "t": 37.241,
+   "end": 37.361,
+   "text": "o",
+   "sw": true
+  },
+  {
+   "t": 37.361,
+   "end": 38.011,
+   "text": "Everton?",
+   "sw": true
+  }
+ ],
+ "duration": 38.26,
+ "ringColors": [
+  "azul",
+  "vermelho"
+ ]
+}

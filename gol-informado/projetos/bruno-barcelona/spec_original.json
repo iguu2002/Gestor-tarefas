@@ -1,0 +1,444 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "talk",
+ "noCaptions": true,
+ "duration": 72.0,
+ "scenes": [
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 0.0,
+    "kb": "in"
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 0.4,
+     "hold": 1.3,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno_capitao.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 0.6,
+     "hold": 2.5,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_united.png",
+     "t": 2.4,
+     "hold": 0.7,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 15.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2027",
+       "l": "verão na mira do Barça",
+       "hi": true
+      }
+     ],
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 6.2
+   },
+   "fx": [],
+   "trans": "laranja"
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno_cabisbaixo.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2",
+       "l": "renovações recusadas",
+       "hi": true
+      }
+     ],
+     "sub": "por causa de salário",
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 10.45
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/entrevista.mp4",
+    "start": 10.0,
+    "crop": [
+     472,
+     839,
+     20,
+     185
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno_palmas.jpg",
+    "kb": "in",
+    "box": [
+     380,
+     140,
+     330,
+     400
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Muito mais dinheiro",
+     "color": "dourado",
+     "t": 2.0,
+     "y": 1150
+    }
+   ],
+   "trans": "vermelho",
+   "riser": true
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno_bola.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_united.png",
+     "t": 0.6,
+     "hold": 1.8,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 2.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2028",
+       "l": "contrato até junho",
+       "hi": true
+      }
+     ],
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 13.0
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 9.0
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_bayern.png",
+     "t": 2.2,
+     "hold": 1.9,
+     "y": 1150,
+     "size": 280
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_psg.png",
+     "t": 2.7,
+     "hold": 1.4,
+     "y": 1150,
+     "size": 280
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_juventus.png",
+     "t": 3.4,
+     "hold": 0.7,
+     "y": 1150,
+     "size": 280
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 17.0
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_atletico.png",
+     "t": 0.1,
+     "hold": 2.6,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_milan.png",
+     "t": 1.1,
+     "hold": 1.6,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/entrevista.mp4",
+    "start": 5.0,
+    "crop": [
+     472,
+     839,
+     20,
+     185
+    ]
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_milan.png",
+     "t": 1.3,
+     "hold": 2.6,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_juventus.png",
+     "t": 1.8,
+     "hold": 2.1,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 0.85,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 16.27
+   },
+   "fx": [],
+   "trans": "laranja"
+  },
+  {
+   "dur": 5.55,
+   "bg": {
+    "type": "clip",
+    "src": "media/entrevista.mp4",
+    "start": 34.65,
+    "crop": [
+     472,
+     839,
+     20,
+     185
+    ]
+   },
+   "fx": [
+    {
+     "type": "sfx",
+     "k": "idea",
+     "t": 0.6
+    },
+    {
+     "type": "title",
+     "text": "Liga Espanhola",
+     "color": "dourado",
+     "t": 3.15,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/bruno_samp.jpg",
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "azul"
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances2.mp4",
+    "start": 13.2
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "32 anos",
+       "l": "quer seguir na Europa",
+       "hi": true
+      }
+     ],
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 1.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 3.2
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/camp_nou.mp4",
+    "start": 6.0
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 1.3,
+     "hold": 2.4,
+     "y": 1150
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/entrevista.mp4",
+    "start": 24.0,
+    "crop": [
+     472,
+     839,
+     20,
+     185
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Quem paga?",
+     "color": "dourado",
+     "t": 2.0,
+     "y": 1150
+    },
+    {
+     "type": "sfx",
+     "k": "awkward",
+     "t": 3.05
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 5.4,
+    "kb": "in"
+   },
+   "fx": []
+  }
+ ]
+}

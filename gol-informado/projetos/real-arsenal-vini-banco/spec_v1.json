@@ -1,0 +1,522 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_bellingham.mp4",
+    "start": 9.6
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 0.3,
+     "hold": 1.1,
+     "y": 1150
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "4",
+       "l": "gols em 1 tempo",
+       "hi": true
+      }
+     ],
+     "t": 1.6,
+     "y": 430
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/vini_a.mp4",
+    "start": 0.2
+   },
+   "fx": [
+    {
+     "type": "sfx",
+     "k": "awkward",
+     "t": 0.8
+    },
+    {
+     "type": "title",
+     "text": "Do banco",
+     "color": "dourado",
+     "t": 1.6,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_mbappe1.mp4",
+    "start": 7.7
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "1'26",
+       "l": "Mbappé",
+       "hi": true
+      }
+     ],
+     "t": 0.2,
+     "y": 430
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_diomande.mp4",
+    "start": 3.7
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/diomande.jpg",
+    "kb": "in",
+    "box": [
+     620,
+     210,
+     250,
+     338
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Posição do Vini",
+     "color": "dourado",
+     "t": 1.5,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_odegaard.mp4",
+    "start": 10.8
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_arsenal.png",
+     "t": 0.2,
+     "hold": 1.3,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_mbappe2.mp4",
+    "start": 4.4
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_gyokeres.mp4",
+    "start": 3.1
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_bellingham.mp4",
+    "start": 1.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "4 x 2",
+       "l": "Real Madrid",
+       "hi": true
+      }
+     ],
+     "t": 3.3,
+     "y": 430
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_odegaard.mp4",
+    "start": 17.4
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "1º",
+       "l": "time inglês da história",
+       "hi": true
+      }
+     ],
+     "t": 1.6,
+     "y": 430,
+     "sub": "4 gols no 1º tempo, em casa"
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_mbappe1.mp4",
+    "start": 16.4
+   },
+   "fx": []
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/aperto_mao.mp4",
+    "start": 6.5,
+    "crop": [
+     400,
+     711,
+     120,
+     180
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "7 anos",
+       "l": "Arteta"
+      },
+      {
+       "v": "5 meses",
+       "l": "Mourinho",
+       "hi": true
+      }
+     ],
+     "t": 2.6,
+     "y": 430
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/mourinho_serio.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Desculpa pronta",
+     "color": "vermelho",
+     "t": 1.0,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe_aceno.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "4 no 1º tempo",
+     "color": "dourado",
+     "t": 0.7,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/vini_a.mp4",
+    "start": 5.6
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "90 min",
+       "l": "no banco",
+       "hi": true
+      }
+     ],
+     "t": 2.3,
+     "y": 430
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/mourinho.jpg",
+    "kb": "in",
+    "box": [
+     530,
+     280,
+     270,
+     320
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3,
+     "target": "box"
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/vini_b.mp4",
+    "start": 0.3
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Empatado? Entrava",
+     "color": "dourado",
+     "t": 0.9,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_diomande.mp4",
+    "start": 8.6
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sem espaço",
+     "color": "vermelho",
+     "t": 1.0,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/vini_b.mp4",
+    "start": 9.0
+   },
+   "fx": [
+    {
+     "type": "sfx",
+     "k": "idea",
+     "t": 1.8
+    },
+    {
+     "type": "title",
+     "text": "Elogiou quem?",
+     "color": "dourado",
+     "t": 1.3,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/dio_a.mp4",
+    "start": 0.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Trabalho defensivo",
+     "color": "dourado",
+     "t": 1.4,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_peito.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_arsenal.png",
+     "t": 1.0,
+     "hold": 1.2,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Quase no Arsenal",
+     "color": "dourado",
+     "t": 2.4,
+     "y": 1150
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/dio_a.mp4",
+    "start": 9.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Ponta esquerda",
+     "color": "dourado",
+     "t": 1.6,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/mbappe_bracos.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 0.3,
+     "hold": 1.2,
+     "y": 1150
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "6/6",
+       "l": "vitórias na Champions",
+       "hi": true
+      }
+     ],
+     "t": 1.8,
+     "y": 430,
+     "sub": "Oitavas garantidas"
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/cabisbaixo.mp4",
+    "start": 0.3,
+    "crop": [
+     520,
+     924,
+     28,
+     80
+    ]
+   },
+   "fx": [
+    {
+     "type": "sfx",
+     "k": "awkward",
+     "t": 2.2
+    },
+    {
+     "type": "title",
+     "text": "No banco",
+     "color": "vermelho",
+     "t": 2.0,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/mourinho_lingua.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 0.3,
+     "hold": 0.9,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Com ou sem?",
+     "color": "dourado",
+     "t": 1.6,
+     "y": 1150
+    }
+   ]
+  }
+ ]
+}

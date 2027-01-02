@@ -1,0 +1,341 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "flash_cam",
+ "flashSfxVol": 1.6,
+ "scenes": [
+  {
+   "dur": 6.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/v4.mp4",
+    "start": 0.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Nunca esteve tão perto",
+     "t": 4.6,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/j_bola.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_nassr.png",
+     "t": 1.8,
+     "hold": 1.6,
+     "y": 1150
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/v5.mp4",
+    "start": 1.5
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "16",
+       "l": "anos",
+       "hi": true
+      }
+     ],
+     "t": 2.6,
+     "y": 300
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 6.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/v4.mp4",
+    "start": 22.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€300 mil",
+       "l": "salário por ano",
+       "hi": true
+      },
+      {
+       "v": "+€150 mil",
+       "l": "bônus"
+      }
+     ],
+     "t": 2.2,
+     "y": 300
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 4.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/j_azul.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "≈ €900 mil",
+       "l": "por ano",
+       "hi": true
+      }
+     ],
+     "t": 2.6,
+     "y": 1500
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/j_treino.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Fim de novembro",
+     "t": 1.4,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 3.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Do lado do pai",
+     "t": 1.5,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/v3.mp4",
+    "start": 9.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Gols no sub-17",
+     "t": 1.6,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/j_portugal.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Portugal sub-17",
+     "t": 0.6,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/j_frente.jpg",
+    "kb": "in",
+    "box": [
+     640,
+     370,
+     200,
+     230
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3,
+     "target": "box"
+    },
+    {
+     "type": "title",
+     "text": "Ainda falta assinar",
+     "t": 2.8,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/v5.mp4",
+    "start": 8.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Liga saudita",
+     "t": 3.2,
+     "y": 250,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 7.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/cr7_sporting.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_sporting.png",
+     "t": 3.2,
+     "hold": 1.3,
+     "y": 1150
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "17",
+       "l": "o pai"
+      },
+      {
+       "v": "16",
+       "l": "o filho",
+       "hi": true
+      }
+     ],
+     "t": 4.6,
+     "y": 1500
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 5.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 3.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "41",
+       "l": "anos"
+      },
+      {
+       "v": "2027",
+       "l": "contrato",
+       "hi": true
+      }
+     ],
+     "t": 4.0,
+     "y": 1500
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 8.3
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Janela aberta",
+     "t": 1.5,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.76,
+   "bg": {
+    "type": "photo",
+    "src": "media/pai_filho.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Pai e filho juntos?",
+     "t": 0.6,
+     "y": 1300,
+     "color": "amarelo"
+    }
+   ],
+   "trans": "azul"
+  }
+ ]
+}

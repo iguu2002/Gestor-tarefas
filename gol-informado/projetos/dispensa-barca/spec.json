@@ -1,0 +1,1060 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "oneLineTitles": true,
+ "flashSfx": "idea",
+ "flashSfxVol": 1.4,
+ "scenes": [
+  {
+   "dur": 0.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/balde1.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.08,
+     0.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LISTA DE DISPENSA",
+     "t": 0.05,
+     "y": 1380,
+     "x": 150,
+     "rot": -4,
+     "size": 64,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 0.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/kounde2.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.08,
+     0.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LISTA DE DISPENSA",
+     "t": 0.0,
+     "y": 1380,
+     "x": 150,
+     "rot": -4,
+     "size": 64,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 0.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/frenkie2.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.08,
+     0.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LISTA DE DISPENSA",
+     "t": 0.0,
+     "y": 1380,
+     "x": 150,
+     "rot": -4,
+     "size": 64,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 0.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/olmo2.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.08,
+     0.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LISTA DE DISPENSA",
+     "t": 0.0,
+     "y": 1380,
+     "x": 150,
+     "rot": -4,
+     "size": 64,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/flick1.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     3.2
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "TEM TITULAR",
+     "t": 1.1,
+     "y": 1350,
+     "x": 348,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "DO FLICK NA LISTA",
+     "t": 2.0,
+     "y": 1440,
+     "x": 244,
+     "rot": 3,
+     "size": 60,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/flick2.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "O BARÇA QUER REFORÇO",
+     "t": 1.3,
+     "y": 1350,
+     "x": 215,
+     "rot": -4,
+     "size": 56,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/deco1.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     3.9
+    ],
+    "box": [
+     470,
+     360,
+     530,
+     700
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.2,
+     "target": "box",
+     "hold": 3.6
+    },
+    {
+     "type": "tag",
+     "text": "DECO",
+     "t": 0.3,
+     "y": 1350,
+     "x": 420,
+     "rot": -4,
+     "size": 68,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "PRA ALGUÉM CHEGAR",
+     "t": 1.6,
+     "y": 1440,
+     "x": 263,
+     "rot": 3,
+     "size": 56,
+     "bg": "#FFFFFF",
+     "until": 2.7
+    },
+    {
+     "type": "tag",
+     "text": "ALGUÉM TEM QUE SAIR",
+     "t": 2.7,
+     "y": 1440,
+     "x": 231,
+     "rot": 3,
+     "size": 56,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/balde2.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.7
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "A lista",
+     "t": 0.1,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150,
+     "until": 1.2
+    },
+    {
+     "type": "tag",
+     "text": "1º • BALDE",
+     "t": 1.5,
+     "y": 1350,
+     "x": 342,
+     "rot": -4,
+     "size": 68,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/blance.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LATERAL • 23 ANOS",
+     "t": 0.1,
+     "y": 1350,
+     "x": 244,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "JÓIA DA BASE",
+     "t": 2.6,
+     "y": 1440,
+     "x": 331,
+     "rot": 3,
+     "size": 60,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/bparado.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "O PRÓPRIO DECO ADMITIU",
+     "t": 0.6,
+     "y": 1350,
+     "x": 195,
+     "rot": -4,
+     "size": 54,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/bmao.mp4",
+    "start": 0.3,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "NEM 1ª OPÇÃO",
+     "t": 0.0,
+     "y": 1350,
+     "x": 331,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "NEM 2ª",
+     "t": 0.9,
+     "y": 1440,
+     "x": 428,
+     "rot": 3,
+     "size": 64,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/bdrible.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "IMPRENSA ESPANHOLA",
+     "t": 0.3,
+     "y": 1350,
+     "x": 226,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF",
+     "until": 3.2
+    },
+    {
+     "type": "number",
+     "text": "€40 mi",
+     "sub": "propostas a partir de",
+     "t": 3.3,
+     "y": 560,
+     "cash": true
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/bcostas.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "JORGE MENDES",
+     "t": 1.8,
+     "y": 1350,
+     "x": 310,
+     "rot": -4,
+     "size": 66,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "EMPRESÁRIO",
+     "t": 0.5,
+     "y": 1440,
+     "x": 377,
+     "rot": 3,
+     "size": 56,
+     "bg": "#E8233F",
+     "until": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/bchao.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "JÁ OFERECE O BALDE",
+     "t": 0.2,
+     "y": 1350,
+     "x": 247,
+     "rot": -4,
+     "size": 56,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/blance.mp4",
+    "start": 5.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "INGLATERRA • ALEMANHA • ITÁLIA",
+     "t": 0.0,
+     "y": 1350,
+     "x": 139,
+     "rot": -4,
+     "size": 46,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_united.png",
+     "t": 0.1,
+     "x": 200,
+     "h": 320,
+     "yb": 720
+    },
+    {
+     "type": "cutout",
+     "src": "media/escudo_juventus_w.png",
+     "t": 0.7,
+     "x": 540,
+     "h": 320,
+     "yb": 720
+    },
+    {
+     "type": "cutout",
+     "src": "media/escudo_roma.png",
+     "t": 1.2,
+     "x": 880,
+     "h": 320,
+     "yb": 720
+    },
+    {
+     "type": "tag",
+     "text": "TÃO DE OLHO",
+     "t": 1.6,
+     "y": 1350,
+     "x": 335,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/kounde1.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.9
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "2º • KOUNDÉ",
+     "t": 1.0,
+     "y": 1350,
+     "x": 323,
+     "rot": -4,
+     "size": 68,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "TITULAR",
+     "t": 2.2,
+     "y": 1440,
+     "x": 410,
+     "rot": 3,
+     "size": 64,
+     "bg": "#E8233F"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_united.png",
+     "t": 0.4,
+     "x": 330,
+     "h": 400,
+     "yb": 720
+    },
+    {
+     "type": "cutout",
+     "src": "media/escudo_chelsea.png",
+     "t": 1.6,
+     "x": 750,
+     "h": 400,
+     "yb": 720
+    },
+    {
+     "type": "tag",
+     "text": "RONDANDO",
+     "t": 1.9,
+     "y": 1350,
+     "x": 386,
+     "rot": -4,
+     "size": 66,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/kounde3.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SAIR AGORA?",
+     "t": 0.2,
+     "y": 1350,
+     "x": 348,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF",
+     "until": 1.1
+    },
+    {
+     "type": "tag",
+     "text": "SÓ COM PROPOSTA MUITO ALTA",
+     "t": 1.2,
+     "y": 1440,
+     "x": 178,
+     "rot": 3,
+     "size": 48,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/frenkie1.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.9
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "3º • FRENKIE DE JONG",
+     "t": 0.8,
+     "y": 1350,
+     "x": 203,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "NÃO É BOLA",
+     "t": 2.5,
+     "y": 1440,
+     "x": 366,
+     "rot": 3,
+     "size": 60,
+     "bg": "#E8233F"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/frenkie3.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     5.8
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "É SALÁRIO",
+     "t": 0.6,
+     "y": 1350,
+     "x": 372,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "UM DOS MAIS CAROS",
+     "t": 2.0,
+     "y": 1440,
+     "x": 263,
+     "rot": 3,
+     "size": 56,
+     "bg": "#E8233F",
+     "until": 4.1
+    },
+    {
+     "type": "tag",
+     "text": "FOLHA SUFOCADA",
+     "t": 4.4,
+     "y": 1440,
+     "x": 312,
+     "rot": 3,
+     "size": 56,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/olmo1.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.4
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "4º • DANI OLMO",
+     "t": 1.4,
+     "y": 1350,
+     "x": 280,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/olA.mp4",
+    "start": 0.4,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "transfer",
+     "t": 0.3,
+     "y": 560,
+     "size": 260,
+     "arc": 260,
+     "value": "até €90 mi",
+     "sub": "proposta do Bayern",
+     "from": "media/escudo_barcelona.png",
+     "to": "media/escudo_bayern.png"
+    },
+    {
+     "type": "tag",
+     "text": "BAYERN DE OLHO",
+     "t": 0.4,
+     "y": 1440,
+     "x": 296,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/olB.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ELE NÃO QUER SAIR",
+     "t": 0.8,
+     "y": 1350,
+     "x": 254,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "NO MEIO DA TEMPORADA",
+     "t": 1.8,
+     "y": 1440,
+     "x": 238,
+     "rot": 3,
+     "size": 52,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/fermin1.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     3.2
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "O que mais dói",
+     "t": 0.2,
+     "anim": "glitch",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 120,
+     "until": 1.6
+    },
+    {
+     "type": "tag",
+     "text": "FERMÍN LÓPEZ",
+     "t": 1.9,
+     "y": 1350,
+     "x": 310,
+     "rot": -4,
+     "size": 66,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/ferminC.mp4",
+    "start": 8.5,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_chelsea.png",
+     "t": 0.1,
+     "x": 540,
+     "h": 340,
+     "yb": 600
+    },
+    {
+     "type": "number",
+     "text": "€40 mi",
+     "sub": "proposta do Chelsea",
+     "t": 0.8,
+     "y": 720,
+     "cash": true,
+     "scale": 1.4
+    },
+    {
+     "type": "tag",
+     "text": "LEVOU UM NÃO",
+     "t": 2.3,
+     "y": 1440,
+     "x": 331,
+     "rot": 3,
+     "size": 60,
+     "bg": "#E8233F",
+     "until": 3.6
+    },
+    {
+     "type": "tag",
+     "text": "AGORA QUER VOLTAR",
+     "t": 3.7,
+     "y": 1440,
+     "x": 263,
+     "rot": 3,
+     "size": 56,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/ferminC.mp4",
+    "start": 14.7,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "O BARÇA SEGURA",
+     "t": 0.3,
+     "y": 1350,
+     "x": 288,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/araujo2.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     3.1
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ARAÚJO",
+     "t": 1.0,
+     "y": 1350,
+     "x": 380,
+     "rot": -4,
+     "size": 68,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "EMPRESTADO AO LIVERPOOL",
+     "t": 2.0,
+     "y": 1440,
+     "x": 206,
+     "rot": 3,
+     "size": 50,
+     "bg": "#E8233F"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 1.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/araujo1.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     1.5
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SE O LIVERPOOL COMPRAR",
+     "t": 0.1,
+     "y": 1350,
+     "x": 208,
+     "rot": -4,
+     "size": 52,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/deco2.jpg",
+    "kb": "none",
+    "slide": [
+     0.05,
+     -0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "DECO BRINCOU",
+     "t": 0.1,
+     "y": 1350,
+     "x": 331,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF",
+     "until": 0.9
+    },
+    {
+     "type": "tag",
+     "text": "UM DINHEIRINHO",
+     "t": 1.0,
+     "y": 1350,
+     "x": 296,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "NÃO CAIRIA MAL",
+     "t": 1.5,
+     "y": 1440,
+     "x": 304,
+     "rot": 3,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_barcelona.png",
+     "t": 0.1,
+     "x": 540,
+     "h": 420,
+     "yb": 720
+    },
+    {
+     "type": "title",
+     "text": "Vender pra contratar",
+     "t": 1.2,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 96
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 6.35,
+   "bg": {
+    "type": "photo",
+    "src": "media/balde3.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     6.35
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "QUEM VOCÊ MANDA EMBORA?",
+     "t": 1.0,
+     "y": 1350,
+     "x": 206,
+     "rot": -4,
+     "size": 50,
+     "bg": "#FFFFFF",
+     "until": 3.8
+    },
+    {
+     "type": "tag",
+     "text": "E QUEM NÃO PODE SAIR?",
+     "t": 3.8,
+     "y": 1440,
+     "x": 223,
+     "rot": 3,
+     "size": 52,
+     "bg": "#E8233F",
+     "until": 5.6
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 5.7,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
+    }
+   ]
+  }
+ ]
+}

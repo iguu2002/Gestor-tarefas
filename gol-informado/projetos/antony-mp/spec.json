@@ -1,0 +1,446 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "flashSfx": "idea",
+ "flashSfxVol": 1.0,
+ "scenes": [
+  {
+   "dur": 3.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/a_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Denúncia do MP",
+     "t": 1.5,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 8.0,
+    "speed": 0.7
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Fora do futebol",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/bgA.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Apresentada na sexta",
+     "t": 0.4,
+     "y": 960,
+     "color": "amarelo",
+     "until": 3.9
+    },
+    {
+     "type": "title",
+     "text": "Relação com a ex",
+     "t": 4.1,
+     "y": 960,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/bgB.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2021 – 2023",
+       "l": "período citado"
+      }
+     ],
+     "t": 1.9,
+     "y": 820,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 6.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/bgC.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "3 acusações",
+     "t": 1.2,
+     "y": 960,
+     "color": "amarelo",
+     "until": 2.7
+    },
+    {
+     "type": "title",
+     "text": "Psicológica",
+     "t": 3.0,
+     "y": 960,
+     "color": "amarelo",
+     "until": 4.6
+    },
+    {
+     "type": "title",
+     "text": "2 de lesão corporal",
+     "t": 4.8,
+     "y": 960,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/a_united.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Manchester, 2023",
+     "t": 2.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/bgD.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "R$ 50 mil",
+       "l": "indenização mínima pedida"
+      }
+     ],
+     "t": 2.0,
+     "y": 820,
+     "cash": false,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 4.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 13.0,
+    "speed": 0.82
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Ainda não é réu",
+     "t": 2.6,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/bgE.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Denúncia = pedido",
+     "t": 0.6,
+     "y": 960,
+     "color": "amarelo",
+     "until": 2.2
+    },
+    {
+     "type": "title",
+     "text": "Justiça decide",
+     "t": 2.4,
+     "y": 960,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 13.5,
+    "speed": 0.42
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Se aceitar: processo",
+     "t": 0.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/bgF.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Parte arquivada",
+     "t": 2.0,
+     "y": 960,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/bgA2.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Prescrição pedida",
+     "t": 0.4,
+     "y": 960,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/a_selecao.jpg"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Caso de 2023",
+     "t": 1.4,
+     "y": 1500,
+     "color": "amarelo",
+     "until": 4.2
+    },
+    {
+     "type": "title",
+     "text": "Cortado da Seleção",
+     "t": 4.4,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/card_united.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Afastado no United",
+     "t": 0.2,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/bgG.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2024",
+       "l": "inquérito encerrado sem indiciamento"
+      }
+     ],
+     "t": 0.3,
+     "y": 820,
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/bgH.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Agora: MP levou à Justiça",
+     "t": 1.0,
+     "y": 960,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/a_agua.jpg"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_betis.png",
+     "t": 2.8,
+     "hold": 1.8,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Segue no Betis",
+     "t": 3.0,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 17.5,
+    "speed": 0.62
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Ele nega",
+     "t": 0.5,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 19.6,
+    "speed": 0.8
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Decisão da Justiça",
+     "t": 0.3,
+     "y": 1500,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/bgI.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Carreira pode mudar",
+     "t": 1.6,
+     "y": 960,
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 6.19,
+   "bg": {
+    "type": "photo",
+    "src": "media/bgJ.jpg",
+    "kb": "none"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Clube deveria se posicionar?",
+     "t": 0.3,
+     "y": 960,
+     "color": "amarelo",
+     "until": 3.7
+    },
+    {
+     "type": "title",
+     "text": "Comente com respeito",
+     "t": 3.9,
+     "y": 960,
+     "color": "amarelo"
+    }
+   ]
+  }
+ ]
+}

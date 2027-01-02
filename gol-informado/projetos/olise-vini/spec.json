@@ -1,0 +1,415 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 1.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/olise_c.mp4",
+    "start": 58.3
+   },
+   "fx": []
+  },
+  {
+   "dur": 1.212,
+   "bg": {
+    "type": "clip",
+    "src": "media/olise_b.mp4",
+    "start": 15.588,
+    "crop": [
+     460,
+     818,
+     58,
+     206
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.828,
+   "bg": {
+    "type": "clip",
+    "src": "media/olise_b.mp4",
+    "start": 2.772,
+    "crop": [
+     460,
+     818,
+     58,
+     206
+    ]
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 1.4,
+     "hold": 1.5,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 1.279,
+   "bg": {
+    "type": "clip",
+    "src": "media/cabisbaixo.mp4",
+    "start": 0.621,
+    "crop": [
+     520,
+     924,
+     28,
+     80
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.179,
+   "bg": {
+    "type": "photo",
+    "src": "media/olise_shh.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_bayern.png",
+     "t": 0.6,
+     "hold": 1.6,
+     "y": 1150
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 5.25,
+   "bg": {
+    "type": "clip",
+    "src": "media/olise_c.mp4",
+    "start": 0.15
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "19",
+       "l": "assistências · líder da Bundesliga",
+       "hi": true
+      }
+     ],
+     "y": 1150,
+     "t": 2.373
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/olise_c.mp4",
+    "start": 10.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "30+",
+       "l": "assistências na temporada",
+       "hi": true
+      }
+     ],
+     "y": 1150,
+     "t": 1.8
+    }
+   ]
+  },
+  {
+   "dur": 2.924,
+   "bg": {
+    "type": "photo",
+    "src": "media/messi.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Recorde de 2012",
+     "color": "dourado",
+     "t": 1.0,
+     "y": 1150
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.014,
+   "bg": {
+    "type": "clip",
+    "src": "media/olise_a.mp4",
+    "start": 5.086,
+    "crop": [
+     460,
+     818,
+     58,
+     206
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€300 mi",
+       "l": "nem assim o Bayern vende",
+       "hi": true
+      }
+     ],
+     "y": 430,
+     "t": 3.505
+    }
+   ]
+  },
+  {
+   "dur": 4.272,
+   "bg": {
+    "type": "photo",
+    "src": "media/olise_bola.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2032",
+       "l": "proposta de renovação do Bayern",
+       "hi": true
+      }
+     ],
+     "y": 1150,
+     "t": 2.072
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.072,
+   "bg": {
+    "type": "photo",
+    "src": "media/olise_palmas.jpg",
+    "kb": "in",
+    "box": [
+     560,
+     320,
+     320,
+     400
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.1,
+     "target": "box"
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 2.453,
+   "bg": {
+    "type": "photo",
+    "src": "media/olise_agasalho.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 1.6,
+     "hold": 0.9,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 4.293,
+   "bg": {
+    "type": "photo",
+    "src": "media/florentino.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Prioridade",
+     "color": "dourado",
+     "t": 1.753,
+     "y": 1150
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.592,
+   "bg": {
+    "type": "clip",
+    "src": "media/olise_c.mp4",
+    "start": 44.408
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Ponta direita",
+     "color": "dourado",
+     "t": 1.167,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.101,
+   "bg": {
+    "type": "clip",
+    "src": "media/dio_b.mp4",
+    "start": 6.099
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Diomande na esquerda",
+     "color": "dourado",
+     "t": 0.315,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.854,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_aplaude.jpg",
+    "kb": "in",
+    "box": [
+     580,
+     440,
+     350,
+     400
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "O sacrifício",
+     "color": "dourado",
+     "t": 0.932,
+     "y": 1150
+    },
+    {
+     "type": "sfx",
+     "k": "awkward",
+     "t": 0.732
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 4.416,
+   "bg": {
+    "type": "photo",
+    "src": "media/vini_hilal.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_hilal.png",
+     "t": 2.016,
+     "hold": 2.0,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 4.331,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_vini2.mp4",
+    "start": 12.869
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€150 mi",
+       "l": "o preço do Vini, segundo Pedrerol",
+       "hi": true
+      }
+     ],
+     "y": 1150,
+     "t": 2.326
+    }
+   ]
+  },
+  {
+   "dur": 5.268,
+   "bg": {
+    "type": "clip",
+    "src": "media/olise_b.mp4",
+    "start": 6.432,
+    "crop": [
+     460,
+     818,
+     58,
+     206
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Substituto escolhido",
+     "color": "dourado",
+     "t": 3.333,
+     "y": 1150
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.856,
+   "bg": {
+    "type": "clip",
+    "src": "media/gol_vini.mp4",
+    "start": 3.244,
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_real.png",
+     "t": 0.188,
+     "hold": 0.9,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Trocaria?",
+     "color": "dourado",
+     "t": 1.456,
+     "y": 1150
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColor": "vermelho",
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "where_the_trap_is",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 2.008,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_penalti.mp4",
+    "start": 0.292,
+    "hd": true,
+    "kb": "out"
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.968,
+   "bg": {
+    "type": "photo",
+    "src": "media/yuri_ouvido.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "dur": 5.955,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_penalti.mp4",
+    "start": 12.344,
+    "hd": true,
+    "speed": 0.87,
+    "cropX": 0.12
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "t": 3.201,
+     "src": "media/escudo_westham.png",
+     "hold": 0.7
+    },
+    {
+     "type": "sticker",
+     "t": 4.001,
+     "src": "media/escudo_atalanta.png",
+     "hold": 1.4
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 3.27,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_ruins.mp4",
+    "start": 8.252,
+    "hd": true,
+    "speed": 0.4,
+    "crop": [
+     576,
+     576,
+     0,
+     226
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.6,
+     "items": [
+      {
+       "v": "4",
+       "l": "Meses de atraso",
+       "hi": true
+      }
+     ],
+     "sub": "direito de imagem"
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 5.693,
+   "bg": {
+    "type": "clip",
+    "src": "media/torcida.mp4",
+    "start": 1.557,
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 5.461,
+   "bg": {
+    "type": "photo",
+    "src": "media/yuri_serio.jpg",
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.374,
+     "text": "11 de dezembro",
+     "color": "laranja"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 7.059,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_penalti.mp4",
+    "start": 3.141,
+    "hd": true
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.09,
+   "bg": {
+    "type": "photo",
+    "src": "media/yuri_beijo.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.651,
+     "text": "Fim de ciclo",
+     "color": "vermelho"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 1.781,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_ruins.mp4",
+    "start": 2.869,
+    "hd": true,
+    "crop": [
+     576,
+     576,
+     0,
+     226
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.018,
+     "text": "Bagre?",
+     "color": "amarelo"
+    }
+   ]
+  },
+  {
+   "dur": 2.903,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_penalti.mp4",
+    "start": 18.547,
+    "hd": true,
+    "cropX": 0.05
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.529,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_penalti.mp4",
+    "start": 21.815,
+    "hd": true,
+    "speed": 0.85
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.5,
+     "items": [
+      {
+       "v": "79+",
+       "l": "Gols pelo Timão",
+       "hi": true
+      },
+      {
+       "v": "2024",
+       "l": "Artilheiro do BR"
+      }
+     ]
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 4.058,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_ruins.mp4",
+    "start": 13.692,
+    "hd": true,
+    "crop": [
+     576,
+     576,
+     0,
+     226
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 1.608,
+     "items": [
+      {
+       "v": "40",
+       "l": "Jogos"
+      },
+      {
+       "v": "11",
+       "l": "Gols",
+       "hi": true
+      },
+      {
+       "v": "5",
+       "l": "Assist."
+      }
+     ],
+     "sub": "em 2026"
+    }
+   ]
+  },
+  {
+   "dur": 3.404,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_ruins.mp4",
+    "start": 18.896,
+    "hd": true,
+    "crop": [
+     576,
+     576,
+     0,
+     226
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 5.606,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_penalti.mp4",
+    "start": 26.394,
+    "hd": true,
+    "cropX": 0.7,
+    "delogo": [
+     492,
+     546,
+     80,
+     26
+    ]
+   },
+   "fx": [],
+   "trans": "laranja"
+  },
+  {
+   "dur": 4.954,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_pedalada.mp4",
+    "start": 0.396,
+    "hd": true
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 4.172,
+     "text": "Máquina de gol",
+     "color": "azul"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.055,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_pedalada.mp4",
+    "start": 13.152,
+    "hd": true,
+    "speed": 0.44
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.198,
+     "text": "Seleção",
+     "color": "verde"
+    }
+   ]
+  },
+  {
+   "dur": 4.69,
+   "bg": {
+    "type": "clip",
+    "src": "media/yuri_pedalada.mp4",
+    "start": 7.29,
+    "hd": true
+   },
+   "fx": [],
+   "trans": "vermelho"
+  }
+ ]
+}

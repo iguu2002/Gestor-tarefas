@@ -1,0 +1,359 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "scenes": [
+  {
+   "dur": 4.9,
+   "bg": {
+    "type": "clip",
+    "src": "media/apresentacao.mp4",
+    "start": 64.0,
+    "cropX": 0.47
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_chelsea.png",
+     "t": 3.1,
+     "hold": 1.5,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/k_serio.jpg",
+    "kb": "in",
+    "box": [
+     518,
+     230,
+     352,
+     490
+    ]
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_chelsea.png",
+     "t": 1.3,
+     "hold": 1.3,
+     "y": 1150
+    },
+    {
+     "type": "circle",
+     "t": 3.3,
+     "target": "box"
+    }
+   ]
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/k_bola.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_sevilla.png",
+     "t": 2.2,
+     "hold": 1.0,
+     "y": 1150
+    },
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "£55 mi",
+       "l": "proposta do Chelsea",
+       "hi": true
+      }
+     ],
+     "t": 3.2,
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/apresentacao.mp4",
+    "start": 22.0,
+    "cropX": [
+     0.47,
+     0.58
+    ]
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 0.6,
+     "hold": 1.4,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Chupando o dedo",
+     "color": "vermelho",
+     "t": 3.3,
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 37.0,
+    "speed": 0.68
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_chelsea.png",
+     "t": 2.0,
+     "hold": 1.8,
+     "y": 1150
+    },
+    {
+     "type": "sticker",
+     "src": "media/escudo_united.png",
+     "t": 2.6,
+     "hold": 1.2,
+     "y": 1150
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/xabi.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Xabi Alonso",
+     "color": "dourado",
+     "t": 0.9,
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 5.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/k_grito.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Aberto",
+     "color": "dourado",
+     "t": 3.9,
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 5.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/k_grito2.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "2030",
+       "l": "contrato",
+       "hi": true
+      }
+     ],
+     "t": 3.7,
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/flick.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Perdeu espaço",
+     "color": "vermelho",
+     "t": 1.4,
+     "y": 1250
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/k_banco.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "3",
+       "l": "jogos como titular na LaLiga",
+       "hi": true
+      }
+     ],
+     "t": 1.9,
+     "y": 150
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 32.1,
+    "speed": 1.05
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€1 bilhão",
+       "l": "cláusula",
+       "hi": true
+      }
+     ],
+     "t": 3.2,
+     "y": 430
+    }
+   ]
+  },
+  {
+   "dur": 4.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 42.95,
+    "speed": 0.98
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "€50–60 mi",
+       "l": "preço em janeiro",
+       "hi": true
+      }
+     ],
+     "t": 1.3,
+     "y": 430
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/apresentacao.mp4",
+    "start": 27.0,
+    "cropX": [
+     0.62,
+     0.51
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Só com substituto",
+     "color": "dourado",
+     "t": 2.3,
+     "y": 300
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 10.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Vira reforço",
+     "color": "dourado",
+     "t": 1.6,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 5.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 47.5
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_chelsea.png",
+     "t": 3.9,
+     "hold": 1.3,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 55.5
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Vende?",
+     "color": "vermelho",
+     "t": 0.4,
+     "y": 1300
+    }
+   ]
+  }
+ ]
+}

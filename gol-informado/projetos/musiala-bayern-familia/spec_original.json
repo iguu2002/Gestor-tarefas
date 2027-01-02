@@ -1,0 +1,227 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado",
+  "branco"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.mp3",
+ "music": "alias",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/musiala_desmaio.mp4",
+    "start": 9.0,
+    "kb": "out",
+    "zoom": [
+     1.5,
+     1.6
+    ],
+    "zoomAt": [
+     540,
+     1500
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 1.6,
+     "text": "TRAIÇÃO",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1250
+    },
+    {
+     "type": "sfx",
+     "t": 1.65,
+     "k": "vineboom"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/musiala_desmaio.mp4",
+    "start": 1.0,
+    "zoom": [
+     1.9,
+     2.1
+    ],
+    "zoomAt": [
+     400,
+     280
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "panel",
+    "img": "media/escudo_bayern.png",
+    "imgW": 440,
+    "y": 820
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.0,
+     "text": "SALÁRIO",
+     "font": "black",
+     "color": "vermelho",
+     "y": 1250
+    }
+   ],
+   "riser": true
+  },
+  {
+   "dur": 6.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/musiala_close.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.4
+    },
+    {
+     "type": "title",
+     "t": 3.9,
+     "text": "NEUROLÓGICA",
+     "font": "black",
+     "color": "dourado",
+     "y": 1350
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/rummenigge.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 1.3
+    }
+   ]
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/musiala_serio.jpg"
+   },
+   "fx": [
+    {
+     "type": "number",
+     "t": 0.8,
+     "text": "≈ €25 MI POR ANO",
+     "y": 1300,
+     "size": 112
+    }
+   ]
+  },
+  {
+   "dur": 5.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/carvajal_aplaude.jpg"
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.4
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/abidal_taca.jpg",
+    "zoom": [
+     1.5,
+     1.6
+    ],
+    "zoomAt": [
+     980,
+     600
+    ]
+   },
+   "fx": []
+  },
+  {
+   "dur": 5.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/abidal_taca.jpg",
+    "kb": "out"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 3.2,
+     "text": "CAPITÃO",
+     "font": "black",
+     "color": "azul",
+     "y": 1450
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/musiala_desmaio.mp4",
+    "start": 15.0,
+    "zoom": [
+     1.5,
+     1.6
+    ],
+    "zoomAt": [
+     540,
+     1550
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "t": 0.3,
+     "text": "FAMÍLIA",
+     "font": "black",
+     "color": "dourado",
+     "y": 600
+    },
+    {
+     "type": "title",
+     "t": 2.8,
+     "text": "INVESTIMENTO",
+     "font": "black",
+     "color": "vermelho",
+     "y": 600
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/musiala_aponta.jpg",
+    "kb": "in"
+   },
+   "fx": [],
+   "trans": "amarelo"
+  }
+ ]
+}

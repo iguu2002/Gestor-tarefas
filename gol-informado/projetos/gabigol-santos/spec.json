@@ -1,0 +1,697 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "oneLineTitles": true,
+ "flashSfx": "awkward",
+ "flashSfxVol": 1.0,
+ "scenes": [
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 4.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "GABIGOL",
+     "t": 0.3,
+     "y": 1350,
+     "x": 397,
+     "rot": -4,
+     "size": 70,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/g_flex.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.8
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "NO SANTOS",
+     "t": 0.0,
+     "y": 1350,
+     "x": 372,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "ATÉ O FIM DE 2027",
+     "t": 0.9,
+     "y": 1440,
+     "x": 254,
+     "rot": 3,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 29.5,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Compra obrigatória",
+     "t": 1.5,
+     "anim": "glitch",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 104,
+     "until": 3.0
+    },
+    {
+     "type": "tag",
+     "text": "BEM CARA PRO PEIXE",
+     "t": 3.1,
+     "y": 1440,
+     "x": 247,
+     "rot": 3,
+     "size": 56,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "transfer",
+     "t": 0.3,
+     "y": 560,
+     "size": 260,
+     "arc": 260,
+     "value": "Novo empréstimo",
+     "sub": "segundo a imprensa",
+     "from": "media/escudo_cruzeiro.png",
+     "to": "media/escudo_santos.png"
+    },
+    {
+     "type": "tag",
+     "text": "SANTOS E CRUZEIRO",
+     "t": 1.4,
+     "y": 1440,
+     "x": 263,
+     "rot": -4,
+     "size": 56,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/c_orelha.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SEM ANÚNCIO OFICIAL",
+     "t": 0.0,
+     "y": 1350,
+     "x": 231,
+     "rot": -4,
+     "size": 56,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/g_sorri.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     3.2
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "VÍNCULO ATUAL",
+     "t": 0.0,
+     "y": 1350,
+     "x": 321,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF",
+     "until": 1.6
+    },
+    {
+     "type": "tag",
+     "text": "ACABA EM 31/12",
+     "t": 1.7,
+     "y": 1440,
+     "x": 296,
+     "rot": 3,
+     "size": 60,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "O SANTOS ASSUME SOZINHO",
+     "t": 1.6,
+     "y": 1350,
+     "x": 206,
+     "rot": -4,
+     "size": 50,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/g_anda.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     5.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "R$ 3 mi",
+     "sub": "por mês • salário + luvas",
+     "t": 1.6,
+     "y": 560,
+     "cash": true
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 12.5,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "€5 mi",
+     "sub": "≈ R$ 30,3 milhões",
+     "t": 1.2,
+     "y": 560,
+     "cash": true
+    },
+    {
+     "type": "tag",
+     "text": "PRA COMPRAR",
+     "t": 0.2,
+     "y": 1440,
+     "x": 348,
+     "rot": 3,
+     "size": 60,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/g_lance.jpg",
+    "kb": "none",
+    "slide": [
+     0.05,
+     -0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "60%",
+     "sub": "dos jogos de 2027",
+     "t": 1.4,
+     "y": 560,
+     "cash": false
+    },
+    {
+     "type": "tag",
+     "text": "A CONDIÇÃO",
+     "t": 0.1,
+     "y": 1440,
+     "x": 366,
+     "rot": 3,
+     "size": 60,
+     "bg": "#E8233F",
+     "until": 1.3
+    }
+   ]
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/g_olhos.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     3.4
+    ],
+    "box": [
+     520,
+     420,
+     300,
+     400
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.2,
+     "target": "box",
+     "hold": 3.1
+    },
+    {
+     "type": "title",
+     "text": "O detalhe",
+     "t": 0.3,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 130,
+     "until": 1.6
+    },
+    {
+     "type": "tag",
+     "text": "QUE NINGUÉM TÁ VENDO",
+     "t": 1.8,
+     "y": 1440,
+     "x": 238,
+     "rot": 3,
+     "size": 52,
+     "bg": "#E8233F"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/v1.mp4",
+    "start": 8.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PARECE PROTEÇÃO",
+     "t": 0.4,
+     "y": 1350,
+     "x": 279,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/g_beijo.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     3.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "NA PRÁTICA",
+     "t": 0.3,
+     "y": 1350,
+     "x": 360,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "COMPRA JÁ COMBINADA",
+     "t": 1.4,
+     "y": 1440,
+     "x": 242,
+     "rot": 3,
+     "size": 54,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 4.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "53",
+     "sub": "jogos pelo Santos em 2026",
+     "t": 1.7,
+     "y": 560,
+     "cash": false
+    }
+   ]
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 9.0,
+    "speed": 0.76
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "81%",
+     "sub": "dos jogos do Santos",
+     "t": 0.1,
+     "y": 560,
+     "cash": false
+    },
+    {
+     "type": "tag",
+     "text": "O GATILHO É 60%",
+     "t": 2.9,
+     "y": 1440,
+     "x": 287,
+     "rot": 3,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/g_grito.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     4.1
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SE CONTINUAR JOGANDO",
+     "t": 1.0,
+     "y": 1350,
+     "x": 226,
+     "rot": -4,
+     "size": 54,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 34.2,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "SALÁRIO INTEGRAL",
+     "t": 0.5,
+     "y": 1350,
+     "x": 261,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/g_azul.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "+ A COMPRA NO FIM",
+     "t": 0.8,
+     "y": 1350,
+     "x": 254,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "SEM ESCOLHA",
+     "t": 2.0,
+     "y": 1440,
+     "x": 342,
+     "rot": 3,
+     "size": 62,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/v3.mp4",
+    "start": 0.0,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PRO CRUZEIRO",
+     "t": 0.6,
+     "y": 1350,
+     "x": 324,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/v3.mp4",
+    "start": 10.5,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ALIVIA A FOLHA",
+     "t": 0.0,
+     "y": 1350,
+     "x": 288,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "QUERIA VENDER DE VEZ",
+     "t": 1.4,
+     "y": 1440,
+     "x": 226,
+     "rot": 3,
+     "size": 54,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/vila1.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.7
+    ]
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_santos.png",
+     "t": 0.2,
+     "x": 540,
+     "h": 320,
+     "yb": 640
+    },
+    {
+     "type": "tag",
+     "text": "NOME PESADO NA VILA",
+     "t": 1.3,
+     "y": 1350,
+     "x": 231,
+     "rot": -4,
+     "size": 56,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/g_corre.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     3.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "RISCO ALTO",
+     "t": 0.9,
+     "y": 1350,
+     "x": 354,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "SE O RENDIMENTO CAIR",
+     "t": 1.9,
+     "y": 1440,
+     "x": 226,
+     "rot": 3,
+     "size": 54,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 7.01,
+   "bg": {
+    "type": "clip",
+    "src": "media/v2.mp4",
+    "start": 22.0,
+    "speed": 0.85
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "VALE BANCAR?",
+     "t": 0.8,
+     "y": 1350,
+     "x": 310,
+     "rot": -4,
+     "size": 66,
+     "bg": "#FFFFFF",
+     "until": 4.6
+    },
+    {
+     "type": "tag",
+     "text": "OU É CARO DEMAIS?",
+     "t": 2.6,
+     "y": 1440,
+     "x": 244,
+     "rot": 3,
+     "size": 60,
+     "bg": "#E8233F",
+     "until": 5.2
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 5.4,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
+    }
+   ]
+  }
+ ]
+}

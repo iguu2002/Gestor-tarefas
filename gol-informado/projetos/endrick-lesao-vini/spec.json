@@ -1,0 +1,646 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "alias",
+ "musicVolume": 0.07,
+ "noCaptions": true,
+ "click": true,
+ "oneLineTitles": true,
+ "flashSfx": "idea",
+ "flashSfxVol": 1.4,
+ "scenes": [
+  {
+   "dur": 2.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_serio.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     2.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "A LESÃO DO ENDRICK",
+     "t": 0.05,
+     "y": 1350,
+     "x": 216,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 1.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_grito.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     1.9
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "PODE TRAVAR O VINI",
+     "t": 0.0,
+     "y": 1350,
+     "x": 226,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "NO ARSENAL",
+     "t": 0.9,
+     "y": 1440,
+     "x": 360,
+     "rot": 3,
+     "size": 62,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_aponta.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "MUDA O DESTINO",
+     "t": 0.1,
+     "y": 1350,
+     "x": 288,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "DE 2 BRASILEIROS",
+     "t": 1.0,
+     "y": 1440,
+     "x": 270,
+     "rot": 3,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_olha.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     4.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "IA SAIR EMPRESTADO",
+     "t": 0.9,
+     "y": 1350,
+     "x": 237,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "EM JANEIRO",
+     "t": 2.6,
+     "y": 1440,
+     "x": 360,
+     "rot": 3,
+     "size": 62,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_sorri.jpg",
+    "kb": "none",
+    "slide": [
+     0.05,
+     -0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Plano descartado",
+     "t": 0.6,
+     "anim": "glitch",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "dur": 5.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/e_banco.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     5.6
+    ],
+    "box": [
+     400,
+     300,
+     640,
+     620
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.2,
+     "target": "box",
+     "hold": 5.2
+    },
+    {
+     "type": "tag",
+     "text": "FRATURA NO PÉ ESQUERDO",
+     "t": 0.4,
+     "y": 1350,
+     "x": 208,
+     "rot": -4,
+     "size": 52,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "CIRURGIA",
+     "t": 4.6,
+     "y": 1440,
+     "x": 386,
+     "rot": 3,
+     "size": 66,
+     "bg": "#E8233F"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 7.6,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_real.png",
+     "t": 0.1,
+     "x": 540,
+     "h": 300,
+     "yb": 560
+    },
+    {
+     "type": "tag",
+     "text": "SEM PRAZO OFICIAL",
+     "t": 0.5,
+     "y": 1350,
+     "x": 254,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF",
+     "until": 2.7
+    },
+    {
+     "type": "number",
+     "text": "3 a 6 meses",
+     "sub": "fora, segundo a imprensa",
+     "t": 2.9,
+     "y": 700,
+     "scale": 1.2
+    },
+    {
+     "type": "tag",
+     "text": "BOA PARTE DA TEMPORADA",
+     "t": 5.8,
+     "y": 1440,
+     "x": 221,
+     "rot": 3,
+     "size": 50,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 1.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_vibra.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     1.7
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Efeito dominó",
+     "t": 0.3,
+     "anim": "glitch",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 120
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_escuro.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "IMPRENSA INGLESA",
+     "t": 0.4,
+     "y": 1350,
+     "x": 261,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "UM ATACANTE A MENOS",
+     "t": 2.6,
+     "y": 1440,
+     "x": 242,
+     "rot": 3,
+     "size": 54,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_mao.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     2.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "O REAL PENSA DUAS VEZES",
+     "t": 0.3,
+     "y": 1350,
+     "x": 206,
+     "rot": -4,
+     "size": 50,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 3.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/a_muro.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     3.9
+    ]
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_arsenal.png",
+     "t": 0.9,
+     "x": 540,
+     "h": 340,
+     "yb": 660
+    },
+    {
+     "type": "title",
+     "text": "Arsenal",
+     "t": 1.1,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/a_noite.jpg",
+    "kb": "none",
+    "slide": [
+     0.05,
+     -0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "NADA CONFIRMADO",
+     "t": 0.2,
+     "y": 1350,
+     "x": 270,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "ESPECULAÇÃO DE MERCADO",
+     "t": 2.0,
+     "y": 1440,
+     "x": 221,
+     "rot": 3,
+     "size": 50,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 5.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_sorri.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     5.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "number",
+     "text": "2032",
+     "sub": "renovação do Vini",
+     "t": 1.9,
+     "y": 560,
+     "scale": 1.2
+    },
+    {
+     "type": "tag",
+     "text": "A NOVELA NÃO ACABOU",
+     "t": 3.6,
+     "y": 1440,
+     "x": 242,
+     "rot": 3,
+     "size": 54,
+     "bg": "#E8233F"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/v_peito.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     3.8
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "LESÃO DE COMPANHEIRO",
+     "t": 0.4,
+     "y": 1350,
+     "x": 226,
+     "rot": -4,
+     "size": 54,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "NÃO GARANTE NINGUÉM",
+     "t": 1.9,
+     "y": 1440,
+     "x": 242,
+     "rot": 3,
+     "size": 54,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_cruz.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     3.1
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Rodrygo",
+     "t": 2.2,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 130
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 5.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_joelho.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "APOSTA INTERNA",
+     "t": 2.8,
+     "y": 1350,
+     "x": 288,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "NO LUGAR DO ENDRICK",
+     "t": 4.4,
+     "y": 1440,
+     "x": 242,
+     "rot": 3,
+     "size": 54,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_costas.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     3.0
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "UM PÉ QUEBRADO",
+     "t": 0.6,
+     "y": 1350,
+     "x": 288,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "SEGURA UM CRAQUE",
+     "t": 1.9,
+     "y": 1440,
+     "x": 280,
+     "rot": 3,
+     "size": 56,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 3.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_mao.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     3.2
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ABRE PORTA PRA OUTRO",
+     "t": 0.2,
+     "y": 1350,
+     "x": 226,
+     "rot": -4,
+     "size": 54,
+     "bg": "#FFFFFF",
+     "until": 2.1
+    },
+    {
+     "type": "tag",
+     "text": "E O ARSENAL ESPERA",
+     "t": 2.2,
+     "y": 1440,
+     "x": 247,
+     "rot": 3,
+     "size": 56,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 4.29,
+   "bg": {
+    "type": "photo",
+    "src": "media/a_dentro.jpg",
+    "kb": "none",
+    "slide": [
+     0.05,
+     -0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Fica ou força a saída?",
+     "t": 0.7,
+     "anim": "glitch",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 90
+    },
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 3.1,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1440,
+     "size": 140
+    }
+   ],
+   "trans": "vermelho"
+  }
+ ]
+}

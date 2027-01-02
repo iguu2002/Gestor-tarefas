@@ -1,0 +1,590 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "click": true,
+ "oneLineTitles": true,
+ "flashSfx": "idea",
+ "flashSfxVol": 1.4,
+ "scenes": [
+  {
+   "dur": 1.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_cabisbaixo.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.12,
+     1.7
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "0 GOLS",
+     "t": 0.1,
+     "y": 1380,
+     "x": 340,
+     "rot": -4,
+     "size": 80,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_azul.jpg",
+    "kb": "none",
+    "slide": [
+     -0.05,
+     0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "BRIGANDO PRA NÃO CAIR",
+     "t": 0.9,
+     "y": 1380,
+     "x": 90,
+     "rot": -4,
+     "size": 58,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 5.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 6.0,
+    "speed": 0.8
+   },
+   "fx": [
+    {
+     "type": "cutout",
+     "src": "media/escudo_bayern.png",
+     "t": 1.9,
+     "x": 540,
+     "h": 380,
+     "yb": 720
+    },
+    {
+     "type": "title",
+     "text": "Ele quer ir",
+     "t": 4.3,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 8.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_serio.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.3,
+     8.3
+    ],
+    "box": [
+     585,
+     180,
+     330,
+     400
+    ]
+   },
+   "fx": [
+    {
+     "type": "circle",
+     "t": 0.3,
+     "target": "box",
+     "hold": 7.0
+    },
+    {
+     "type": "tag",
+     "text": "FABRIZIO ROMANO",
+     "t": 1.4,
+     "y": 1380,
+     "x": 170,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "TOPA NA HORA",
+     "t": 5.6,
+     "y": 1440,
+     "x": 260,
+     "rot": 3,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "dur": 8.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 10.5,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "transfer",
+     "t": 0.3,
+     "y": 560,
+     "size": 260,
+     "arc": 260,
+     "value": "Empréstimo?",
+     "sub": "o Bayern quer",
+     "from": "media/escudo_united.png",
+     "to": "media/escudo_bayern.png"
+    },
+    {
+     "type": "tag",
+     "text": "UNITED: NÃO",
+     "t": 3.6,
+     "y": 1350,
+     "x": 280,
+     "rot": -4,
+     "size": 64,
+     "bg": "#E8233F"
+    },
+    {
+     "type": "tag",
+     "text": "COMPRA OU OBRIGAÇÃO",
+     "t": 5.0,
+     "y": 1440,
+     "x": 130,
+     "rot": 3,
+     "size": 56,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 8.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/pochettino.jpg",
+    "kb": "none",
+    "slide": [
+     0.05,
+     -0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "POCHETTINO",
+     "t": 1.5,
+     "y": 1350,
+     "x": 250,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "LUTA CONTRA O REBAIXAMENTO",
+     "t": 3.0,
+     "y": 1440,
+     "x": 60,
+     "rot": 3,
+     "size": 50,
+     "bg": "#E8233F"
+    }
+   ]
+  },
+  {
+   "dur": 6.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_comemora.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.15,
+     6.1
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Já foi o cara",
+     "t": 0.4,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150,
+     "until": 2.6
+    },
+    {
+     "type": "tag",
+     "text": "UM DOS MAIS CAROS DA INGLATERRA",
+     "t": 2.8,
+     "y": 1400,
+     "x": 40,
+     "rot": -4,
+     "size": 46,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 18.5,
+    "speed": 1.0
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "DESDE 2023",
+     "t": 0.1,
+     "y": 1350,
+     "x": 280,
+     "rot": -4,
+     "size": 64,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "LADEIRA ABAIXO",
+     "t": 1.4,
+     "y": 1440,
+     "x": 220,
+     "rot": 3,
+     "size": 62,
+     "bg": "#E8233F"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 1.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_villa_grito.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.1,
+     1.8
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "ASTON VILLA",
+     "t": 0.6,
+     "y": 1380,
+     "x": 270,
+     "rot": -4,
+     "size": 66,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_barca.jpg",
+    "kb": "none",
+    "slide": [
+     -0.04,
+     0.04
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "BARCELONA",
+     "t": 0.7,
+     "y": 1380,
+     "x": 290,
+     "rot": -4,
+     "size": 66,
+     "bg": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 3.0,
+    "speed": 0.67
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "VOLTOU PRO UNITED",
+     "t": 0.3,
+     "y": 1380,
+     "x": 170,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "number",
+     "text": "€25 mi",
+     "sub": "valor de mercado",
+     "t": 2.6,
+     "y": 300,
+     "scale": 1.6,
+     "cash": true
+    }
+   ]
+  },
+  {
+   "dur": 3.3,
+   "bg": {
+    "type": "grid"
+   },
+   "fx": [
+    {
+     "type": "stat",
+     "t": 0.0,
+     "y": 560,
+     "name": "Rashford",
+     "sub": "United • temporada 2026/27",
+     "items": [
+      {
+       "v": "10",
+       "l": "jogos"
+      },
+      {
+       "v": "2",
+       "l": "assist."
+      },
+      {
+       "v": "0",
+       "l": "gols",
+       "hi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 7.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/kane.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.15,
+     7.1
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "No Bayern",
+     "t": 1.5,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150,
+     "until": 4.4
+    },
+    {
+     "type": "tag",
+     "text": "ABERTO PELA ESQUERDA",
+     "t": 4.6,
+     "y": 1380,
+     "x": 110,
+     "rot": -4,
+     "size": 58,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "DO LADO DO KANE",
+     "t": 6.4,
+     "y": 1440,
+     "x": 210,
+     "rot": 3,
+     "size": 58
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 5.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 0.0,
+    "speed": 0.6
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "KANE RECUA E ARMA",
+     "t": 0.9,
+     "y": 1350,
+     "x": 150,
+     "rot": -4,
+     "size": 60,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "ABRE O ESPAÇO",
+     "t": 3.8,
+     "y": 1440,
+     "x": 250,
+     "rot": 3,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "dur": 5.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 21.0,
+    "speed": 0.67
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Arrancada",
+     "t": 2.3,
+     "anim": "glitch",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_barca_costas.jpg",
+    "kb": "none",
+    "slide": [
+     0.05,
+     -0.05
+    ]
+   },
+   "fx": [
+    {
+     "type": "tag",
+     "text": "KANE DESCANSA?",
+     "t": 0.6,
+     "y": 1350,
+     "x": 200,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF"
+    },
+    {
+     "type": "tag",
+     "text": "OPÇÃO MAIS RÁPIDA",
+     "t": 2.6,
+     "y": 1440,
+     "x": 170,
+     "rot": 3,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "dur": 6.0,
+   "bg": {
+    "type": "photo",
+    "src": "media/r_villa.jpg",
+    "kb": "none",
+    "zoom": [
+     1.0,
+     1.15,
+     6.0
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Última chance?",
+     "t": 1.0,
+     "anim": "soft",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 140,
+     "until": 3.9
+    },
+    {
+     "type": "tag",
+     "text": "OU MAIS UM EMPRÉSTIMO",
+     "t": 4.2,
+     "y": 1400,
+     "x": 100,
+     "rot": -4,
+     "size": 56,
+     "bg": "#FFFFFF"
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.75,
+   "bg": {
+    "type": "clip",
+    "src": "media/lances.mp4",
+    "start": 24.0,
+    "speed": 0.4
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Comenta!",
+     "t": 4.3,
+     "anim": "type",
+     "color": "amarelo",
+     "y": 1320,
+     "size": 150
+    },
+    {
+     "type": "tag",
+     "text": "VOLTA NO BAYERN?",
+     "t": 0.9,
+     "y": 1380,
+     "x": 180,
+     "rot": -4,
+     "size": 62,
+     "bg": "#FFFFFF",
+     "until": 4.1
+    }
+   ]
+  }
+ ]
+}

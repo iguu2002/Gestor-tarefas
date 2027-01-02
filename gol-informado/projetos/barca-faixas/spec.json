@@ -1,0 +1,387 @@
+{
+ "fps": 30,
+ "palette": "dourado",
+ "ringColors": [
+  "vermelho",
+  "dourado"
+ ],
+ "watermark": "GOL INFORMADO",
+ "audio": "media/narracao_cortada.wav",
+ "music": "talk",
+ "noCaptions": true,
+ "scenes": [
+  {
+   "dur": 3.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_2.mp4",
+    "start": 2.4
+   },
+   "fx": []
+  },
+  {
+   "dur": 2.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_1.mp4",
+    "start": 57.1,
+    "speed": 0.6
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Obrigados?",
+     "color": "vermelho",
+     "t": 0.3,
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/lewa_bayern.mp4",
+    "start": 7.0,
+    "speed": 0.83
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_bayern.png",
+     "t": 0.3,
+     "hold": 1.5,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": {
+    "type": "clip",
+    "src": "media/lewa_barca.mp4",
+    "start": 2.3
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_barcelona.png",
+     "t": 0.3,
+     "hold": 1.3,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "dur": 2.5,
+   "bg": {
+    "type": "clip",
+    "src": "media/lewa_chicago.mp4",
+    "start": 54.8
+   },
+   "fx": [
+    {
+     "type": "sticker",
+     "src": "media/escudo_chicago.png",
+     "t": 0.2,
+     "hold": 1.0,
+     "y": 1150
+    },
+    {
+     "type": "title",
+     "text": "Sumiu",
+     "color": "vermelho",
+     "t": 1.4,
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 2.9,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_sorriso.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Começou",
+     "color": "dourado",
+     "t": 0.3,
+     "y": 1250
+    }
+   ],
+   "trans": "vermelho"
+  },
+  {
+   "dur": 1.3,
+   "bg": {
+    "type": "photo",
+    "src": "media/gavi_punho.jpg",
+    "kb": "in"
+   },
+   "fx": []
+  },
+  {
+   "dur": 3.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/cancelo_corre.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Nunca usou",
+     "color": "vermelho",
+     "t": 1.2,
+     "y": 1250
+    },
+    {
+     "type": "title",
+     "text": "Enfaixado",
+     "color": "dourado",
+     "t": 2.9,
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_1.mp4",
+    "start": 1.2
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Todo jogo",
+     "color": "dourado",
+     "t": 1.9,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 4.7,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_3.mp4",
+    "start": 3.3
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Desaparece",
+     "color": "vermelho",
+     "t": 3.6,
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 3.1,
+   "bg": {
+    "type": "photo",
+    "src": "media/cancelo_shh.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Polêmica",
+     "color": "vermelho",
+     "t": 0.3,
+     "y": 1250
+    }
+   ],
+   "trans": "azul"
+  },
+  {
+   "dur": 4.6,
+   "bg": {
+    "type": "clip",
+    "src": "media/lewa_barca.mp4",
+    "start": 4.0,
+    "speed": 0.65
+   },
+   "fx": [
+    {
+     "type": "number",
+     "items": [
+      {
+       "v": "Ex-médico",
+       "l": "do Real Madrid",
+       "hi": true
+      }
+     ],
+     "t": 0.3,
+     "y": 430,
+     "until": 2.9
+    },
+    {
+     "type": "title",
+     "text": "Esconder?",
+     "color": "vermelho",
+     "t": 3.1,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 4.2,
+   "bg": {
+    "type": "photo",
+    "src": "media/raphinha_braco.jpg",
+    "kb": "in",
+    "box": [
+     792,
+     587,
+     176,
+     372
+    ]
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Acesso à veia?",
+     "color": "vermelho",
+     "t": 1.4,
+     "y": 1250
+    },
+    {
+     "type": "circle",
+     "t": 2.9,
+     "target": "box"
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_1.mp4",
+    "start": 36.4,
+    "speed": 0.88
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Sem prova",
+     "color": "dourado",
+     "t": 0.4,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "dur": 4.8,
+   "bg": {
+    "type": "photo",
+    "src": "media/gavi_camisa.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Kkkkkk",
+     "color": "dourado",
+     "t": 1.9,
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 4.1,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_3.mp4",
+    "start": 20.4,
+    "speed": 0.63
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Videogame",
+     "color": "dourado",
+     "t": 3.1,
+     "y": 1250
+    }
+   ],
+   "trans": "amarelo"
+  },
+  {
+   "dur": 4.4,
+   "bg": {
+    "type": "photo",
+    "src": "media/benzema_dedo.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Benzema",
+     "color": "dourado",
+     "t": 2.3,
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 4.5,
+   "bg": {
+    "type": "photo",
+    "src": "media/benzema_grito.jpg",
+    "kb": "in"
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Superstição",
+     "color": "dourado",
+     "t": 1.6,
+     "y": 1250
+    }
+   ]
+  },
+  {
+   "dur": 4.3,
+   "bg": {
+    "type": "clip",
+    "src": "media/yamal_2.mp4",
+    "start": 0.0,
+    "speed": 0.56
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Virou moda",
+     "color": "dourado",
+     "t": 0.8,
+     "y": 300
+    }
+   ],
+   "trans": "laranja"
+  },
+  {
+   "dur": 3.4,
+   "bg": {
+    "type": "clip",
+    "src": "media/lewa_barca.mp4",
+    "start": 0.0,
+    "speed": 0.68
+   },
+   "fx": [
+    {
+     "type": "title",
+     "text": "Superstição ou...?",
+     "color": "vermelho",
+     "t": 0.5,
+     "y": 300
+    }
+   ]
+  }
+ ]
+}
